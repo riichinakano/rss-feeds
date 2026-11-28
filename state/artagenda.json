@@ -1,5 +1,7 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/12533",
+    "https://www.artagenda.jp/exhibition/detail/12123",
     "https://www.artagenda.jp/exhibition/detail/12691",
     "https://www.artagenda.jp/exhibition/detail/12814",
     "https://www.artagenda.jp/exhibition/detail/12559",
@@ -497,11 +499,32 @@
     "https://www.artagenda.jp/exhibition/detail/12861",
     "https://www.artagenda.jp/exhibition/detail/12240",
     "https://www.artagenda.jp/exhibition/detail/12239",
-    "https://www.artagenda.jp/exhibition/detail/12535",
-    "https://www.artagenda.jp/exhibition/detail/12087",
-    "https://www.artagenda.jp/exhibition/detail/11787"
+    "https://www.artagenda.jp/exhibition/detail/12535"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261128T172117Z",
+      "title": "アートアジェンダ 展覧会(2026年11月29日 2:21)",
+      "date": "2026-11-28T17:21:17.811818+00:00",
+      "items": [
+        {
+          "title": "特別展 畦地梅太郎展 山のまなざし、生きている版",
+          "link": "https://www.artagenda.jp/exhibition/detail/12533",
+          "label": "2027/1/22〜2027/3/22",
+          "extra": [
+            "八王子市夢美術館｜東京都"
+          ]
+        },
+        {
+          "title": "ポップ・アート 時代を変えた４人 POP ART: THE FAB 4! ＆ 4 SPECIAL GUESTS",
+          "link": "https://www.artagenda.jp/exhibition/detail/12123",
+          "label": "2027/1/30〜2027/4/11",
+          "extra": [
+            "茨城県近代美術館｜茨城県"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261127T184140Z",
       "title": "アートアジェンダ 展覧会(2026年11月28日 3:41)",
@@ -933,69 +956,6 @@
           "label": "12/5〜2027/1/17",
           "extra": [
             "秋田県立美術館（平野政吉コレクション）｜秋田県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261116T191356Z",
-      "title": "アートアジェンダ 展覧会(2026年11月17日 4:13)",
-      "date": "2026-11-16T19:13:56.773058+00:00",
-      "items": [
-        {
-          "title": "夢は果てしなく―土屋禮一展",
-          "link": "https://www.artagenda.jp/exhibition/detail/12382",
-          "label": "2027/1/6〜2027/3/7",
-          "extra": [
-            "岐阜県美術館｜岐阜県"
-          ]
-        },
-        {
-          "title": "20世紀北欧デザインの巨匠 スティング・リンドベリ展",
-          "link": "https://www.artagenda.jp/exhibition/detail/12607",
-          "label": "2027/1/16〜2027/3/14",
-          "extra": [
-            "愛知県陶磁美術館｜愛知県"
-          ]
-        },
-        {
-          "title": "2025年度受贈新収蔵品展「コレクション ☆ エイト」館蔵作家研究 大石輝一",
-          "link": "https://www.artagenda.jp/exhibition/detail/12180",
-          "label": "2027/1/16〜2027/3/7",
-          "extra": [
-            "西宮市大谷記念美術館｜兵庫県"
-          ]
-        },
-        {
-          "title": "齋藤研と仲間たち",
-          "link": "https://www.artagenda.jp/exhibition/detail/12327",
-          "label": "2027/1/23〜2027/3/22",
-          "extra": [
-            "川越市立美術館｜埼玉県"
-          ]
-        },
-        {
-          "title": "セカイノコトワリ ― 私たちの時代の美術",
-          "link": "https://www.artagenda.jp/exhibition/detail/12177",
-          "label": "2027/1/29〜2027/4/4",
-          "extra": [
-            "愛知県美術館｜愛知県"
-          ]
-        },
-        {
-          "title": "アマゾン先住民 生活の知恵－ブリコラージュと神話の世界",
-          "link": "https://www.artagenda.jp/exhibition/detail/12029",
-          "label": "2027/1/30〜2027/4/4",
-          "extra": [
-            "たばこと塩の博物館｜東京都"
-          ]
-        },
-        {
-          "title": "鈴木のりたけ「大ピンチ展！」",
-          "link": "https://www.artagenda.jp/exhibition/detail/12544",
-          "label": "2027/3/6〜2027/5/30",
-          "extra": [
-            "新潟県立万代島美術館｜新潟県"
           ]
         }
       ]
