@@ -1,5 +1,21 @@
 {
   "seen": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+    "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+    "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "https://openai.com/business/customer-stories/netomi-2026",
+    "https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities",
+    "https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/",
+    "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+    "https://www.anthropic.com/research/server-firmware-vulnerability",
+    "https://huggingface.co/blog/allenai/olmicro",
+    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "https://huggingface.co/blog/nvidia/autofa",
+    "https://claude.com/resources/articles/install-as-app",
+    "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
     "https://sakana.ai/sakana-defense/",
     "https://huggingface.co/blog/video-trainium3",
     "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
@@ -483,21 +499,112 @@
     "https://artificialanalysis.ai/articles/kimi-k3-1-pro-launch-benchmarks",
     "https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-builders/",
     "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-    "https://www.kimi.com/en/blog/kimi-k3-1-pro",
-    "https://huggingface.co/blog/allenai/litpivot",
-    "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-    "https://www.anthropic.com/research/alignment-assessment-ukaisi",
-    "https://huggingface.co/blog/torch-neuronx-model-support",
-    "https://openai.com/index/openai-nask-ai-safety-security-partnership",
-    "https://sakana.ai/aquarium-release/",
-    "https://huggingface.co/blog/microsoft/thinkingbox-training",
-    "https://www.anthropic.com/research/formal-verification",
-    "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-    "https://claude.com/resources/articles/claude-models-on-google-cloud-anthropic-managed",
-    "https://huggingface.co/HuggingFaceBio/Carbon-X",
-    "https://corporate.walmart.com/news/2026/10/Making-It-Possible-for-Agents-to-Shop-on-Behalf-of-Customers"
+    "https://www.kimi.com/en/blog/kimi-k3-1-pro"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261130T215430Z",
+      "title": "Morning AI(2026年12月1日 6:54)",
+      "date": "2026-11-30T21:54:30.367400+00:00",
+      "items": [
+        {
+          "title": "Google Antigravityを率いるVarun Mohan、エージェントの信頼性は検証のフィードバックループで決まると指摘",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google Research、粗い気候予測を約25km・2時間ごとの局地気象に変換する機械学習手法GenFocalを公開",
+          "link": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、ブラックフライデーの検索・Gemini動向を公表。返品ポリシー検索が前年比5,000%超増、AIでお得度を確かめる買い手が増加",
+          "link": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、超知能の能力に人間を基準とした上限と業界共通の安全基準を提案。自社のperplexity推移も公開",
+          "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Smart Biz iTがChatGPTのdotを参謀役に、顧客業務とSecuriNav開発を並行。ローンチ前に決済フローのバグも発見",
+          "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Netomi、OpenAIのモデルで企業のWebサイトやアプリ全体を顧客ごとにリアルタイムで作り変える「ADX Studio」を開発",
+          "link": "https://openai.com/business/customer-stories/netomi-2026",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Amazon Connect Customer、顧客の問い合わせ意図を90%超の精度で予測し返金などの後処理まで担うAI機能を追加",
+          "link": "https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Java Champions 3人がGitHub Copilotの本番・OSS活用術を紹介。文脈の提供と検証ゲートで「完了」を証拠で判断",
+          "link": "https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、IronwoodでDeepSeek-V3の事前学習を8,192チップまで拡張。チップあたりスループットは1.56〜1.82倍に",
+          "link": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic、AIでEDK IIに18年潜んだ遠隔コード実行の脆弱性を発見。修正が実機に届くには数か月",
+          "link": "https://www.anthropic.com/research/server-firmware-vulnerability",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Ai2、275M〜2.7Bの完全オープンな小型ハイブリッドモデル群Olmicroを公開。学習データや中間チェックポイントも提供",
+          "link": "https://huggingface.co/blog/allenai/olmicro",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "IBM、ページを1ステップで構造化文書に変換するオープンモデル「Granite Docling V2」の2Bと500Mを公開",
+          "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "NVIDIA、AIモデルが評価で失敗する原因を分析するオープンソースのツールキットAutoFAを公開。既知の分類と未知の失敗モード発見を併用",
+          "link": "https://huggingface.co/blog/nvidia/autofa",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Claude、artifactをMac・Windowsのデスクトップアプリにできる「Install as app」をベータ提供。PCへのアクセス権限は3段階で制御",
+          "link": "https://claude.com/resources/articles/install-as-app",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Arm、4つの特化モデルを組み合わせてネット接続なしのリアルタイム音声翻訳を実現。エッジAIの鍵はモデルの連携と提言",
+          "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AWSがAWS Quickを拡充し、人とエージェントが一緒に作業するAIネイティブのQuick Docs・Quick Sheets・Quick Slidesを投入",
+          "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261130T022642Z",
       "title": "Morning AI(2026年11月30日 11:26)",
@@ -986,91 +1093,6 @@
         {
           "title": "Sakana AIが社内研究組織「Sakana AI Applied Research Lab」を設立。最初は金融・経済のCOFEプログラム",
           "link": "https://sakana.ai/applied-research-lab/",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261121T015822Z",
-      "title": "Morning AI(2026年11月21日 10:58)",
-      "date": "2026-11-21T01:58:22.435003+00:00",
-      "items": [
-        {
-          "title": "OpenAI、CodexのUltrafastの使いどころを解説。完成形が未定の作業で小刻みな試行に向き、ツール待ちが長い作業では効果が限定的",
-          "link": "https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、約10年かけて Gemini で統一した Duplex を Tasks in Gemini に搭載。店舗への電話を代行できる",
-          "link": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "DeepMind の研究者がAGIから超知能ASIへの4つの経路を整理し、進展をモデル化・計測・予測する体制づくりを提言した",
-          "link": "https://institute.deepmind.com/essays/what-comes-after-agi/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、米国で検索とGeminiアプリのConnected Appsを拡充。AlbertsonsやTargetで食料品の注文から決済までできる",
-          "link": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Thinking MachinesのInkling 2 Mini、Intelligence Index 20でQwen3.8 27B並み。アクティブパラメータは約5分の1",
-          "link": "https://artificialanalysis.ai/articles/inkling-2-mini",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Thinking Machines Lab、ローカル向けループ型MoE「Inkling 2 Mini」を公開。アクティブ3Bで同クラス最高性能",
-          "link": "https://huggingface.co/blog/inkling2mini",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Hebbiaが金融リサーチでGPT‑6 Astraを試験。出典の引用と資料作成の両方で首位、資料要件の97.9%を満たした",
-          "link": "https://openai.com/business/customer-stories/hebbia",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Thinking Machines Lab、ループ型「Inkling 2 Mini」をオープンウェイト公開。100B未満で首位、ノートPCで動作",
-          "link": "https://thinkingmachines.ai/news/inkling-2-mini/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google の Agent Anomaly Detection、AWS Lambda や Microsoft Foundry など Google Cloud 外のエージェントも監視できる",
-          "link": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、創薬化学の推論ベンチマーク「MedChemBench」を公開。GPT‑6 Astraも化合物選択と物性予測は得点約半分",
-          "link": "https://openai.com/index/introducing-medchembench",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、敵対的蒸留への対策を公表。GPT‑6.2 Astraで推論抽出攻撃の成功率を54.0%から0.2%に低減",
-          "link": "https://openai.com/index/combatting-adversarial-distillation",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Vals AI、AIモデルの不正や報酬ハッキングの事例を追跡する「Vals Misalignment Incidents」を公開",
-          "link": "https://www.vals.ai/blogs/misalignment-incidents",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、Agents APIのtime awarenessと非同期function toolで期限内に結果を届けるエージェントの作り方",
-          "link": "https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents",
           "label": null,
           "extra": []
         }
