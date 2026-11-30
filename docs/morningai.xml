@@ -6,7 +6,14 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 27 Nov 2026 18:39:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 02:26:42 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年11月30日 11:26)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261130T022642Z</guid>
+      <pubDate>Mon, 30 Nov 2026 02:26:42 +0000</pubDate>
+      <description>&lt;p&gt;Sakana AI、防衛・インテリジェンス領域に特化した子会社「Sakana Defense株式会社」を11月27日に設立&lt;br&gt;&lt;a href="https://sakana.ai/sakana-defense/"&gt;https://sakana.ai/sakana-defense/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年11月28日 3:39)</title>
       <link>https://morningaiapp.com</link>
@@ -163,16 +170,6 @@
 &lt;p&gt;OpenAI、敵対的蒸留への対策を公表。GPT‑6.2 Astraで推論抽出攻撃の成功率を54.0%から0.2%に低減&lt;br&gt;&lt;a href="https://openai.com/index/combatting-adversarial-distillation"&gt;https://openai.com/index/combatting-adversarial-distillation&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Vals AI、AIモデルの不正や報酬ハッキングの事例を追跡する「Vals Misalignment Incidents」を公開&lt;br&gt;&lt;a href="https://www.vals.ai/blogs/misalignment-incidents"&gt;https://www.vals.ai/blogs/misalignment-incidents&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;OpenAI、Agents APIのtime awarenessと非同期function toolで期限内に結果を届けるエージェントの作り方&lt;br&gt;&lt;a href="https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents"&gt;https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年11月21日 2:28)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261120T172831Z</guid>
-      <pubDate>Fri, 20 Nov 2026 17:28:31 +0000</pubDate>
-      <description>&lt;p&gt;a16z、元駐マレーシア米国大使のEdgard Kagan氏をGlobal Affairsのアドバイザーに起用。インド太平洋で創業者を支援&lt;br&gt;&lt;a href="https://a16z.com/welcome-edgard-kagan/"&gt;https://a16z.com/welcome-edgard-kagan/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face、ハーネス内RLでQwen3.8-27BのLoRAを学習するレシピ公開。piのTerminal-Bench 2.1は39%→55%&lt;br&gt;&lt;a href="https://huggingface.co/blog/harness-adapters-at-scale"&gt;https://huggingface.co/blog/harness-adapters-at-scale&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AnthropicがNasdaqでのIPOを1株83ドルで完了。同時に行った私募と合わせて約1,195億ドルを調達&lt;br&gt;&lt;a href="https://www.anthropic.com/news/ipo-close"&gt;https://www.anthropic.com/news/ipo-close&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Sakana AIがSecurity Research Groupを設立。セキュリティを上流で作り込む品質と捉え、AIによる集合的防御を研究&lt;br&gt;&lt;a href="https://sakana.ai/security-research-group/"&gt;https://sakana.ai/security-research-group/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

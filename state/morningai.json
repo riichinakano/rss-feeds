@@ -1,5 +1,6 @@
 {
   "seen": [
+    "https://sakana.ai/sakana-defense/",
     "https://huggingface.co/blog/video-trainium3",
     "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
     "https://x.com/trq212/status/2125675533761671405",
@@ -497,6 +498,19 @@
     "https://corporate.walmart.com/news/2026/10/Making-It-Possible-for-Agents-to-Shop-on-Behalf-of-Customers"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261130T022642Z",
+      "title": "Morning AI(2026年11月30日 11:26)",
+      "date": "2026-11-30T02:26:42.918741+00:00",
+      "items": [
+        {
+          "title": "Sakana AI、防衛・インテリジェンス領域に特化した子会社「Sakana Defense株式会社」を11月27日に設立",
+          "link": "https://sakana.ai/sakana-defense/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261127T183931Z",
       "title": "Morning AI(2026年11月28日 3:39)",
@@ -1057,37 +1071,6 @@
         {
           "title": "OpenAI、Agents APIのtime awarenessと非同期function toolで期限内に結果を届けるエージェントの作り方",
           "link": "https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261120T172831Z",
-      "title": "Morning AI(2026年11月21日 2:28)",
-      "date": "2026-11-20T17:28:31.943576+00:00",
-      "items": [
-        {
-          "title": "a16z、元駐マレーシア米国大使のEdgard Kagan氏をGlobal Affairsのアドバイザーに起用。インド太平洋で創業者を支援",
-          "link": "https://a16z.com/welcome-edgard-kagan/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Hugging Face、ハーネス内RLでQwen3.8-27BのLoRAを学習するレシピ公開。piのTerminal-Bench 2.1は39%→55%",
-          "link": "https://huggingface.co/blog/harness-adapters-at-scale",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "AnthropicがNasdaqでのIPOを1株83ドルで完了。同時に行った私募と合わせて約1,195億ドルを調達",
-          "link": "https://www.anthropic.com/news/ipo-close",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Sakana AIがSecurity Research Groupを設立。セキュリティを上流で作り込む品質と捉え、AIによる集合的防御を研究",
-          "link": "https://sakana.ai/security-research-group/",
           "label": null,
           "extra": []
         }
