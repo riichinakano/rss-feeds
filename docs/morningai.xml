@@ -6,7 +6,22 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 21:54:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:43:57 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月1日 18:43)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261201T094357Z</guid>
+      <pubDate>Tue, 01 Dec 2026 09:43:57 +0000</pubDate>
+      <description>&lt;p&gt;AWS、チームで1つのAIエージェント作業空間を共有できるshared Kiro Crewを発表。1人の修正が全員のスキルになる&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise"&gt;https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;AWS、AIと自動推論でバグを探すProject C2を一部顧客に提供開始。オープンソース22件で800件超のバグを発見&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss"&gt;https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;AWSがコーディングエージェント向けに設計した新しいAWS Amplifyを発表。ホスティングとバックエンドを1つのAWSアカウントで用意する&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/what-is-aws-amplify"&gt;https://www.aboutamazon.com/news/aws/what-is-aws-amplify&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;AWS、re:Invent 2026でエージェント時代の基盤として新しいAWS AmplifyやKiro Crewsなどを発表&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"&gt;https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Cloudflare、Anthropicの格子暗号への量子攻撃研究は理論上の成果で、ML-KEMとML-DSAの安全性に影響しないと解説&lt;br&gt;&lt;a href="https://blog.cloudflare.com/pq-is-still-safe/"&gt;https://blog.cloudflare.com/pq-is-still-safe/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Hugging Faceが2026年秋のオープンソース動向を報告。オープンモデルは最先端に数か月差、コストは約10分の1&lt;br&gt;&lt;a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"&gt;https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic CEOがフロンティアAIの開発ペースを抑える立法5原則を提案。次期モデルの事前学習も少なくとも6週間延期した&lt;br&gt;&lt;a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2"&gt;https://darioamodei.com/post/we-must-pace-the-frontier-part-2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenRouterでGoogle製モデルへの支出額が2026年で初めてAnthropicを上回った。Googleはプラットフォーム全体の支出額でも首位&lt;br&gt;&lt;a href="https://x.com/openrouter/status/2127441848339988867"&gt;https://x.com/openrouter/status/2127441848339988867&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Claude Mythos 5.2、AWS GovCloud (US)で認証済みの米国公共部門向けに提供開始。ITAR対象業務にも対応&lt;br&gt;&lt;a href="https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"&gt;https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月1日 6:54)</title>
       <link>https://morningaiapp.com</link>
@@ -166,13 +181,6 @@
       <guid isPermaLink="false">morningai-20261122T165114Z</guid>
       <pubDate>Sun, 22 Nov 2026 16:51:14 +0000</pubDate>
       <description>&lt;p&gt;OpenRouter、推論プロバイダーのデータ侵害・ポリシー違反を受け3社を除外。125エンドポイントをZDR対象から外した&lt;br&gt;&lt;a href="https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"&gt;https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年11月22日 1:34)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261121T163400Z</guid>
-      <pubDate>Sat, 21 Nov 2026 16:34:00 +0000</pubDate>
-      <description>&lt;p&gt;Sakana AIが社内研究組織「Sakana AI Applied Research Lab」を設立。最初は金融・経済のCOFEプログラム&lt;br&gt;&lt;a href="https://sakana.ai/applied-research-lab/"&gt;https://sakana.ai/applied-research-lab/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

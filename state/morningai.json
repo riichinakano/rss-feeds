@@ -1,5 +1,14 @@
 {
   "seen": [
+    "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
+    "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
+    "https://www.aboutamazon.com/news/aws/what-is-aws-amplify",
+    "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+    "https://blog.cloudflare.com/pq-is-still-safe/",
+    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "https://x.com/openrouter/status/2127441848339988867",
+    "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
     "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
     "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
@@ -490,18 +499,70 @@
     "https://blog.box.com/7-signs-you-need-smarter-content-system",
     "https://ollama.com/blog/speech-models",
     "https://block.xyz/dessa",
-    "https://www.php.net/archive/2026.php#2026-10-23-1",
-    "https://www.coderabbit.ai/ja/blog/one-million-security-scans-and-fixes",
-    "https://blog.box.com/federal-cio-box-jason-gray-scaling-impact-across-government-responsible-ai",
-    "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening/",
-    "https://openai.com/index/securing-our-frontier-model-training-environment",
-    "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
-    "https://artificialanalysis.ai/articles/kimi-k3-1-pro-launch-benchmarks",
-    "https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-builders/",
-    "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-    "https://www.kimi.com/en/blog/kimi-k3-1-pro"
+    "https://www.php.net/archive/2026.php#2026-10-23-1"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261201T094357Z",
+      "title": "Morning AI(2026年12月1日 18:43)",
+      "date": "2026-12-01T09:43:57.995452+00:00",
+      "items": [
+        {
+          "title": "AWS、チームで1つのAIエージェント作業空間を共有できるshared Kiro Crewを発表。1人の修正が全員のスキルになる",
+          "link": "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AWS、AIと自動推論でバグを探すProject C2を一部顧客に提供開始。オープンソース22件で800件超のバグを発見",
+          "link": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AWSがコーディングエージェント向けに設計した新しいAWS Amplifyを発表。ホスティングとバックエンドを1つのAWSアカウントで用意する",
+          "link": "https://www.aboutamazon.com/news/aws/what-is-aws-amplify",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AWS、re:Invent 2026でエージェント時代の基盤として新しいAWS AmplifyやKiro Crewsなどを発表",
+          "link": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Cloudflare、Anthropicの格子暗号への量子攻撃研究は理論上の成果で、ML-KEMとML-DSAの安全性に影響しないと解説",
+          "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Hugging Faceが2026年秋のオープンソース動向を報告。オープンモデルは最先端に数か月差、コストは約10分の1",
+          "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic CEOがフロンティアAIの開発ペースを抑える立法5原則を提案。次期モデルの事前学習も少なくとも6週間延期した",
+          "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenRouterでGoogle製モデルへの支出額が2026年で初めてAnthropicを上回った。Googleはプラットフォーム全体の支出額でも首位",
+          "link": "https://x.com/openrouter/status/2127441848339988867",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Claude Mythos 5.2、AWS GovCloud (US)で認証済みの米国公共部門向けに提供開始。ITAR対象業務にも対応",
+          "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261130T215430Z",
       "title": "Morning AI(2026年12月1日 6:54)",
@@ -1080,19 +1141,6 @@
         {
           "title": "OpenRouter、推論プロバイダーのデータ侵害・ポリシー違反を受け3社を除外。125エンドポイントをZDR対象から外した",
           "link": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261121T163400Z",
-      "title": "Morning AI(2026年11月22日 1:34)",
-      "date": "2026-11-21T16:34:00.856806+00:00",
-      "items": [
-        {
-          "title": "Sakana AIが社内研究組織「Sakana AI Applied Research Lab」を設立。最初は金融・経済のCOFEプログラム",
-          "link": "https://sakana.ai/applied-research-lab/",
           "label": null,
           "extra": []
         }

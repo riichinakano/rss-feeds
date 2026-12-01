@@ -1,5 +1,13 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/11830",
+    "https://www.artagenda.jp/exhibition/detail/13099",
+    "https://www.artagenda.jp/exhibition/detail/12296",
+    "https://www.artagenda.jp/exhibition/detail/12066",
+    "https://www.artagenda.jp/exhibition/detail/12208",
+    "https://www.artagenda.jp/exhibition/detail/12945",
+    "https://www.artagenda.jp/exhibition/detail/13091",
+    "https://www.artagenda.jp/exhibition/detail/11888",
     "https://www.artagenda.jp/exhibition/detail/12792",
     "https://www.artagenda.jp/exhibition/detail/11507",
     "https://www.artagenda.jp/exhibition/detail/11739",
@@ -491,17 +499,80 @@
     "https://www.artagenda.jp/exhibition/detail/12213",
     "https://www.artagenda.jp/exhibition/detail/12629",
     "https://www.artagenda.jp/exhibition/detail/11770",
-    "https://www.artagenda.jp/exhibition/detail/12631",
-    "https://www.artagenda.jp/exhibition/detail/12695",
-    "https://www.artagenda.jp/exhibition/detail/12790",
-    "https://www.artagenda.jp/exhibition/detail/12603",
-    "https://www.artagenda.jp/exhibition/detail/11974",
-    "https://www.artagenda.jp/exhibition/detail/11725",
-    "https://www.artagenda.jp/exhibition/detail/12203",
-    "https://www.artagenda.jp/exhibition/detail/12861",
-    "https://www.artagenda.jp/exhibition/detail/12240"
+    "https://www.artagenda.jp/exhibition/detail/12631"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261201T094611Z",
+      "title": "アートアジェンダ 展覧会(2026年12月1日 18:46)",
+      "date": "2026-12-01T09:46:11.949609+00:00",
+      "items": [
+        {
+          "title": "企画展「工芸にみる雪月花 ～日本の美を愉しむ～」",
+          "link": "https://www.artagenda.jp/exhibition/detail/12945",
+          "label": "12/15〜2027/3/7",
+          "extra": [
+            "金沢市立中村記念美術館｜石川県"
+          ]
+        },
+        {
+          "title": "函館美術館開館40周年記念 和歌山静子 絵本原画展 「ぼくは王さま」と平和の絵本",
+          "link": "https://www.artagenda.jp/exhibition/detail/12066",
+          "label": "12/22〜2027/3/22",
+          "extra": [
+            "北海道立函館美術館｜北海道"
+          ]
+        },
+        {
+          "title": "第14回市原湖畔美術館子ども絵画展『くつ』",
+          "link": "https://www.artagenda.jp/exhibition/detail/13099",
+          "label": "2027/1/9〜2027/2/7",
+          "extra": [
+            "市原湖畔美術館｜千葉県"
+          ]
+        },
+        {
+          "title": "『時をかける少女』20周年記念 細田守の原点/展",
+          "link": "https://www.artagenda.jp/exhibition/detail/12296",
+          "label": "2027/1/22〜2027/3/28",
+          "extra": [
+            "福岡市美術館｜福岡県"
+          ]
+        },
+        {
+          "title": "開館40周年記念展 おかげさまで展 静岡県立美術館を支える寄贈コレクション",
+          "link": "https://www.artagenda.jp/exhibition/detail/12208",
+          "label": "2027/1/23〜2027/3/28",
+          "extra": [
+            "静岡県立美術館｜静岡県"
+          ]
+        },
+        {
+          "title": "わたしたちのルノワール",
+          "link": "https://www.artagenda.jp/exhibition/detail/11830",
+          "label": "2027/1/26〜2027/3/28",
+          "extra": [
+            "東京富士美術館｜東京都"
+          ]
+        },
+        {
+          "title": "横尾忠則のビフォー／アフター",
+          "link": "https://www.artagenda.jp/exhibition/detail/11888",
+          "label": "2027/1/30〜2027/5/5",
+          "extra": [
+            "横尾忠則現代美術館｜兵庫県"
+          ]
+        },
+        {
+          "title": "開館25周年記念「リフレクション-アートは世界を映しだす 印象派から現代美術」",
+          "link": "https://www.artagenda.jp/exhibition/detail/13091",
+          "label": "2027/4/27〜2027/11/25",
+          "extra": [
+            "ポーラ美術館｜神奈川県"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261130T215635Z",
       "title": "アートアジェンダ 展覧会(2026年12月1日 6:56)",
@@ -885,61 +956,6 @@
           "label": "11/25〜12/7",
           "extra": [
             "国立新美術館｜東京都"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261118T174704Z",
-      "title": "アートアジェンダ 展覧会(2026年11月19日 2:47)",
-      "date": "2026-11-18T17:47:04.545225+00:00",
-      "items": [
-        {
-          "title": "没後20年 平川敏夫展",
-          "link": "https://www.artagenda.jp/exhibition/detail/12424",
-          "label": "11/25〜2027/1/24",
-          "extra": [
-            "豊橋市美術博物館｜愛知県"
-          ]
-        },
-        {
-          "title": "生誕160年 寺崎廣業展 －横山大観らとともに－",
-          "link": "https://www.artagenda.jp/exhibition/detail/12944",
-          "label": "12/12〜2027/2/14",
-          "extra": [
-            "秋田県立近代美術館｜秋田県"
-          ]
-        },
-        {
-          "title": "開館10周年記念 北斎クロスオーバー 時代を超えて“すみだ”に集う",
-          "link": "https://www.artagenda.jp/exhibition/detail/11781",
-          "label": "12/16〜2027/2/28",
-          "extra": [
-            "すみだ北斎美術館｜東京都"
-          ]
-        },
-        {
-          "title": "［館蔵］茶道具取合せ展",
-          "link": "https://www.artagenda.jp/exhibition/detail/11937",
-          "label": "12/19〜2027/2/7",
-          "extra": [
-            "五島美術館｜東京都"
-          ]
-        },
-        {
-          "title": "1920-30 モダン楽譜イラストレーション ―音楽を表現する女性・東京・アールデコの美―",
-          "link": "https://www.artagenda.jp/exhibition/detail/13062",
-          "label": "12/26〜2027/3/28",
-          "extra": [
-            "竹久夢二美術館｜東京都"
-          ]
-        },
-        {
-          "title": "鳩山郁子×秋田和徳 夢みるコントルポワン ―漫画とグラフィックデザインの小宇宙―",
-          "link": "https://www.artagenda.jp/exhibition/detail/12758",
-          "label": "12/26〜2027/3/28",
-          "extra": [
-            "弥生美術館｜東京都"
           ]
         }
       ]
