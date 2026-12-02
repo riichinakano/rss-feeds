@@ -1,5 +1,8 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/12244",
+    "https://www.artagenda.jp/exhibition/detail/12581",
+    "https://www.artagenda.jp/exhibition/detail/13096",
     "https://www.artagenda.jp/exhibition/detail/12967",
     "https://www.artagenda.jp/exhibition/detail/11830",
     "https://www.artagenda.jp/exhibition/detail/13099",
@@ -68,7 +71,6 @@
     "https://www.artagenda.jp/exhibition/detail/13008",
     "https://www.artagenda.jp/exhibition/detail/11910",
     "https://www.artagenda.jp/exhibition/detail/11864",
-    "https://www.artagenda.jp/exhibition/detail/12971",
     "https://www.artagenda.jp/exhibition/detail/12107",
     "https://www.artagenda.jp/exhibition/detail/11586",
     "https://www.artagenda.jp/exhibition/detail/12708",
@@ -482,6 +484,7 @@
     "https://www.artagenda.jp/exhibition/detail/4734",
     "https://www.artagenda.jp/exhibition/detail/3960",
     "https://www.artagenda.jp/exhibition/detail/4402",
+    "https://www.artagenda.jp/exhibition/detail/12971",
     "https://www.artagenda.jp/exhibition/detail/12783",
     "https://www.artagenda.jp/exhibition/detail/11506",
     "https://www.artagenda.jp/exhibition/detail/12756",
@@ -496,12 +499,40 @@
     "https://www.artagenda.jp/exhibition/detail/11549",
     "https://www.artagenda.jp/exhibition/detail/12787",
     "https://www.artagenda.jp/exhibition/detail/12641",
-    "https://www.artagenda.jp/exhibition/detail/12213",
-    "https://www.artagenda.jp/exhibition/detail/12629",
-    "https://www.artagenda.jp/exhibition/detail/11770",
-    "https://www.artagenda.jp/exhibition/detail/12631"
+    "https://www.artagenda.jp/exhibition/detail/12213"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261202T163703Z",
+      "title": "アートアジェンダ 展覧会(2026年12月3日 1:37)",
+      "date": "2026-12-02T16:37:03.364825+00:00",
+      "items": [
+        {
+          "title": "ガウディ：未来をひらく窓",
+          "link": "https://www.artagenda.jp/exhibition/detail/13096",
+          "label": "11/29〜2027/1/22",
+          "extra": [
+            "富山市ガラス美術館｜富山県"
+          ]
+        },
+        {
+          "title": "開館25周年記念展 吉祥百景－祝いのこころ、日本のかたち",
+          "link": "https://www.artagenda.jp/exhibition/detail/12244",
+          "label": "2027/1/16〜2027/3/22",
+          "extra": [
+            "高崎市タワー美術館｜群馬県"
+          ]
+        },
+        {
+          "title": "絵地図と古写真で静岡めぐり",
+          "link": "https://www.artagenda.jp/exhibition/detail/12581",
+          "label": "2027/1/23〜2027/3/7",
+          "extra": [
+            "静岡市歴史博物館｜静岡県"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261201T094611Z",
       "title": "アートアジェンダ 展覧会(2026年12月1日 18:46)",
@@ -925,37 +956,6 @@
           "label": "12/1〜2027/4/11",
           "extra": [
             "北一ヴェネツィア美術館｜北海道"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261119T175829Z",
-      "title": "アートアジェンダ 展覧会(2026年11月20日 2:58)",
-      "date": "2026-11-19T17:58:29.409789+00:00",
-      "items": [
-        {
-          "title": "ARTIST FOCUS #06 中山晃子",
-          "link": "https://www.artagenda.jp/exhibition/detail/12620",
-          "label": "11/7〜2027/1/17",
-          "extra": [
-            "高知県立美術館｜高知県"
-          ]
-        },
-        {
-          "title": "【開館35周年】山口蓬春と春子 ―大正15年から始まる二人の物語―",
-          "link": "https://www.artagenda.jp/exhibition/detail/12253",
-          "label": "11/21〜2027/1/24",
-          "extra": [
-            "山口蓬春記念館｜神奈川県"
-          ]
-        },
-        {
-          "title": "JAGDA国際学生ポスターアワード2026",
-          "link": "https://www.artagenda.jp/exhibition/detail/13063",
-          "label": "11/25〜12/7",
-          "extra": [
-            "国立新美術館｜東京都"
           ]
         }
       ]

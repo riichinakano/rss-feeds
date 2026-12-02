@@ -6,7 +6,19 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 06:29:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:34:59 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月3日 1:34)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261202T163459Z</guid>
+      <pubDate>Wed, 02 Dec 2026 16:34:59 +0000</pubDate>
+      <description>&lt;p&gt;Hugging Face、音声エージェント評価EVA-Benchの9言語版を公開。全9言語で正確性に合格したシナリオは最高12%&lt;br&gt;&lt;a href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"&gt;https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI、能動的なアシスタント「dots」をChatGPT Plusで世界提供。EEA・英国・スイスにも拡大&lt;br&gt;&lt;a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"&gt;https://openai.com/index/bringing-dots-to-more-people-in-chatgpt&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;AWS、AWS AI FactoriesでClaudeを初めてオンプレミス提供。Claude Managed Agentsもプレビュー開始&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"&gt;https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Amazon、2025年モデルのKindle Scribe向けに無料アップデートを提供。音声検索や手書きを整えるauto-refineを追加&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/devices/kindle-scribe-update-new-features"&gt;https://www.aboutamazon.com/news/devices/kindle-scribe-update-new-features&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Claude Managed Agents for Amazon Bedrockがパブリックプレビュー開始。既存のAWS統制下で運用できる&lt;br&gt;&lt;a href="https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"&gt;https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Sakana AIがSakana Startup Programを開始、Antler投資先に1社あたり最大1,500米ドル分のAPIクレジット&lt;br&gt;&lt;a href="https://sakana.ai/startup-program/"&gt;https://sakana.ai/startup-program/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月2日 15:29)</title>
       <link>https://morningaiapp.com</link>
@@ -192,14 +204,6 @@
 &lt;p&gt;AmazonがDecartの推論最適化技術DOSを買い取り、共同創業者3人とチームを迎え入れる契約を締結&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization"&gt;https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Hugging Face、エージェント評価の作り方と公開範囲の決め方を解説。raman-labを例に採点器を壊して確かめる手順を示した&lt;br&gt;&lt;a href="https://huggingface.co/blog/agentic-evals"&gt;https://huggingface.co/blog/agentic-evals&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;CodeRabbit、LeadDev調査で47%のチームがエージェントに自己レビューさせる中、レビュー専用のハーネスが必要と主張&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/how-i-learned-to-stop-worrying-and-trust-agentic-code"&gt;https://www.coderabbit.ai/ja/blog/how-i-learned-to-stop-worrying-and-trust-agentic-code&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年11月23日 10:24)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261123T012419Z</guid>
-      <pubDate>Mon, 23 Nov 2026 01:24:19 +0000</pubDate>
-      <description>&lt;p&gt;OpenAIのJakub Pachocki氏、パープレキシティを業界共通の指標とし安全のための開発上限を設けるよう提案。社内測定値も公開&lt;br&gt;&lt;a href="https://openai.com/index/perplexity-and-intelligence"&gt;https://openai.com/index/perplexity-and-intelligence&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;CodeRabbitがFable 5.2とGPT-6.2 Astra・Solをコードレビューで比較。検出最多はFable、nitpick最少は低推論のSol&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/fable-5-2-vs-gpt-6-2-astra-sol"&gt;https://www.coderabbit.ai/ja/blog/fable-5-2-vs-gpt-6-2-astra-sol&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

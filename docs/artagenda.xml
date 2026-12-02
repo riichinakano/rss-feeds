@@ -6,7 +6,16 @@
     <description>アートアジェンダ 展覧会 の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/artagenda.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 01 Dec 2026 09:46:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:37:03 +0000</lastBuildDate>
+    <item>
+      <title>アートアジェンダ 展覧会(2026年12月3日 1:37)</title>
+      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
+      <guid isPermaLink="false">artagenda-20261202T163703Z</guid>
+      <pubDate>Wed, 02 Dec 2026 16:37:03 +0000</pubDate>
+      <description>&lt;p&gt;[11/29〜2027/1/22] ガウディ：未来をひらく窓&lt;br&gt;富山市ガラス美術館｜富山県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13096"&gt;https://www.artagenda.jp/exhibition/detail/13096&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[2027/1/16〜2027/3/22] 開館25周年記念展 吉祥百景－祝いのこころ、日本のかたち&lt;br&gt;高崎市タワー美術館｜群馬県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12244"&gt;https://www.artagenda.jp/exhibition/detail/12244&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[2027/1/23〜2027/3/7] 絵地図と古写真で静岡めぐり&lt;br&gt;静岡市歴史博物館｜静岡県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12581"&gt;https://www.artagenda.jp/exhibition/detail/12581&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>アートアジェンダ 展覧会(2026年12月1日 18:46)</title>
       <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
@@ -126,15 +135,6 @@
       <pubDate>Fri, 20 Nov 2026 02:02:36 +0000</pubDate>
       <description>&lt;p&gt;[11/25〜2027/1/31] 所蔵名作展 「近代日本の洋画・日本画」&lt;br&gt;中野美術館｜奈良県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12900"&gt;https://www.artagenda.jp/exhibition/detail/12900&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;[12/1〜2027/4/11] レースガラス展－紡がれる ヴェネツィア伝統の技と美－&lt;br&gt;北一ヴェネツィア美術館｜北海道&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12980"&gt;https://www.artagenda.jp/exhibition/detail/12980&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>アートアジェンダ 展覧会(2026年11月20日 2:58)</title>
-      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
-      <guid isPermaLink="false">artagenda-20261119T175829Z</guid>
-      <pubDate>Thu, 19 Nov 2026 17:58:29 +0000</pubDate>
-      <description>&lt;p&gt;[11/7〜2027/1/17] ARTIST FOCUS #06 中山晃子&lt;br&gt;高知県立美術館｜高知県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12620"&gt;https://www.artagenda.jp/exhibition/detail/12620&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;[11/21〜2027/1/24] 【開館35周年】山口蓬春と春子 ―大正15年から始まる二人の物語―&lt;br&gt;山口蓬春記念館｜神奈川県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12253"&gt;https://www.artagenda.jp/exhibition/detail/12253&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;[11/25〜12/7] JAGDA国際学生ポスターアワード2026&lt;br&gt;国立新美術館｜東京都&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13063"&gt;https://www.artagenda.jp/exhibition/detail/13063&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

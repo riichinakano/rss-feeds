@@ -1,5 +1,11 @@
 {
   "seen": [
+    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+    "https://www.aboutamazon.com/news/devices/kindle-scribe-update-new-features",
+    "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+    "https://sakana.ai/startup-program/",
     "https://sakana.ai/sakana-ai-app/",
     "https://openrouter.ai/blog/tutorials/agent-tracing/",
     "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research",
@@ -493,15 +499,52 @@
     "https://openai.com/index/oracle-apps-in-chatgpt",
     "https://developers.googleblog.com/building-conversational-commerce-with-multi-agent-swarms-on-gcp-a-working-prototype/",
     "https://huggingface.co/blog/allenai/novelty-bench",
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/",
-    "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-    "https://developers.googleblog.com/fast-reliable-a2ui/",
-    "https://microsoft.ai/news/mai-image-2-7-debut/",
-    "https://x.ai/news/grok-bot-sales",
-    "https://a16z.com/databricks-the-future-of-the-firm/",
-    "https://www.vals.ai/blogs/qwen-alibaba-requests"
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261202T163459Z",
+      "title": "Morning AI(2026年12月3日 1:34)",
+      "date": "2026-12-02T16:34:59.430336+00:00",
+      "items": [
+        {
+          "title": "Hugging Face、音声エージェント評価EVA-Benchの9言語版を公開。全9言語で正確性に合格したシナリオは最高12%",
+          "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、能動的なアシスタント「dots」をChatGPT Plusで世界提供。EEA・英国・スイスにも拡大",
+          "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AWS、AWS AI FactoriesでClaudeを初めてオンプレミス提供。Claude Managed Agentsもプレビュー開始",
+          "link": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Amazon、2025年モデルのKindle Scribe向けに無料アップデートを提供。音声検索や手書きを整えるauto-refineを追加",
+          "link": "https://www.aboutamazon.com/news/devices/kindle-scribe-update-new-features",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Claude Managed Agents for Amazon Bedrockがパブリックプレビュー開始。既存のAWS統制下で運用できる",
+          "link": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Sakana AIがSakana Startup Programを開始、Antler投資先に1社あたり最大1,500米ドル分のAPIクレジット",
+          "link": "https://sakana.ai/startup-program/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261202T062926Z",
       "title": "Morning AI(2026年12月2日 15:29)",
@@ -1236,25 +1279,6 @@
         {
           "title": "CodeRabbit、LeadDev調査で47%のチームがエージェントに自己レビューさせる中、レビュー専用のハーネスが必要と主張",
           "link": "https://www.coderabbit.ai/ja/blog/how-i-learned-to-stop-worrying-and-trust-agentic-code",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261123T012419Z",
-      "title": "Morning AI(2026年11月23日 10:24)",
-      "date": "2026-11-23T01:24:19.230384+00:00",
-      "items": [
-        {
-          "title": "OpenAIのJakub Pachocki氏、パープレキシティを業界共通の指標とし安全のための開発上限を設けるよう提案。社内測定値も公開",
-          "link": "https://openai.com/index/perplexity-and-intelligence",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "CodeRabbitがFable 5.2とGPT-6.2 Astra・Solをコードレビューで比較。検出最多はFable、nitpick最少は低推論のSol",
-          "link": "https://www.coderabbit.ai/ja/blog/fable-5-2-vs-gpt-6-2-astra-sol",
           "label": null,
           "extra": []
         }
