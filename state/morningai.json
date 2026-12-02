@@ -1,5 +1,25 @@
 {
   "seen": [
+    "https://sakana.ai/sakana-ai-app/",
+    "https://openrouter.ai/blog/tutorials/agent-tracing/",
+    "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research",
+    "https://blog.box.com/what-im-thankful-after-black-october",
+    "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+    "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+    "https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation",
+    "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries",
+    "https://www.aboutamazon.com/amazon-ergo",
+    "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+    "https://openrouter.ai/blog/tutorials/context-rot/",
+    "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
+    "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+    "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+    "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+    "https://openai.com/index/openai-aws-reinvent-2026",
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
     "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
     "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
     "https://www.aboutamazon.com/news/aws/what-is-aws-amplify",
@@ -479,29 +499,136 @@
     "https://microsoft.ai/news/mai-image-2-7-debut/",
     "https://x.ai/news/grok-bot-sales",
     "https://a16z.com/databricks-the-future-of-the-firm/",
-    "https://www.vals.ai/blogs/qwen-alibaba-requests",
-    "https://sakana.ai/vp-of-gtm-interview/",
-    "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-    "https://openai.com/index/greptile-code-review-codex-astra",
-    "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-    "https://cohere.com/blog/concerning-behaviour-popular-open-weight-ai-model",
-    "https://openai.com/index/introducing-gpt-6-1-terra",
-    "https://openai.com/index/openai-cut-incident-investigation",
-    "https://artificialanalysis.ai/articles/gpt-6-1-terra-pushes-the-cost-efficiency-frontier",
-    "https://openai.com/index/chatgpt-expanding-world-of-work",
-    "https://claude.com/resources/articles/unified-claude-enterprise",
-    "https://blog.google/products-and-platforms/products/gemini/college-student-favorite-features/",
-    "https://a16z.com/let-chaos-reign-and-then-rein-in-chaos/",
-    "https://artificialanalysis.ai/articles/code2video-aa",
-    "https://openai.com/index/fanatics-streamline-fan-experience",
-    "https://www.aboutamazon.com/news/company-news/amazon-q3-2026-earnings-preview",
-    "https://www.anthropic.com/news/s1-sec",
-    "https://blog.box.com/7-signs-you-need-smarter-content-system",
-    "https://ollama.com/blog/speech-models",
-    "https://block.xyz/dessa",
-    "https://www.php.net/archive/2026.php#2026-10-23-1"
+    "https://www.vals.ai/blogs/qwen-alibaba-requests"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261202T062926Z",
+      "title": "Morning AI(2026年12月2日 15:29)",
+      "date": "2026-12-02T06:29:26.054170+00:00",
+      "items": [
+        {
+          "title": "Sakana AI、Sakana Chatをスマホで使える公式アプリ「Sakana AIアプリ」をApp StoreとGoogle Playで無料公開",
+          "link": "https://sakana.ai/sakana-ai-app/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenRouter、エージェント側とBroadcastのスパンをOpenTelemetryで1つのトレースに統合する手順を解説",
+          "link": "https://openrouter.ai/blog/tutorials/agent-tracing/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Amazon、最大1億ドルのAmazon Discovery Labsを発表。Lila SciencesのAI・ロボット実験室で素材研究を加速",
+          "link": "https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Box、「Black October」は頂点ではなく予告編と指摘。「何が実行できるか」の棚卸しやパッチ対応の時間単位化を提言",
+          "link": "https://blog.box.com/what-im-thankful-after-black-october",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "NVIDIAとSpaceX、Vera Rubin NVL72を宇宙仕様にした軌道上データセンター向け「Kyber Galaxy」を共同設計",
+          "link": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AWS、Bedrockに利用者別の支出上限を設けるBedrock Gatewayとコスト最大50%減のsmart routingを追加",
+          "link": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AWSがAIエージェントに企業データの文脈を与える「AWS Context」を一般提供。BBVAでは精度が54%から89%に向上",
+          "link": "https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AWS、Amazon AthenaのエンジンをDuckDBに切り替えプレビュー提供。最大2倍速、100GB以上のクエリはコスト最大50%減",
+          "link": "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Amazon、エージェント型推論モデル「Ergo」をオープンウェイトで公開。7つのコーディングベンチマークすべてで米国製オープンウェイト1位",
+          "link": "https://www.aboutamazon.com/amazon-ergo",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Amazon、SRAMベースのチップでAI推論を高速化する Trainium3SR を発表。Ergo は毎秒最大2,200トークンを出力",
+          "link": "https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenRouter、1Mコンテキストの5モデルでコンテキストロットを検証。失敗回数の集計は約80Kトークンで正答率40%に落ち、コンパクションで改善",
+          "link": "https://openrouter.ai/blog/tutorials/context-rot/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AWS、自律型セキュリティサービスAWS Continuumにサプライチェーン・脅威・エージェント向けの3機能を追加しプレビュー提供",
+          "link": "https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AWSが自然言語で決めたルールを自動推論でAIエージェントに必ず守らせる「AWS Greenlight」をプレビュー提供",
+          "link": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AWSとOpenAIが提携拡大、Amazon BedrockでGPT-6 Cyberを提供し両社の技術者が顧客環境で共同支援",
+          "link": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "GoogleがFamily Linkに会話型アシスタント「Ask Family Link」を搭載。チャットで子どもの端末設定を変更できる",
+          "link": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google DeepMind、細胞の治療応答を予測する CellGemma を Apache 2.0 で公開。ワークステーション GPU 1枚で動く",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAIがAWSとの提携を拡大、BedrockでGPT‑6 Cyberなどのサイバー防御モデルを提供し共同エンジニアリング支援も開始",
+          "link": "https://openai.com/index/openai-aws-reinvent-2026",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "DeepMind、Antigravityに論文データ抽出のDataset Curatorと引用検証のCitation Checkerを追加",
+          "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google DeepMind、細胞の薬剤反応を予測するオープンモデル CellGemma を公開。GPU 1台で仮想スクリーニングを実行できる",
+          "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "エージェントCUGA、GPT-OSS-120Bのままハーネスを改善しVAKRAのmultihop成功率を19%から52.8%に向上",
+          "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261201T094357Z",
       "title": "Morning AI(2026年12月1日 18:43)",
@@ -1128,19 +1255,6 @@
         {
           "title": "CodeRabbitがFable 5.2とGPT-6.2 Astra・Solをコードレビューで比較。検出最多はFable、nitpick最少は低推論のSol",
           "link": "https://www.coderabbit.ai/ja/blog/fable-5-2-vs-gpt-6-2-astra-sol",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261122T165114Z",
-      "title": "Morning AI(2026年11月23日 1:51)",
-      "date": "2026-11-22T16:51:14.992703+00:00",
-      "items": [
-        {
-          "title": "OpenRouter、推論プロバイダーのデータ侵害・ポリシー違反を受け3社を除外。125エンドポイントをZDR対象から外した",
-          "link": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
           "label": null,
           "extra": []
         }
