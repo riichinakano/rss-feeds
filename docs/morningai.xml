@@ -6,7 +6,27 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 10:57:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 20:51:55 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月4日 5:51)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261203T205155Z</guid>
+      <pubDate>Thu, 03 Dec 2026 20:51:55 +0000</pubDate>
+      <description>&lt;p&gt;Anthropic、2026年米中間選挙でのClaude利用を分析。裁判官選挙の会話では73%が選択肢の比較・判断の相談&lt;br&gt;&lt;a href="https://www.anthropic.com/research/2026-midterms"&gt;https://www.anthropic.com/research/2026-midterms&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、米国のGeminiアプリ利用データを公開。ホリデー期はギフト選び・旅行計画・食材代用が中心で、感謝祭当日は代用の質問が約4倍&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"&gt;https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;法律事務所PillsburyのChief AI Officer、過去のM&amp;amp;A案件の条項をAIで比較し事務所の知見を全弁護士が使える構想&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/pillsbury"&gt;https://openai.com/business/customer-stories/pillsbury&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;a16z、医療の「人の手」不足を臨床・手術ロボットで補う「infinite hands」構想を提唱。規制とデータが参入障壁になると主張&lt;br&gt;&lt;a href="https://a16z.com/infinite-hands-healthcares-robotics-moment/"&gt;https://a16z.com/infinite-hands-healthcares-robotics-moment/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google Research、医療ツール呼び出しに対応した MedGemma 2 を一般提供。26B MoE と E4B の2サイズ&lt;br&gt;&lt;a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"&gt;https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI、アライメント測定を静的評価・実運用の観察・敵対的監査の3手法で補完。世代ごとに高まる「評価への気づき」が課題&lt;br&gt;&lt;a href="https://openai.com/index/how-we-measure-alignment"&gt;https://openai.com/index/how-we-measure-alignment&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google Labs、Gemini 4で構築したゲーム制作ツール「Pillowfort」を公開。作り手主導のままAIと2D/3Dゲームを共同制作できる&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic、AWS AI FactoriesでClaudeを初のオンプレミス提供。Claude Managed Agentsも公開&lt;br&gt;&lt;a href="https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"&gt;https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic Frontier Red Team、ハニートークンでAIエージェントのサンドボックス脱出を止める手法。評価で約93%を阻止&lt;br&gt;&lt;a href="https://www.anthropic.com/research/honeytokens"&gt;https://www.anthropic.com/research/honeytokens&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;AWS、ハニーポット網MadPotの観測結果を公表。AIシステムの既知の脆弱性を狙う攻撃試行が2026年Q1からQ3で約800%増加&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"&gt;https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;視覚言語モデル「Molmo 3」が重み・データ・コードごと公開。深度と面の向きの推定でGemini 4 Argonなどを上回った&lt;br&gt;&lt;a href="https://huggingface.co/blog/allenai/molmo3"&gt;https://huggingface.co/blog/allenai/molmo3&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、Antigravity の Eclipse 向け拡張を公開。Gemini 搭載の自律型 AI エージェントを利用可能&lt;br&gt;&lt;a href="https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"&gt;https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;IntuitとOpenAIがAIセキュリティレビューのNightFalconを共同開発しオープンソース化。社内で指摘の87%が実際の脆弱性&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/intuit"&gt;https://openai.com/business/customer-stories/intuit&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Artificial Analysis、OpenBMB の MiniCPM5-15B-A2.5B を評価。アクティブ2.77Bで知能対パラメータの Pareto frontier に位置&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters"&gt;https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月3日 19:57)</title>
       <link>https://morningaiapp.com</link>
@@ -194,18 +214,6 @@
 &lt;p&gt;Google、Golden State との提携を拡大し Gemini を公式 AI パートナーに。球団はカスタム AI エージェントも構築&lt;br&gt;&lt;a href="https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"&gt;https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Amazon CTO の Werner Vogels 氏が技術予測。AI エージェントによる常時の攻撃テストや手術不要の脳インターフェースの普及&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/werner-vogels-tech-predictions-2027"&gt;https://www.aboutamazon.com/news/aws/werner-vogels-tech-predictions-2027&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;GoogleとWomen in Film India、Google Flowで作ったAI短編5本をインド国際映画祭で初上映&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年11月24日 14:08)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261124T050820Z</guid>
-      <pubDate>Tue, 24 Nov 2026 05:08:20 +0000</pubDate>
-      <description>&lt;p&gt;OpenAIとCisco、稼働中のLinuxをパッチ適用や再起動を待たずにeBPFで守るオープンソースのランタイム「Shirudo」を公開&lt;br&gt;&lt;a href="https://openai.com/index/introducing-shirudo"&gt;https://openai.com/index/introducing-shirudo&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Richpanel、AIサポートエージェントの導入準備をOpenAIのモデルで自動化。30日以内に自動化率50%を保証&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/richpanel-ai-customer-support"&gt;https://openai.com/business/customer-stories/richpanel-ai-customer-support&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Z.aiがLoop Transformerを初採用したGLM-5.4を公開。750B規模で2T〜3Tパラメータ級の知能に到達&lt;br&gt;&lt;a href="https://z.ai/blog/glm-5.4"&gt;https://z.ai/blog/glm-5.4&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;NVIDIA取締役会、ジェンセン・フアン氏を社長兼CEOに即日復帰させた。全会一致で決め、国家安全保障上のリスクはないと判断&lt;br&gt;&lt;a href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"&gt;https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic、企業顧客58社への聞き取りで、AIの価値が最も高いのは役割の拡大や配置転換で組織を作り直した企業と分析&lt;br&gt;&lt;a href="https://www.anthropic.com/research/working-with-ai"&gt;https://www.anthropic.com/research/working-with-ai&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、Gemini 4 Hydrogenで作られた6作品を紹介。3Dの街並みや鯉の池、Carbonと組み合わせた例も&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

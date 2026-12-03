@@ -1,5 +1,19 @@
 {
   "seen": [
+    "https://www.anthropic.com/research/2026-midterms",
+    "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "https://openai.com/business/customer-stories/pillsbury",
+    "https://a16z.com/infinite-hands-healthcares-robotics-moment/",
+    "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "https://openai.com/index/how-we-measure-alignment",
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+    "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+    "https://www.anthropic.com/research/honeytokens",
+    "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+    "https://huggingface.co/blog/allenai/molmo3",
+    "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+    "https://openai.com/business/customer-stories/intuit",
+    "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters",
     "https://huggingface.co/blog/qvac/visionpsy2-blog",
     "https://openai.com/index/joint-statement-post-quantum-cryptography",
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
@@ -485,23 +499,100 @@
     "https://openai.com/index/the-future-of-the-firm",
     "https://claude.com/resources/articles/idc-brings-quanta-into-claude-and-adopts-claude-across-the-company",
     "https://developers.googleblog.com/hill-climbing-agent-quality-with-agents-cli-evaluation/",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/",
-    "https://blog.google/products-and-platforms/platforms/android/xreal-aura/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
-    "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-    "https://claude.com/resources/articles/introducing-artifacts-for-legal-work",
-    "https://www.aboutamazon.com/news/innovation/trainium-ai-chip-prime-360-nba-highlights",
-    "https://artificialanalysis.ai/articles/github-copilot-fusion-orchestrates-anthropic-and-openai-models-to-balance-performance-and-cost",
-    "https://openai.com/index/legora",
-    "https://openrouter.ai/blog/tutorials/claude-529-overloaded/",
-    "https://claude.com/resources/articles/how-to-manage-costs-and-demonstrate-roi-for-claude-code-on-google-cloud",
-    "https://a16z.com/the-new-security-agenda/",
-    "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
-    "https://www.aboutamazon.com/news/devices/new-alexa-devices-2026",
-    "https://openai.com/index/legora-agentic-operating-system-for-legal-work",
-    "https://www.vals.ai/blogs/can-ai-get-immigration-right"
+    "https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261203T205155Z",
+      "title": "Morning AI(2026年12月4日 5:51)",
+      "date": "2026-12-03T20:51:55.341149+00:00",
+      "items": [
+        {
+          "title": "Anthropic、2026年米中間選挙でのClaude利用を分析。裁判官選挙の会話では73%が選択肢の比較・判断の相談",
+          "link": "https://www.anthropic.com/research/2026-midterms",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、米国のGeminiアプリ利用データを公開。ホリデー期はギフト選び・旅行計画・食材代用が中心で、感謝祭当日は代用の質問が約4倍",
+          "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "法律事務所PillsburyのChief AI Officer、過去のM&A案件の条項をAIで比較し事務所の知見を全弁護士が使える構想",
+          "link": "https://openai.com/business/customer-stories/pillsbury",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "a16z、医療の「人の手」不足を臨床・手術ロボットで補う「infinite hands」構想を提唱。規制とデータが参入障壁になると主張",
+          "link": "https://a16z.com/infinite-hands-healthcares-robotics-moment/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google Research、医療ツール呼び出しに対応した MedGemma 2 を一般提供。26B MoE と E4B の2サイズ",
+          "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、アライメント測定を静的評価・実運用の観察・敵対的監査の3手法で補完。世代ごとに高まる「評価への気づき」が課題",
+          "link": "https://openai.com/index/how-we-measure-alignment",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google Labs、Gemini 4で構築したゲーム制作ツール「Pillowfort」を公開。作り手主導のままAIと2D/3Dゲームを共同制作できる",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic、AWS AI FactoriesでClaudeを初のオンプレミス提供。Claude Managed Agentsも公開",
+          "link": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic Frontier Red Team、ハニートークンでAIエージェントのサンドボックス脱出を止める手法。評価で約93%を阻止",
+          "link": "https://www.anthropic.com/research/honeytokens",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AWS、ハニーポット網MadPotの観測結果を公表。AIシステムの既知の脆弱性を狙う攻撃試行が2026年Q1からQ3で約800%増加",
+          "link": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "視覚言語モデル「Molmo 3」が重み・データ・コードごと公開。深度と面の向きの推定でGemini 4 Argonなどを上回った",
+          "link": "https://huggingface.co/blog/allenai/molmo3",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、Antigravity の Eclipse 向け拡張を公開。Gemini 搭載の自律型 AI エージェントを利用可能",
+          "link": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "IntuitとOpenAIがAIセキュリティレビューのNightFalconを共同開発しオープンソース化。社内で指摘の87%が実際の脆弱性",
+          "link": "https://openai.com/business/customer-stories/intuit",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Artificial Analysis、OpenBMB の MiniCPM5-15B-A2.5B を評価。アクティブ2.77Bで知能対パラメータの Pareto frontier に位置",
+          "link": "https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261203T105702Z",
       "title": "Morning AI(2026年12月3日 19:57)",
@@ -1248,49 +1339,6 @@
         {
           "title": "GoogleとWomen in Film India、Google Flowで作ったAI短編5本をインド国際映画祭で初上映",
           "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow/",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261124T050820Z",
-      "title": "Morning AI(2026年11月24日 14:08)",
-      "date": "2026-11-24T05:08:20.736896+00:00",
-      "items": [
-        {
-          "title": "OpenAIとCisco、稼働中のLinuxをパッチ適用や再起動を待たずにeBPFで守るオープンソースのランタイム「Shirudo」を公開",
-          "link": "https://openai.com/index/introducing-shirudo",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Richpanel、AIサポートエージェントの導入準備をOpenAIのモデルで自動化。30日以内に自動化率50%を保証",
-          "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Z.aiがLoop Transformerを初採用したGLM-5.4を公開。750B規模で2T〜3Tパラメータ級の知能に到達",
-          "link": "https://z.ai/blog/glm-5.4",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "NVIDIA取締役会、ジェンセン・フアン氏を社長兼CEOに即日復帰させた。全会一致で決め、国家安全保障上のリスクはないと判断",
-          "link": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropic、企業顧客58社への聞き取りで、AIの価値が最も高いのは役割の拡大や配置転換で組織を作り直した企業と分析",
-          "link": "https://www.anthropic.com/research/working-with-ai",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、Gemini 4 Hydrogenで作られた6作品を紹介。3Dの街並みや鯉の池、Carbonと組み合わせた例も",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
           "label": null,
           "extra": []
         }
