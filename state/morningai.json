@@ -1,5 +1,24 @@
 {
   "seen": [
+    "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "https://openai.com/business/customer-stories/momentic",
+    "https://openai.com/business/customer-stories/godaddy",
+    "https://openai.com/business/customer-stories/leave-a-nest",
+    "https://openrouter.ai/blog/insights/rag-vs-mcp/",
+    "https://huggingface.co/blog/voice-code-bench",
+    "https://openai.com/index/expanding-our-salesforce-partnership",
+    "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
+    "https://www.anthropic.com/research/wellbeing-ai-use",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+    "https://www.anthropic.com/research/finding-logic-bugs",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "https://www.coderabbit.ai/ja/blog/ai-coding-agents-are-changing-the-economics-of-code-review",
+    "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+    "https://huggingface.co/blog/allenai/molmoweb2",
+    "https://a16z.com/upside-down-hiring/",
     "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
     "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
@@ -480,28 +499,130 @@
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
     "https://www.aboutamazon.com/news/devices/new-alexa-devices-2026",
     "https://openai.com/index/legora-agentic-operating-system-for-legal-work",
-    "https://www.vals.ai/blogs/can-ai-get-immigration-right",
-    "https://www.aboutamazon.com/news/company-news/amazon-software-engineer-role-guideline-ai",
-    "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5",
-    "https://www.anthropic.com/news/expanding-partnership-gsa",
-    "https://openai.com/index/retell-ai",
-    "https://openrouter.ai/blog/announcements/csam-screening/",
-    "https://www.apple.com/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/",
-    "https://www.anthropic.com/research/early-progress-drug-development",
-    "https://claude.com/resources/articles/claude-for-financial-advisors",
-    "https://www.vals.ai/blogs/thomson-exposition",
-    "https://www.anthropic.com/research/agents-judgment-calls",
-    "https://openai.com/index/check-point-daybreak",
-    "https://claude.com/resources/articles/expanding-claude-for-nonprofits",
-    "https://www.anthropic.com/research/discovering-vulnerabilities-with-claude",
-    "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
-    "https://huggingface.co/blog/LiquidAI/lfm3",
-    "https://openai.com/index/oracle-apps-in-chatgpt",
-    "https://developers.googleblog.com/building-conversational-commerce-with-multi-agent-swarms-on-gcp-a-working-prototype/",
-    "https://huggingface.co/blog/allenai/novelty-bench",
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-genie-4/"
+    "https://www.vals.ai/blogs/can-ai-get-immigration-right"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261203T105702Z",
+      "title": "Morning AI(2026年12月3日 19:57)",
+      "date": "2026-12-03T10:57:02.091503+00:00",
+      "items": [
+        {
+          "title": "Tether AI Research、1B未満の端末向けVLM「VisionPsy2」を公開。850M版は4B未満のVLMで最高スコア",
+          "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAIやAmazon、Googleなど8社が共同声明、NISTの耐量子暗号（PQC）標準への早期移行を求める米政府指針を支持",
+          "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AnthropicやGoogleなど8社、NISTの耐量子暗号（PQC）標準への早期移行を促す米国政府の指針を支持する共同声明",
+          "link": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Momentic、GPT‑6.2 SolとGPT‑6 Lunaで製品の変化に合わせて自ら保守されるテストとAI QAエンジニアMoを提供",
+          "link": "https://openai.com/business/customer-stories/momentic",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "GoDaddyがOpenAI Daybreakで侵入テスト基盤を構築。新製品や大きな機能追加のたびにセキュリティテストを自動で実施",
+          "link": "https://openai.com/business/customer-stories/godaddy",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Leave a NestのCIOがOpenAIのdotsを活用。頼まずとも古いスライドを指摘し、変更は本人の確認後に実行",
+          "link": "https://openai.com/business/customer-stories/leave-a-nest",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenRouter、RAGとMCPを3,000商品カタログの40問で比較。MCPツールは40/40、ハイブリッドRAGは16/40の正答",
+          "link": "https://openrouter.ai/blog/insights/rag-vs-mcp/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Hugging Face、Open ASR LeaderboardにVoice Code Benchを追加。WER同程度でも重要な値の一致率に8.5ポイント差",
+          "link": "https://huggingface.co/blog/voice-code-bench",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAIとSalesforceが提携拡大、ChatGPTとdotsでSalesforceの業務を扱える強化版プラグインをベータ提供",
+          "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、企業ユーザー1人あたりの最先端推論モデルへの週間依頼数が約7か月で3.5倍に。全モデル合計の1.4倍を上回る伸び",
+          "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "動的 Google Pay ボタンが保存済みカードの下4桁を表示。採用した PayerMax はコンバージョン率が6.3%向上",
+          "link": "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic、Claudeユーザー約2,000人を調査。ウェルビーイングと関連したのはAIの利用量ではなく意図的な使い方",
+          "link": "https://www.anthropic.com/research/wellbeing-ai-use",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、Gemini 4のCarbon・Hydrogen・Neonで開発者が作った3Dワールドやミニゲームの作例を紹介",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic Frontier Red Team、Claude Codeのコードレビューでロジックバグ21件中11件を再発見。ファジング等の手法は0件",
+          "link": "https://www.anthropic.com/research/finding-logic-bugs",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、リアルタイム音声モデルGemini 4 Liveを発表。初期遅延を0.39秒に縮め、翻訳モデルも展開",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "コーディングエージェント導入でPR作成数は35.7%増、マージまでは1.99日延長。CodeRabbitがレビューのキュー計測を提案",
+          "link": "https://www.coderabbit.ai/ja/blog/ai-coding-agents-are-changing-the-economics-of-code-review",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、Ironwood 8,192チップのDeepSeek-V3事前学習で通信を隠すbatch-split schedulingを解説",
+          "link": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "視覚型WebエージェントMolmoWeb 2、RLで強化し重みと学習データを公開。27BはOdysseysで46.0%を完全達成",
+          "link": "https://huggingface.co/blog/allenai/molmoweb2",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "a16z、スタートアップ採用は職務でなく人を起点にすべきと主張。トップ人材には即オファーし役割は後から作る方式を提唱",
+          "link": "https://a16z.com/upside-down-hiring/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261202T163459Z",
       "title": "Morning AI(2026年12月3日 1:34)",
@@ -1170,115 +1291,6 @@
         {
           "title": "Google、Gemini 4 Hydrogenで作られた6作品を紹介。3Dの街並みや鯉の池、Carbonと組み合わせた例も",
           "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261123T204925Z",
-      "title": "Morning AI(2026年11月24日 5:49)",
-      "date": "2026-11-23T20:49:25.291805+00:00",
-      "items": [
-        {
-          "title": "OpenAI、脅威モデルとSECURITY.mdを使うCodex Securityのエージェント型セキュリティレビュー運用法を解説",
-          "link": "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、社内法務チーム向けAI活用ウェビナーを公開。ビジネス文脈の連携や再利用できるワークフロー、外部弁護士の活用を議論",
-          "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropic、ゼロデータ保持と両立する不正利用検知「Enterprise Frontier Safeguards」を100社超の顧客と開発",
-          "link": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、Gemini Canvasの4つの使い方を紹介。Webアプリやミニゲームの作成、PDFからのクイズ作成などに使える",
-          "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Claude Platformがlinked billingをベータ公開。APIキーを共有せずClaude API利用料を顧客に直接請求",
-          "link": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Runway、ロボット向けモデルPraxis-1をTrainium3で高速化。次の動作までの待ち時間を104ミリ秒に短縮",
-          "link": "https://www.aboutamazon.com/new/aws/what-is-physical-ai-aws-trainium-robots",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "AWS、AIの安全性はモデルへの信頼でなく封じ込めや独立した監視などの設計で確保すべきと主張。FirecrackerとNitroを例示",
-          "link": "https://www.aboutamazon.com/news/aws/aws-ceo-ai-safety-engineering",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google Research、Transformerの残差接続を一般化するDeepCrossAttentionを発表。同品質に最大3倍速く到達",
-          "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Ai2、ロボット操作向け点追跡ベンチマークRoboTrack-Benchと追跡モデルを公開。主要トラッカーは軒並みスコア低下",
-          "link": "https://huggingface.co/blog/allenai/robotrack",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、検索のAI ModeにGoogle Walletを接続可能に。DriveとGeminiアプリも今後数週間で対応",
-          "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google DeepMind、Gemini 4エージェントとLean形式検証で量子回路を改良。核融合計算コストを11.8分の1に削減",
-          "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "a16z、Danijar Hafner率いるEmboの資金調達をリード。インターネット動画で学ぶ世界モデルでロボットの頭脳を開発",
-          "link": "https://a16z.com/announcement/investing-in-embo/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、Semantic governance policiesでAgentDojoの攻撃成功率を48.7%から0.9%に低減",
-          "link": "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "a16z、4つのAIエージェントで11,307回の購買テストを実施。総コストや返品条件、エージェントが読めるサイトが選ばれる鍵と分析",
-          "link": "https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "AmazonがDecartの推論最適化技術DOSを買い取り、共同創業者3人とチームを迎え入れる契約を締結",
-          "link": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Hugging Face、エージェント評価の作り方と公開範囲の決め方を解説。raman-labを例に採点器を壊して確かめる手順を示した",
-          "link": "https://huggingface.co/blog/agentic-evals",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "CodeRabbit、LeadDev調査で47%のチームがエージェントに自己レビューさせる中、レビュー専用のハーネスが必要と主張",
-          "link": "https://www.coderabbit.ai/ja/blog/how-i-learned-to-stop-worrying-and-trust-agentic-code",
           "label": null,
           "extra": []
         }

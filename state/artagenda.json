@@ -1,5 +1,10 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/13108",
+    "https://www.artagenda.jp/exhibition/detail/12195",
+    "https://www.artagenda.jp/exhibition/detail/12607",
+    "https://www.artagenda.jp/exhibition/detail/12789",
+    "https://www.artagenda.jp/exhibition/detail/12948",
     "https://www.artagenda.jp/exhibition/detail/12244",
     "https://www.artagenda.jp/exhibition/detail/12581",
     "https://www.artagenda.jp/exhibition/detail/13096",
@@ -108,7 +113,6 @@
     "https://www.artagenda.jp/exhibition/detail/12919",
     "https://www.artagenda.jp/exhibition/detail/12029",
     "https://www.artagenda.jp/exhibition/detail/12544",
-    "https://www.artagenda.jp/exhibition/detail/12607",
     "https://www.artagenda.jp/exhibition/detail/12180",
     "https://www.artagenda.jp/exhibition/detail/13032",
     "https://www.artagenda.jp/exhibition/detail/13013",
@@ -426,7 +430,6 @@
     "https://www.artagenda.jp/exhibition/detail/12718",
     "https://www.artagenda.jp/exhibition/detail/11980",
     "https://www.artagenda.jp/exhibition/detail/12751",
-    "https://www.artagenda.jp/exhibition/detail/12789",
     "https://www.artagenda.jp/exhibition/detail/12779",
     "https://www.artagenda.jp/exhibition/detail/12737",
     "https://www.artagenda.jp/exhibition/detail/12740",
@@ -496,12 +499,40 @@
     "https://www.artagenda.jp/exhibition/detail/11747",
     "https://www.artagenda.jp/exhibition/detail/12035",
     "https://www.artagenda.jp/exhibition/detail/12415",
-    "https://www.artagenda.jp/exhibition/detail/11549",
-    "https://www.artagenda.jp/exhibition/detail/12787",
-    "https://www.artagenda.jp/exhibition/detail/12641",
-    "https://www.artagenda.jp/exhibition/detail/12213"
+    "https://www.artagenda.jp/exhibition/detail/11549"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261203T105909Z",
+      "title": "アートアジェンダ 展覧会(2026年12月3日 19:59)",
+      "date": "2026-12-03T10:59:09.992188+00:00",
+      "items": [
+        {
+          "title": "八木一夫、その家族",
+          "link": "https://www.artagenda.jp/exhibition/detail/12195",
+          "label": "12/9〜2027/2/11",
+          "extra": [
+            "千葉市美術館｜千葉県"
+          ]
+        },
+        {
+          "title": "所蔵企画展 祈りのありか",
+          "link": "https://www.artagenda.jp/exhibition/detail/12948",
+          "label": "2027/1/9〜2027/3/28",
+          "extra": [
+            "メナード美術館｜愛知県"
+          ]
+        },
+        {
+          "title": "エコール・ド・パリ ―ユトリロ、フジタ、シャガール",
+          "link": "https://www.artagenda.jp/exhibition/detail/13108",
+          "label": "2027/2/27〜2027/10/11",
+          "extra": [
+            "松岡美術館｜東京都"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261202T163703Z",
       "title": "アートアジェンダ 展覧会(2026年12月3日 1:37)",
@@ -933,29 +964,6 @@
           "label": "2027/1/13〜2027/3/7",
           "extra": [
             "福岡県立美術館｜福岡県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261120T020236Z",
-      "title": "アートアジェンダ 展覧会(2026年11月20日 11:02)",
-      "date": "2026-11-20T02:02:36.744393+00:00",
-      "items": [
-        {
-          "title": "所蔵名作展 「近代日本の洋画・日本画」",
-          "link": "https://www.artagenda.jp/exhibition/detail/12900",
-          "label": "11/25〜2027/1/31",
-          "extra": [
-            "中野美術館｜奈良県"
-          ]
-        },
-        {
-          "title": "レースガラス展－紡がれる ヴェネツィア伝統の技と美－",
-          "link": "https://www.artagenda.jp/exhibition/detail/12980",
-          "label": "12/1〜2027/4/11",
-          "extra": [
-            "北一ヴェネツィア美術館｜北海道"
           ]
         }
       ]
