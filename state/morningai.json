@@ -1,5 +1,9 @@
 {
   "seen": [
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water",
+    "https://www.aboutamazon.com/news/sustainability/closed-loop-cooling-amazon-data-center-water-efficiency",
+    "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
     "https://huggingface.co/blog/qwen4",
     "https://openrouter.ai/blog/tutorials/agent-memory/",
     "https://microsoft.ai/news/introducing-mai-cyber-2-flash/",
@@ -495,13 +499,40 @@
     "https://a16z.com/american-dynamism-50-2026/",
     "https://huggingface.co/blog/anydecisionmodel",
     "https://sakana.ai/us-midterms-analysis/",
-    "https://sakana.ai/api-platform-earlyaccess/",
-    "https://openrouter.ai/blog/tutorials/extract-tables-from-pdf-llm/",
-    "https://felixrieseberg.com/hunger-beats-tenure-advice-for-junior-engineers/",
-    "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-    "https://openai.com/index/openai-servicenow-partnership-expansion"
+    "https://sakana.ai/api-platform-earlyaccess/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261204T174021Z",
+      "title": "Morning AI(2026年12月5日 2:40)",
+      "date": "2026-12-04T17:40:21.063980+00:00",
+      "items": [
+        {
+          "title": "Multiverse Computing、π0.5を約60%圧縮したVLA「Ash」を公開。元モデルより高成績で8GBのJetsonでも動作",
+          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Amazon、データセンターを拠点ごとの気候や水事情に合わせて冷却し、水効率は業界平均の7倍",
+          "link": "https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Amazon、データセンターの水使用は「クローズドループ冷却」でなくWUEで評価すべきと主張。全施設への一律義務化に反対",
+          "link": "https://www.aboutamazon.com/news/sustainability/closed-loop-cooling-amazon-data-center-water-efficiency",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "IDC調査、Claude Codeを使う米国企業4社で開発者の作業時間を平均46.7%削減、1人あたり週18.7時間分の余力と推計",
+          "link": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261204T103032Z",
       "title": "Morning AI(2026年12月4日 19:30)",
@@ -1248,91 +1279,6 @@
         {
           "title": "IBM ResearchのCUGAでヒンディー語などの音声エージェントを構築。多言語埋め込みで英語の資料1つから回答できる",
           "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261125T035650Z",
-      "title": "Morning AI(2026年11月25日 12:56)",
-      "date": "2026-11-25T03:56:50.296708+00:00",
-      "items": [
-        {
-          "title": "Vals AI、チャットボットの推論トレースを分析。10代の危険に気づいても支援を計画したのは50%で、推論では安全性を判定できない",
-          "link": "https://www.vals.ai/blogs/teen-chatbot-reasoning-traces",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Mantic、Tinkerで学習したInkling 2 SmallでFable 5.2 (medium)並みの予測精度をコスト15分の1で実現",
-          "link": "https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Sakana AI、LLM「Sakana Namazu Small」を発表。25ベンチマーク平均で約4倍規模のNemotron 3 Superを上回る",
-          "link": "https://sakana.ai/namazu-small/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、本番障害の調査にCodexを組み込む手順を解説。読み取り専用で監視基盤に接続し、人間の承認を経て修正を適用",
-          "link": "https://developers.openai.com/blog/production-monitoring-with-codex",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Clay、CodexとChatGPTのプラグインで営業担当者に顧客データを提供。GPT‑6 Solを主力にAstraとLunaを使い分け",
-          "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、Agent Retrievalのmanaged ingestionでPDFや動画を取り込みコード不要で検索する方法を解説",
-          "link": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、GPT‑6 が専用の生物学モデルなしでタンパク質を設計できると報告。GPT‑6.2 の設計は5つの標的すべてで結合の兆候",
-          "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "claude.dev、管理者権限なしでClaude Shipの/shipと/stewardにPRのCI失敗やコンフリクト対応を任せる方法",
-          "link": "https://claude.dev/blog/the-work-after-you-open-a-pr/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google DeepMind、LLMが日常的な質問に毎回正答できるかを測るHumanity’s First ExamをKaggleで公開",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "iFood、コーディングエージェントをAPIで非同期実行する社内基盤を構築。15,000のリポジトリに展開",
-          "link": "https://openai.com/business/customer-stories/ifood",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Intentful、ChatGPTのdotで約300サイトの調査から提案書作成までを数日から数時間に短縮。重要な連絡も先回りで通知",
-          "link": "https://openai.com/business/customer-stories/intentful-dots",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "アマチュア天文家2人がCodexとAstraで公開望遠鏡データから系外惑星候補を発見、SETI研究所が2つの信号を独立に検出",
-          "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Claude、MCPサーバーがツールと一緒にスキルを配布できるSkills over MCPをパブリックベータで公開",
-          "link": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
           "label": null,
           "extra": []
         }
