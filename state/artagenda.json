@@ -1,5 +1,12 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/13073",
+    "https://www.artagenda.jp/exhibition/detail/13109",
+    "https://www.artagenda.jp/exhibition/detail/12269",
+    "https://www.artagenda.jp/exhibition/detail/12205",
+    "https://www.artagenda.jp/exhibition/detail/13115",
+    "https://www.artagenda.jp/exhibition/detail/12260",
+    "https://www.artagenda.jp/exhibition/detail/12092",
     "https://www.artagenda.jp/exhibition/detail/12878",
     "https://www.artagenda.jp/exhibition/detail/12751",
     "https://www.artagenda.jp/exhibition/detail/11760",
@@ -492,16 +499,72 @@
     "https://www.artagenda.jp/exhibition/detail/11506",
     "https://www.artagenda.jp/exhibition/detail/12756",
     "https://www.artagenda.jp/exhibition/detail/12649",
-    "https://www.artagenda.jp/exhibition/detail/12248",
-    "https://www.artagenda.jp/exhibition/detail/12580",
-    "https://www.artagenda.jp/exhibition/detail/12166",
-    "https://www.artagenda.jp/exhibition/detail/12235",
-    "https://www.artagenda.jp/exhibition/detail/11747",
-    "https://www.artagenda.jp/exhibition/detail/12035",
-    "https://www.artagenda.jp/exhibition/detail/12415",
-    "https://www.artagenda.jp/exhibition/detail/11549"
+    "https://www.artagenda.jp/exhibition/detail/12248"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261204T103241Z",
+      "title": "アートアジェンダ 展覧会(2026年12月4日 19:32)",
+      "date": "2026-12-04T10:32:41.602244+00:00",
+      "items": [
+        {
+          "title": "丸山雅秋・湯川雅紀",
+          "link": "https://www.artagenda.jp/exhibition/detail/13073",
+          "label": "12/5〜2027/2/28",
+          "extra": [
+            "カスヤの森現代美術館｜神奈川県"
+          ]
+        },
+        {
+          "title": "小松宏誠展 光と影のモビール 重なって雨になる",
+          "link": "https://www.artagenda.jp/exhibition/detail/12260",
+          "label": "12/19〜2027/2/14",
+          "extra": [
+            "大垣市スイトピアセンター アートギャラリー｜岐阜県"
+          ]
+        },
+        {
+          "title": "収集という名の創造",
+          "link": "https://www.artagenda.jp/exhibition/detail/12092",
+          "label": "2027/1/5〜2027/3/14",
+          "extra": [
+            "静岡市立芹沢銈介美術館｜静岡県"
+          ]
+        },
+        {
+          "title": "茶の湯の美 ─千利休が開いた世界─",
+          "link": "https://www.artagenda.jp/exhibition/detail/12269",
+          "label": "2027/1/17〜2027/3/22",
+          "extra": [
+            "和泉市久保惣記念美術館｜大阪府"
+          ]
+        },
+        {
+          "title": "特別展 京の百景",
+          "link": "https://www.artagenda.jp/exhibition/detail/12205",
+          "label": "2027/1/23〜2027/3/14",
+          "extra": [
+            "浜松市秋野不矩美術館｜静岡県"
+          ]
+        },
+        {
+          "title": "所蔵品展 慈愛の心Ⅴ～ 空 ～",
+          "link": "https://www.artagenda.jp/exhibition/detail/13115",
+          "label": "2027/3/20〜2027/3/31",
+          "extra": [
+            "浜松市秋野不矩美術館｜静岡県"
+          ]
+        },
+        {
+          "title": "善光寺御開帳記念 ― 祈りの美 国宝、重文が紡ぐ名刀物語",
+          "link": "https://www.artagenda.jp/exhibition/detail/13109",
+          "label": "2027/4/17〜2027/6/15",
+          "extra": [
+            "長野県立美術館｜長野県"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261203T105909Z",
       "title": "アートアジェンダ 展覧会(2026年12月3日 19:59)",
@@ -925,45 +988,6 @@
           "label": "2027/1/8〜2027/2/25",
           "extra": [
             "清須市はるひ美術館｜愛知県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261120T173048Z",
-      "title": "アートアジェンダ 展覧会(2026年11月21日 2:30)",
-      "date": "2026-11-20T17:30:48.125167+00:00",
-      "items": [
-        {
-          "title": "令和8年度首里城正殿完成記念事業 博物館特別展「首里城―琉球の御城―」",
-          "link": "https://www.artagenda.jp/exhibition/detail/12982",
-          "label": "12/1〜2027/1/31",
-          "extra": [
-            "沖縄県立博物館・美術館（おきみゅー）｜沖縄県"
-          ]
-        },
-        {
-          "title": "体感型デジタルアート劇場新作『ファン・ゴッホ ひまわりの情熱ファン・ゴッホ ひまわりの…",
-          "link": "https://www.artagenda.jp/exhibition/detail/13067",
-          "label": "12/19〜2027/8/30",
-          "extra": [
-            "角川武蔵野ミュージアム｜埼玉県"
-          ]
-        },
-        {
-          "title": "新春展「意外とかわいい樂焼の世界」",
-          "link": "https://www.artagenda.jp/exhibition/detail/12966",
-          "label": "2027/1/8〜2027/4/18",
-          "extra": [
-            "樂美術館｜京都府"
-          ]
-        },
-        {
-          "title": "ねこ∞（づくし）―浮世絵のなかのねこたち",
-          "link": "https://www.artagenda.jp/exhibition/detail/12623",
-          "label": "2027/1/13〜2027/3/7",
-          "extra": [
-            "福岡県立美術館｜福岡県"
           ]
         }
       ]

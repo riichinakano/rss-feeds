@@ -6,7 +6,19 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 03 Dec 2026 20:51:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:30:32 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月4日 19:30)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261204T103032Z</guid>
+      <pubDate>Fri, 04 Dec 2026 10:30:32 +0000</pubDate>
+      <description>&lt;p&gt;Alibaba の Qwen チームが Qwen4-35B-A3B を公開。アクティブ約3.8Bで1Mトークン文脈と画像・動画入力に対応&lt;br&gt;&lt;a href="https://huggingface.co/blog/qwen4"&gt;https://huggingface.co/blog/qwen4&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenRouter、エージェント記憶の4設計を12セッションで比較。要約ノートは全履歴と同等の正答率で1リクエストのトークンは1%未満&lt;br&gt;&lt;a href="https://openrouter.ai/blog/tutorials/agent-memory/"&gt;https://openrouter.ai/blog/tutorials/agent-memory/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Microsoftのセキュリティ特化モデル「MAI Cyber 2 Flash」、GPT-6 Astra超えをタスクあたり2%未満のコストで実現&lt;br&gt;&lt;a href="https://microsoft.ai/news/introducing-mai-cyber-2-flash/"&gt;https://microsoft.ai/news/introducing-mai-cyber-2-flash/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、11月のAI発表を総括。Gemini 4 Neon・Carbon・Hydrogenの3モデルを投入し、検索やTasksにも展開&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"&gt;https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Box、NSAの勧告などを受け導入を前倒し。app.box.comなど顧客向けエンドポイントでハイブリッド耐量子鍵交換に対応&lt;br&gt;&lt;a href="https://blog.box.com/accelerating-cryptographic-resilience-box"&gt;https://blog.box.com/accelerating-cryptographic-resilience-box&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Mistral、車両の前面衝突による変形を数秒で予測する物理基盤モデル「Mistral Crash Dynamics」をプレビュー公開&lt;br&gt;&lt;a href="https://mistral.ai/news/mistral-crash-dynamics/"&gt;https://mistral.ai/news/mistral-crash-dynamics/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月4日 5:51)</title>
       <link>https://morningaiapp.com</link>
@@ -201,19 +213,6 @@
 &lt;p&gt;Intentful、ChatGPTのdotで約300サイトの調査から提案書作成までを数日から数時間に短縮。重要な連絡も先回りで通知&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/intentful-dots"&gt;https://openai.com/business/customer-stories/intentful-dots&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;アマチュア天文家2人がCodexとAstraで公開望遠鏡データから系外惑星候補を発見、SETI研究所が2つの信号を独立に検出&lt;br&gt;&lt;a href="https://openai.com/index/searching-for-distant-planets-with-astra"&gt;https://openai.com/index/searching-for-distant-planets-with-astra&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Claude、MCPサーバーがツールと一緒にスキルを配布できるSkills over MCPをパブリックベータで公開&lt;br&gt;&lt;a href="https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"&gt;https://claude.com/resources/articles/skills-over-mcp-tasks-and-more&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年11月25日 4:53)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261124T195300Z</guid>
-      <pubDate>Tue, 24 Nov 2026 19:53:00 +0000</pubDate>
-      <description>&lt;p&gt;Google、Gemini 4 Neonで開発者が作った3D地球やブラックホールのシェーダーなど5作品を紹介&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;KPMG、Enterprise Frontier Safeguardsでデータを自社管理下に留めたまま規制産業の案件にAI導入を加速できる&lt;br&gt;&lt;a href="https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data"&gt;https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face、Microduckの歩行ポリシーを固定したままToFセンサーで障害物回避を学習し実機展開する手順を公開&lt;br&gt;&lt;a href="https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance"&gt;https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;CodeRabbit、エージェントによるセキュリティスキャンのハーネス設計を解説。確認した範囲を記録し、指摘は独立したモデルで検証&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/how-we-build-a-security-harness-that-finds-real-vulnerabilities"&gt;https://www.coderabbit.ai/ja/blog/how-we-build-a-security-harness-that-finds-real-vulnerabilities&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、Golden State との提携を拡大し Gemini を公式 AI パートナーに。球団はカスタム AI エージェントも構築&lt;br&gt;&lt;a href="https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"&gt;https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Amazon CTO の Werner Vogels 氏が技術予測。AI エージェントによる常時の攻撃テストや手術不要の脳インターフェースの普及&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/werner-vogels-tech-predictions-2027"&gt;https://www.aboutamazon.com/news/aws/werner-vogels-tech-predictions-2027&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;GoogleとWomen in Film India、Google Flowで作ったAI短編5本をインド国際映画祭で初上映&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-labs/women-in-film-india-google-flow/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
