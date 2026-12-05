@@ -1,5 +1,6 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/13124",
     "https://www.artagenda.jp/exhibition/detail/12562",
     "https://www.artagenda.jp/exhibition/detail/11677",
     "https://www.artagenda.jp/exhibition/detail/12088",
@@ -498,10 +499,24 @@
     "https://www.artagenda.jp/exhibition/detail/4402",
     "https://www.artagenda.jp/exhibition/detail/12971",
     "https://www.artagenda.jp/exhibition/detail/12783",
-    "https://www.artagenda.jp/exhibition/detail/11506",
-    "https://www.artagenda.jp/exhibition/detail/12756"
+    "https://www.artagenda.jp/exhibition/detail/11506"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261205T174428Z",
+      "title": "アートアジェンダ 展覧会(2026年12月6日 2:44)",
+      "date": "2026-12-05T17:44:28.889988+00:00",
+      "items": [
+        {
+          "title": "秋田県立美術館×軽井沢安東美術館 交流展 藤田嗣治が愛したマドレーヌ・ルクー",
+          "link": "https://www.artagenda.jp/exhibition/detail/13124",
+          "label": "2027/2/13〜2027/6/20",
+          "extra": [
+            "軽井沢安東美術館｜長野県"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261204T174236Z",
       "title": "アートアジェンダ 展覧会(2026年12月5日 2:42)",
@@ -933,61 +948,6 @@
           "label": "2027/1/9〜2027/4/11",
           "extra": [
             "北海道立近代美術館｜北海道"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261124T051028Z",
-      "title": "アートアジェンダ 展覧会(2026年11月24日 14:10)",
-      "date": "2026-11-24T05:10:28.349252+00:00",
-      "items": [
-        {
-          "title": "高橋和希原画展 YU-GI-OH! ART WORKS",
-          "link": "https://www.artagenda.jp/exhibition/detail/12920",
-          "label": "12/12〜2027/2/21",
-          "extra": [
-            "CREATIVE MUSEUM TOKYO｜東京都"
-          ]
-        },
-        {
-          "title": "第119回 ⽇展京都展",
-          "link": "https://www.artagenda.jp/exhibition/detail/11952",
-          "label": "12/19〜2027/1/16",
-          "extra": [
-            "京都市京セラ美術館｜京都府"
-          ]
-        },
-        {
-          "title": "企画展 古写経 祈りの美",
-          "link": "https://www.artagenda.jp/exhibition/detail/11883",
-          "label": "2027/1/5〜2027/1/31",
-          "extra": [
-            "徳川美術館｜愛知県"
-          ]
-        },
-        {
-          "title": "辰野登恵子 多次元の絵画",
-          "link": "https://www.artagenda.jp/exhibition/detail/11870",
-          "label": "2027/1/16〜2027/3/22",
-          "extra": [
-            "長野県立美術館｜長野県"
-          ]
-        },
-        {
-          "title": "企画展 大名もあそぶ",
-          "link": "https://www.artagenda.jp/exhibition/detail/11885",
-          "label": "2027/2/6〜2027/4/4",
-          "extra": [
-            "徳川美術館｜愛知県"
-          ]
-        },
-        {
-          "title": "特別展 尾張徳川家の雛まつり（2027年・第40回）",
-          "link": "https://www.artagenda.jp/exhibition/detail/11884",
-          "label": "2027/2/6〜2027/4/4",
-          "extra": [
-            "徳川美術館｜愛知県"
           ]
         }
       ]
