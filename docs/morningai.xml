@@ -6,7 +6,18 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 17:40:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:46:03 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月5日 11:46)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261205T024603Z</guid>
+      <pubDate>Sat, 05 Dec 2026 02:46:03 +0000</pubDate>
+      <description>&lt;p&gt;Sierra、Codexで社内AI基盤Pineconeのロールベースアクセス制御を2日で構築。Codexなしなら3か月の見積もり&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex"&gt;https://openai.com/business/customer-stories/sierra-internal-ai-codex&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Vals AI、社内のエージェント評価基盤Valkyrieを一般公開。ベンチマークごとに別だったハーネスを1つのホスト型基盤に統合&lt;br&gt;&lt;a href="https://www.vals.ai/blogs/valkyrie"&gt;https://www.vals.ai/blogs/valkyrie&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic、OpenAIに応じ事前学習loss曲線を公開。lossのみでの開発ペース制限はRL偏重を招くとし、ECIなど複数指標の併用を提案&lt;br&gt;&lt;a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"&gt;https://www.anthropic.com/research/measuring-capabilities-pacing-frontier&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google Research、推論過程の注釈なしで問題と答えのペアだけから推論モデルを1段階で学習する手法 GARL を発表&lt;br&gt;&lt;a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"&gt;https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI、カリフォルニア州と州全体契約。州・地方機関はChatGPT Enterpriseを月額料金なし・利用料50%割引で利用できる&lt;br&gt;&lt;a href="https://openai.com/index/expanding-ai-access-california-government"&gt;https://openai.com/index/expanding-ai-access-california-government&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月5日 2:40)</title>
       <link>https://morningaiapp.com</link>
@@ -192,18 +203,6 @@
 &lt;p&gt;OpenRouter、自社MCPサーバーをコネクタに追加しClaudeから画像モデル74種で画像を生成する方法を解説&lt;br&gt;&lt;a href="https://openrouter.ai/blog/tutorials/can-claude-generate-images/"&gt;https://openrouter.ai/blog/tutorials/can-claude-generate-images/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Ai2、科学者17人への聞き取りをもとに、研究用AIエージェントの用途や評価基準は科学者と共に決めるべきと提言&lt;br&gt;&lt;a href="https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"&gt;https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;GitHub、Copilot appのセッションを会話・変更・worktreeごとVS Codeで引き継ぐ手順を解説&lt;br&gt;&lt;a href="https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/"&gt;https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年11月26日 3:56)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261125T185649Z</guid>
-      <pubDate>Wed, 25 Nov 2026 18:56:49 +0000</pubDate>
-      <description>&lt;p&gt;Google Research、隠れた動機を正解に置くマルチエージェント評価を公開。12のLLMはユーザー越しだと動機推定の精度が低下&lt;br&gt;&lt;a href="https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/"&gt;https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face、エージェントの実験でInkling 2 MiniをRTX PRO 6000 1枚で190.6 tok/sに高速化&lt;br&gt;&lt;a href="https://huggingface.co/blog/inkling-2-mini-inference-hillclimb"&gt;https://huggingface.co/blog/inkling-2-mini-inference-hillclimb&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;DeepMind、Google Antigravity向けMass Spec Skillsを公開。軽量モデルでもMS/MSから約97%の精度で分子を同定&lt;br&gt;&lt;a href="https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"&gt;https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic、本番システムを検証器にしてMessages APIをPythonからRustへ移行。リクエストあたりCPUを約70%削減&lt;br&gt;&lt;a href="https://www.anthropic.com/research/migrating-api-to-rust"&gt;https://www.anthropic.com/research/migrating-api-to-rust&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Cloudflare、Search for Agentsを開始。トグル1つでサイトを索引化し、自ドメインでエージェントに検索を公開&lt;br&gt;&lt;a href="https://blog.cloudflare.com/search-for-agents/"&gt;https://blog.cloudflare.com/search-for-agents/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;IBM ResearchのCUGAでヒンディー語などの音声エージェントを構築。多言語埋め込みで英語の資料1つから回答できる&lt;br&gt;&lt;a href="https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga"&gt;https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

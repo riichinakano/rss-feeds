@@ -1,5 +1,10 @@
 {
   "seen": [
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "https://www.vals.ai/blogs/valkyrie",
+    "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "https://openai.com/index/expanding-ai-access-california-government",
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
     "https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water",
     "https://www.aboutamazon.com/news/sustainability/closed-loop-cooling-amazon-data-center-water-efficiency",
@@ -494,14 +499,46 @@
     "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/",
     "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/",
     "https://huggingface.co/blog/announcing-project-protostar",
-    "https://huggingface.co/blog/mistral-large4",
-    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-    "https://a16z.com/american-dynamism-50-2026/",
-    "https://huggingface.co/blog/anydecisionmodel",
-    "https://sakana.ai/us-midterms-analysis/",
-    "https://sakana.ai/api-platform-earlyaccess/"
+    "https://huggingface.co/blog/mistral-large4"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261205T024603Z",
+      "title": "Morning AI(2026年12月5日 11:46)",
+      "date": "2026-12-05T02:46:03.053737+00:00",
+      "items": [
+        {
+          "title": "Sierra、Codexで社内AI基盤Pineconeのロールベースアクセス制御を2日で構築。Codexなしなら3か月の見積もり",
+          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Vals AI、社内のエージェント評価基盤Valkyrieを一般公開。ベンチマークごとに別だったハーネスを1つのホスト型基盤に統合",
+          "link": "https://www.vals.ai/blogs/valkyrie",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic、OpenAIに応じ事前学習loss曲線を公開。lossのみでの開発ペース制限はRL偏重を招くとし、ECIなど複数指標の併用を提案",
+          "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google Research、推論過程の注釈なしで問題と答えのペアだけから推論モデルを1段階で学習する手法 GARL を発表",
+          "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、カリフォルニア州と州全体契約。州・地方機関はChatGPT Enterpriseを月額料金なし・利用料50%割引で利用できる",
+          "link": "https://openai.com/index/expanding-ai-access-california-government",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261204T174021Z",
       "title": "Morning AI(2026年12月5日 2:40)",
@@ -1236,49 +1273,6 @@
         {
           "title": "GitHub、Copilot appのセッションを会話・変更・worktreeごとVS Codeで引き継ぐ手順を解説",
           "link": "https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261125T185649Z",
-      "title": "Morning AI(2026年11月26日 3:56)",
-      "date": "2026-11-25T18:56:49.654291+00:00",
-      "items": [
-        {
-          "title": "Google Research、隠れた動機を正解に置くマルチエージェント評価を公開。12のLLMはユーザー越しだと動機推定の精度が低下",
-          "link": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Hugging Face、エージェントの実験でInkling 2 MiniをRTX PRO 6000 1枚で190.6 tok/sに高速化",
-          "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "DeepMind、Google Antigravity向けMass Spec Skillsを公開。軽量モデルでもMS/MSから約97%の精度で分子を同定",
-          "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropic、本番システムを検証器にしてMessages APIをPythonからRustへ移行。リクエストあたりCPUを約70%削減",
-          "link": "https://www.anthropic.com/research/migrating-api-to-rust",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Cloudflare、Search for Agentsを開始。トグル1つでサイトを索引化し、自ドメインでエージェントに検索を公開",
-          "link": "https://blog.cloudflare.com/search-for-agents/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "IBM ResearchのCUGAでヒンディー語などの音声エージェントを構築。多言語埋め込みで英語の資料1つから回答できる",
-          "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
           "label": null,
           "extra": []
         }
