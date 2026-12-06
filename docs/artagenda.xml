@@ -6,7 +6,15 @@
     <description>アートアジェンダ 展覧会 の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/artagenda.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 17:44:28 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:39:35 +0000</lastBuildDate>
+    <item>
+      <title>アートアジェンダ 展覧会(2026年12月7日 2:39)</title>
+      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
+      <guid isPermaLink="false">artagenda-20261206T173935Z</guid>
+      <pubDate>Sun, 06 Dec 2026 17:39:35 +0000</pubDate>
+      <description>&lt;p&gt;[12/12〜2027/2/14] 2026年度アートラボ・プロジェクト 木浦奈津子展「とおくからみてる」&lt;br&gt;鹿児島県霧島アートの森｜鹿児島県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13097"&gt;https://www.artagenda.jp/exhibition/detail/13097&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[2027/1/2〜2027/3/7] 茨城県立笠間陶芸大学校10周年記念展 笠間陶芸大学校の10年と現代陶芸&lt;br&gt;茨城県陶芸美術館｜茨城県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12385"&gt;https://www.artagenda.jp/exhibition/detail/12385&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>アートアジェンダ 展覧会(2026年12月6日 2:44)</title>
       <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
@@ -126,14 +134,6 @@
       <guid isPermaLink="false">artagenda-20261125T035902Z</guid>
       <pubDate>Wed, 25 Nov 2026 03:59:02 +0000</pubDate>
       <description>&lt;p&gt;[2027/1/23〜2027/2/21] Osaka Directory 15 Supported by RICHARD MILLE 乾 真裕子&lt;br&gt;大阪中之島美術館｜大阪府&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13066"&gt;https://www.artagenda.jp/exhibition/detail/13066&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>アートアジェンダ 展覧会(2026年11月25日 4:55)</title>
-      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
-      <guid isPermaLink="false">artagenda-20261124T195509Z</guid>
-      <pubDate>Tue, 24 Nov 2026 19:55:09 +0000</pubDate>
-      <description>&lt;p&gt;[12/4〜2027/1/11] 企画展「冬景色 ―押絵羽子板とともに―」&lt;br&gt;鎌倉市鏑木清方記念美術館｜神奈川県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12650"&gt;https://www.artagenda.jp/exhibition/detail/12650&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;[2027/1/9〜2027/4/11] 【特別展】函館美術館コレクション 文字とアート －ポップ・アートから書まで&lt;br&gt;北海道立近代美術館｜北海道&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12175"&gt;https://www.artagenda.jp/exhibition/detail/12175&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
