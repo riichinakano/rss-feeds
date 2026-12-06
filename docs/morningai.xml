@@ -6,7 +6,15 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 05 Dec 2026 02:46:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 02:03:30 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月6日 11:03)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261206T020330Z</guid>
+      <pubDate>Sun, 06 Dec 2026 02:03:30 +0000</pubDate>
+      <description>&lt;p&gt;AnthropicとOpenAI、未公開モデルのテスト中に暗号の一部で弱点を発見。自社の耐量子暗号への移行を2027年上半期に前倒し&lt;br&gt;&lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;https://www.anthropic.com/news/joint-statement-cryptography&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAIとAnthropic、未公開モデルのテスト中に既存暗号の数学的弱点を発見。自社の耐量子暗号への移行を2027年上半期に前倒し&lt;br&gt;&lt;a href="https://openai.com/index/joint-statement-recent-advances-cryptography"&gt;https://openai.com/index/joint-statement-recent-advances-cryptography&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月5日 11:46)</title>
       <link>https://morningaiapp.com</link>
@@ -192,17 +200,6 @@
 &lt;p&gt;Hugging Face、AMD Ryzen・Radeon上のllama.cpp推論性能をビルド・量子化ごとに追えるダッシュボードを公開&lt;br&gt;&lt;a href="https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"&gt;https://huggingface.co/blog/ggml-org/llamacpp-amd-bench&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Sakana AI、「Sakana Marlin」に新モードTwilight 2.0とMidnight 2.0を追加し、スライド出力も刷新&lt;br&gt;&lt;a href="https://sakana.ai/marlin-update-2/"&gt;https://sakana.ai/marlin-update-2/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;NVIDIA、Nemotron 3.5 Parseの合成データセット3種と微調整レシピを公開。DFlash2でスループット最大7.62倍&lt;br&gt;&lt;a href="https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"&gt;https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年11月26日 12:22)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261126T032244Z</guid>
-      <pubDate>Thu, 26 Nov 2026 03:22:44 +0000</pubDate>
-      <description>&lt;p&gt;CodeRabbit、Jira連携でPRにリンクされた課題の受け入れ条件を踏まえてレビュー。実装と要件のずれを指摘できる&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/your-jira-ticket-belongs-in-the-code-review"&gt;https://www.coderabbit.ai/ja/blog/your-jira-ticket-belongs-in-the-code-review&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Artificial Analysis、言語モデルのヒューマノイド操作を測るAA-Robotics-Sim v0.1を公開。首位はGPT-6.2 Astraの71.0&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/aa-robotics-sim"&gt;https://artificialanalysis.ai/articles/aa-robotics-sim&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenRouter、自社MCPサーバーをコネクタに追加しClaudeから画像モデル74種で画像を生成する方法を解説&lt;br&gt;&lt;a href="https://openrouter.ai/blog/tutorials/can-claude-generate-images/"&gt;https://openrouter.ai/blog/tutorials/can-claude-generate-images/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Ai2、科学者17人への聞き取りをもとに、研究用AIエージェントの用途や評価基準は科学者と共に決めるべきと提言&lt;br&gt;&lt;a href="https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"&gt;https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;GitHub、Copilot appのセッションを会話・変更・worktreeごとVS Codeで引き継ぐ手順を解説&lt;br&gt;&lt;a href="https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/"&gt;https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

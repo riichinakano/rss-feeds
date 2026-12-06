@@ -1,5 +1,7 @@
 {
   "seen": [
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "https://www.vals.ai/blogs/valkyrie",
     "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
@@ -497,11 +499,28 @@
     "https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/",
     "https://openai.com/index/how-we-detect-frontier-model-misalignment",
     "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/",
-    "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/",
-    "https://huggingface.co/blog/announcing-project-protostar",
-    "https://huggingface.co/blog/mistral-large4"
+    "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261206T020330Z",
+      "title": "Morning AI(2026年12月6日 11:03)",
+      "date": "2026-12-06T02:03:30.745866+00:00",
+      "items": [
+        {
+          "title": "AnthropicとOpenAI、未公開モデルのテスト中に暗号の一部で弱点を発見。自社の耐量子暗号への移行を2027年上半期に前倒し",
+          "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAIとAnthropic、未公開モデルのテスト中に既存暗号の数学的弱点を発見。自社の耐量子暗号への移行を2027年上半期に前倒し",
+          "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261205T024603Z",
       "title": "Morning AI(2026年12月5日 11:46)",
@@ -1236,43 +1255,6 @@
         {
           "title": "NVIDIA、Nemotron 3.5 Parseの合成データセット3種と微調整レシピを公開。DFlash2でスループット最大7.62倍",
           "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261126T032244Z",
-      "title": "Morning AI(2026年11月26日 12:22)",
-      "date": "2026-11-26T03:22:44.615910+00:00",
-      "items": [
-        {
-          "title": "CodeRabbit、Jira連携でPRにリンクされた課題の受け入れ条件を踏まえてレビュー。実装と要件のずれを指摘できる",
-          "link": "https://www.coderabbit.ai/ja/blog/your-jira-ticket-belongs-in-the-code-review",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Artificial Analysis、言語モデルのヒューマノイド操作を測るAA-Robotics-Sim v0.1を公開。首位はGPT-6.2 Astraの71.0",
-          "link": "https://artificialanalysis.ai/articles/aa-robotics-sim",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenRouter、自社MCPサーバーをコネクタに追加しClaudeから画像モデル74種で画像を生成する方法を解説",
-          "link": "https://openrouter.ai/blog/tutorials/can-claude-generate-images/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Ai2、科学者17人への聞き取りをもとに、研究用AIエージェントの用途や評価基準は科学者と共に決めるべきと提言",
-          "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "GitHub、Copilot appのセッションを会話・変更・worktreeごとVS Codeで引き継ぐ手順を解説",
-          "link": "https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/",
           "label": null,
           "extra": []
         }
