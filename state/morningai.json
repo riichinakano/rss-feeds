@@ -1,5 +1,6 @@
 {
   "seen": [
+    "https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/",
     "https://www.anthropic.com/news/joint-statement-cryptography",
     "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
@@ -498,10 +499,22 @@
     "https://openai.com/index/updated-model-spec",
     "https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/",
     "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-    "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/",
-    "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/"
+    "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261207T021523Z",
+      "title": "Morning AI(2026年12月7日 11:15)",
+      "date": "2026-12-07T02:15:23.883631+00:00",
+      "items": [
+        {
+          "title": "OpenRouterが動画生成API 28モデルの秒単価を比較。11モデルの実生成では、高価格でも指示への忠実さは一貫して高まらなかった",
+          "link": "https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261206T020330Z",
       "title": "Morning AI(2026年12月6日 11:03)",
@@ -1218,43 +1231,6 @@
         {
           "title": "Thariq氏がAnthropicを離れOpenAIに移籍、Anthropicの元同僚を今後も応援すると表明",
           "link": "https://x.com/trq212/status/2125675533761671405",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261126T184716Z",
-      "title": "Morning AI(2026年11月27日 3:47)",
-      "date": "2026-11-26T18:47:16.135324+00:00",
-      "items": [
-        {
-          "title": "OpenRouter、AI推論の価格弾力性がQ2の5.5からQ4は1.2に低下と分析。トークン消費は伸び続ける一方、支出の伸びが鈍化",
-          "link": "https://openrouter.ai/blog/insights/is-jevons-paradox-holding/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Hugging Face、Qwen3-0.6Bを共有する4体のエージェントに強化学習で通信を学ばせ、成功率を6.6%から82.3%に高めた",
-          "link": "https://huggingface.co/blog/training-swarms",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Hugging Face、AMD Ryzen・Radeon上のllama.cpp推論性能をビルド・量子化ごとに追えるダッシュボードを公開",
-          "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Sakana AI、「Sakana Marlin」に新モードTwilight 2.0とMidnight 2.0を追加し、スライド出力も刷新",
-          "link": "https://sakana.ai/marlin-update-2/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "NVIDIA、Nemotron 3.5 Parseの合成データセット3種と微調整レシピを公開。DFlash2でスループット最大7.62倍",
-          "link": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
           "label": null,
           "extra": []
         }

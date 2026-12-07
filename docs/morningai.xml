@@ -6,7 +6,14 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 02:03:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:15:23 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月7日 11:15)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261207T021523Z</guid>
+      <pubDate>Mon, 07 Dec 2026 02:15:23 +0000</pubDate>
+      <description>&lt;p&gt;OpenRouterが動画生成API 28モデルの秒単価を比較。11モデルの実生成では、高価格でも指示への忠実さは一貫して高まらなかった&lt;br&gt;&lt;a href="https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/"&gt;https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月6日 11:03)</title>
       <link>https://morningaiapp.com</link>
@@ -189,17 +196,6 @@
       <pubDate>Fri, 27 Nov 2026 03:29:21 +0000</pubDate>
       <description>&lt;p&gt;SpaceX、現在有効なすべてのTrump AccountにクラスA普通株を1株ずつ拠出へ。マスクCEOも同数を個人で上乗せ&lt;br&gt;&lt;a href="https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx"&gt;https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Thariq氏がAnthropicを離れOpenAIに移籍、Anthropicの元同僚を今後も応援すると表明&lt;br&gt;&lt;a href="https://x.com/trq212/status/2125675533761671405"&gt;https://x.com/trq212/status/2125675533761671405&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年11月27日 3:47)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261126T184716Z</guid>
-      <pubDate>Thu, 26 Nov 2026 18:47:16 +0000</pubDate>
-      <description>&lt;p&gt;OpenRouter、AI推論の価格弾力性がQ2の5.5からQ4は1.2に低下と分析。トークン消費は伸び続ける一方、支出の伸びが鈍化&lt;br&gt;&lt;a href="https://openrouter.ai/blog/insights/is-jevons-paradox-holding/"&gt;https://openrouter.ai/blog/insights/is-jevons-paradox-holding/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face、Qwen3-0.6Bを共有する4体のエージェントに強化学習で通信を学ばせ、成功率を6.6%から82.3%に高めた&lt;br&gt;&lt;a href="https://huggingface.co/blog/training-swarms"&gt;https://huggingface.co/blog/training-swarms&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face、AMD Ryzen・Radeon上のllama.cpp推論性能をビルド・量子化ごとに追えるダッシュボードを公開&lt;br&gt;&lt;a href="https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"&gt;https://huggingface.co/blog/ggml-org/llamacpp-amd-bench&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Sakana AI、「Sakana Marlin」に新モードTwilight 2.0とMidnight 2.0を追加し、スライド出力も刷新&lt;br&gt;&lt;a href="https://sakana.ai/marlin-update-2/"&gt;https://sakana.ai/marlin-update-2/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;NVIDIA、Nemotron 3.5 Parseの合成データセット3種と微調整レシピを公開。DFlash2でスループット最大7.62倍&lt;br&gt;&lt;a href="https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"&gt;https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
