@@ -6,7 +6,16 @@
     <description>アートアジェンダ 展覧会 の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/artagenda.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 06 Dec 2026 17:39:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:28:27 +0000</lastBuildDate>
+    <item>
+      <title>アートアジェンダ 展覧会(2026年12月8日 7:28)</title>
+      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
+      <guid isPermaLink="false">artagenda-20261207T222827Z</guid>
+      <pubDate>Mon, 07 Dec 2026 22:28:27 +0000</pubDate>
+      <description>&lt;p&gt;[12/11〜12/27] 国画会100周年記念展&lt;br&gt;山形美術館｜山形県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13031"&gt;https://www.artagenda.jp/exhibition/detail/13031&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[2027/1/23〜2027/3/22] 当世越後三畸人&lt;br&gt;新潟市美術館｜新潟県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12407"&gt;https://www.artagenda.jp/exhibition/detail/12407&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[2027/4/24〜2027/5/30] 森本啓太 : 寄せては、返す Closer, Further, Again&lt;br&gt;京都市京セラ美術館｜京都府&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13125"&gt;https://www.artagenda.jp/exhibition/detail/13125&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>アートアジェンダ 展覧会(2026年12月7日 2:39)</title>
       <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
@@ -127,13 +136,6 @@
 &lt;p&gt;[12/11〜2027/3/14] 夢二郷土美術館 本館企画展「創立60周年記念 THE 夢二郷土美術館 COLLECTION」&lt;br&gt;夢二郷土美術館 本館｜岡山県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12976"&gt;https://www.artagenda.jp/exhibition/detail/12976&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;[12/12〜2027/1/17] 特別陳列 春日若宮おん祭の信仰と美術&lt;br&gt;奈良国立博物館｜奈良県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13078"&gt;https://www.artagenda.jp/exhibition/detail/13078&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;[12/16〜2027/2/28] 夢二郷土美術館創立60周年 夢二生家企画展「雪の朝、花の暮」&lt;br&gt;夢二郷土美術館 夢二生家記念館・少年山荘｜岡山県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12975"&gt;https://www.artagenda.jp/exhibition/detail/12975&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>アートアジェンダ 展覧会(2026年11月25日 12:59)</title>
-      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
-      <guid isPermaLink="false">artagenda-20261125T035902Z</guid>
-      <pubDate>Wed, 25 Nov 2026 03:59:02 +0000</pubDate>
-      <description>&lt;p&gt;[2027/1/23〜2027/2/21] Osaka Directory 15 Supported by RICHARD MILLE 乾 真裕子&lt;br&gt;大阪中之島美術館｜大阪府&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13066"&gt;https://www.artagenda.jp/exhibition/detail/13066&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

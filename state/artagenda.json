@@ -1,9 +1,16 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/12553",
+    "https://www.artagenda.jp/exhibition/detail/11771",
+    "https://www.artagenda.jp/exhibition/detail/12562",
+    "https://www.artagenda.jp/exhibition/detail/10183",
+    "https://www.artagenda.jp/exhibition/detail/12840",
+    "https://www.artagenda.jp/exhibition/detail/12407",
+    "https://www.artagenda.jp/exhibition/detail/13125",
+    "https://www.artagenda.jp/exhibition/detail/13031",
     "https://www.artagenda.jp/exhibition/detail/13097",
     "https://www.artagenda.jp/exhibition/detail/12385",
     "https://www.artagenda.jp/exhibition/detail/13124",
-    "https://www.artagenda.jp/exhibition/detail/12562",
     "https://www.artagenda.jp/exhibition/detail/11677",
     "https://www.artagenda.jp/exhibition/detail/12088",
     "https://www.artagenda.jp/exhibition/detail/12806",
@@ -83,7 +90,6 @@
     "https://www.artagenda.jp/exhibition/detail/12976",
     "https://www.artagenda.jp/exhibition/detail/13066",
     "https://www.artagenda.jp/exhibition/detail/12424",
-    "https://www.artagenda.jp/exhibition/detail/13063",
     "https://www.artagenda.jp/exhibition/detail/12900",
     "https://www.artagenda.jp/exhibition/detail/7589",
     "https://www.artagenda.jp/exhibition/detail/12175",
@@ -185,7 +191,6 @@
     "https://www.artagenda.jp/exhibition/detail/12293",
     "https://www.artagenda.jp/exhibition/detail/11570",
     "https://www.artagenda.jp/exhibition/detail/12566",
-    "https://www.artagenda.jp/exhibition/detail/11771",
     "https://www.artagenda.jp/exhibition/detail/12895",
     "https://www.artagenda.jp/exhibition/detail/11551",
     "https://www.artagenda.jp/exhibition/detail/12435",
@@ -256,7 +261,6 @@
     "https://www.artagenda.jp/exhibition/detail/12815",
     "https://www.artagenda.jp/exhibition/detail/12557",
     "https://www.artagenda.jp/exhibition/detail/11917",
-    "https://www.artagenda.jp/exhibition/detail/12553",
     "https://www.artagenda.jp/exhibition/detail/12658",
     "https://www.artagenda.jp/exhibition/detail/12548",
     "https://www.artagenda.jp/exhibition/detail/12863",
@@ -306,7 +310,6 @@
     "https://www.artagenda.jp/exhibition/detail/12372",
     "https://www.artagenda.jp/exhibition/detail/12417",
     "https://www.artagenda.jp/exhibition/detail/12065",
-    "https://www.artagenda.jp/exhibition/detail/12840",
     "https://www.artagenda.jp/exhibition/detail/12845",
     "https://www.artagenda.jp/exhibition/detail/12846",
     "https://www.artagenda.jp/exhibition/detail/12847",
@@ -455,7 +458,6 @@
     "https://www.artagenda.jp/exhibition/detail/11740",
     "https://www.artagenda.jp/exhibition/detail/11983",
     "https://www.artagenda.jp/exhibition/detail/11821",
-    "https://www.artagenda.jp/exhibition/detail/10183",
     "https://www.artagenda.jp/exhibition/detail/11911",
     "https://www.artagenda.jp/exhibition/detail/11695",
     "https://www.artagenda.jp/exhibition/detail/4240",
@@ -473,6 +475,7 @@
     "https://www.artagenda.jp/exhibition/detail/4734",
     "https://www.artagenda.jp/exhibition/detail/3960",
     "https://www.artagenda.jp/exhibition/detail/4402",
+    "https://www.artagenda.jp/exhibition/detail/13063",
     "https://www.artagenda.jp/exhibition/detail/12915",
     "https://www.artagenda.jp/exhibition/detail/12644",
     "https://www.artagenda.jp/exhibition/detail/12179",
@@ -496,12 +499,40 @@
     "https://www.artagenda.jp/exhibition/detail/12012",
     "https://www.artagenda.jp/exhibition/detail/12024",
     "https://www.artagenda.jp/exhibition/detail/12747",
-    "https://www.artagenda.jp/exhibition/detail/11615",
-    "https://www.artagenda.jp/exhibition/detail/12521",
-    "https://www.artagenda.jp/exhibition/detail/11815",
-    "https://www.artagenda.jp/exhibition/detail/12971"
+    "https://www.artagenda.jp/exhibition/detail/11615"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261207T222827Z",
+      "title": "アートアジェンダ 展覧会(2026年12月8日 7:28)",
+      "date": "2026-12-07T22:28:27.827227+00:00",
+      "items": [
+        {
+          "title": "国画会100周年記念展",
+          "link": "https://www.artagenda.jp/exhibition/detail/13031",
+          "label": "12/11〜12/27",
+          "extra": [
+            "山形美術館｜山形県"
+          ]
+        },
+        {
+          "title": "当世越後三畸人",
+          "link": "https://www.artagenda.jp/exhibition/detail/12407",
+          "label": "2027/1/23〜2027/3/22",
+          "extra": [
+            "新潟市美術館｜新潟県"
+          ]
+        },
+        {
+          "title": "森本啓太 : 寄せては、返す Closer, Further, Again",
+          "link": "https://www.artagenda.jp/exhibition/detail/13125",
+          "label": "2027/4/24〜2027/5/30",
+          "extra": [
+            "京都市京セラ美術館｜京都府"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261206T173935Z",
       "title": "アートアジェンダ 展覧会(2026年12月7日 2:39)",
@@ -933,21 +964,6 @@
           "label": "12/16〜2027/2/28",
           "extra": [
             "夢二郷土美術館 夢二生家記念館・少年山荘｜岡山県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261125T035902Z",
-      "title": "アートアジェンダ 展覧会(2026年11月25日 12:59)",
-      "date": "2026-11-25T03:59:02.767669+00:00",
-      "items": [
-        {
-          "title": "Osaka Directory 15 Supported by RICHARD MILLE 乾 真裕子",
-          "link": "https://www.artagenda.jp/exhibition/detail/13066",
-          "label": "2027/1/23〜2027/2/21",
-          "extra": [
-            "大阪中之島美術館｜大阪府"
           ]
         }
       ]

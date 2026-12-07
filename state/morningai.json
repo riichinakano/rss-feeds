@@ -1,5 +1,13 @@
 {
   "seen": [
+    "https://www.coderabbit.ai/ja/blog/v2-review-harness-usage-based-pricing-model",
+    "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1",
+    "https://www.anthropic.com/research/social-science-rct",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes",
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+    "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+    "https://huggingface.co/blog/harness-adapters-for-all",
     "https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/",
     "https://www.anthropic.com/news/joint-statement-cryptography",
     "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -491,17 +499,64 @@
     "https://dify.ai/blog/build-for-business-join-the-dify-solutions-template-spotlight",
     "https://openrouter.ai/blog/insights/claude-code-cost/",
     "https://www.aboutamazon.com/news/devices/echo-time-smart-alarm-clock",
-    "https://www.aboutamazon.com/news/devices/echo-speaker-lineup",
-    "https://www.aboutamazon.com/news/devices/echo-show-16-smart-display",
-    "https://www.aboutamazon.com/news/devices/amazon-alexa-photo-frame",
-    "https://www.aboutamazon.com/news/retail/alexa-for-shopping-new-capabilities",
-    "https://openai.com/index/ropes-gray-ai-diligence",
-    "https://openai.com/index/updated-model-spec",
-    "https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/",
-    "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-    "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/"
+    "https://www.aboutamazon.com/news/devices/echo-speaker-lineup"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261207T222615Z",
+      "title": "Morning AI(2026年12月8日 7:26)",
+      "date": "2026-12-07T22:26:15.414704+00:00",
+      "items": [
+        {
+          "title": "CodeRabbitがv2レビューハーネスを発表。ファイルをまたぐバグを70%多く検出し、新規顧客のレビュー料金を従量課金に移行",
+          "link": "https://www.coderabbit.ai/ja/blog/v2-review-harness-usage-based-pricing-model",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "SubquadraticのSubQ Snap 1.3、AA-Symmetryで首位の92点。HLE-MultiChoiceの伸びは回答控えによるもの",
+          "link": "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic、社会科学者400人にClaude Codeを提供するRCT。研究着手は14%増も、6か月で論文の投稿数と質は変わらず",
+          "link": "https://www.anthropic.com/research/social-science-rct",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "GoogleがKaggleと、AIエージェントの評価を学ぶ無料講座「5-Day AI Evaluation Intensive」を開催",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Amazon、著者が本文の特定箇所に解説を付けられる「Author Notes」を米国のKindle iOSアプリでベータ提供開始",
+          "link": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google Labs、AIマーケティングツールPomelliに3種類の動画フォーマットを追加。手持ちの写真や動画クリップから販促動画を無料で作れる",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、Google Health Coachを模擬ユーザーとの数週間のシミュレーションで評価。日をまたぐ記憶の不具合を検出",
+          "link": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Hugging Face、ハーネス別LoRAの訓練レシピを公開。Inkling 2 Mini の Pi 用は Terminal-Bench 2.1 で解決率56.2%→70.8%",
+          "link": "https://huggingface.co/blog/harness-adapters-for-all",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261207T021523Z",
       "title": "Morning AI(2026年12月7日 11:15)",
@@ -1212,25 +1267,6 @@
         {
           "title": "Hugging Face、AWS Trainium3 の半分で LTX-2.5 を最適化し、音声付き10秒動画を22〜23秒で生成",
           "link": "https://huggingface.co/blog/video-trainium3",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261127T032921Z",
-      "title": "Morning AI(2026年11月27日 12:29)",
-      "date": "2026-11-27T03:29:21.717724+00:00",
-      "items": [
-        {
-          "title": "SpaceX、現在有効なすべてのTrump AccountにクラスA普通株を1株ずつ拠出へ。マスクCEOも同数を個人で上乗せ",
-          "link": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Thariq氏がAnthropicを離れOpenAIに移籍、Anthropicの元同僚を今後も応援すると表明",
-          "link": "https://x.com/trq212/status/2125675533761671405",
           "label": null,
           "extra": []
         }
