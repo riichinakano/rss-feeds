@@ -1,5 +1,9 @@
 {
   "seen": [
+    "https://a16z.com/podcast/why-chatgpt-and-claude-still-dont-write-like-humans/",
+    "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
+    "https://openrouter.ai/blog/tutorials/llm-api-key-leaked/",
+    "https://www.vals.ai/blogs/teen-mania-bench",
     "https://www.coderabbit.ai/ja/blog/v2-review-harness-usage-based-pricing-model",
     "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1",
     "https://www.anthropic.com/research/social-science-rct",
@@ -495,13 +499,40 @@
     "https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings",
     "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
     "https://openai.com/index/credit-saison",
-    "https://a16z.com/new-founder-archetypes-in-the-ai-age/",
-    "https://dify.ai/blog/build-for-business-join-the-dify-solutions-template-spotlight",
-    "https://openrouter.ai/blog/insights/claude-code-cost/",
-    "https://www.aboutamazon.com/news/devices/echo-time-smart-alarm-clock",
-    "https://www.aboutamazon.com/news/devices/echo-speaker-lineup"
+    "https://a16z.com/new-founder-archetypes-in-the-ai-age/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261208T065848Z",
+      "title": "Morning AI(2026年12月8日 15:58)",
+      "date": "2026-12-08T06:58:48.847788+00:00",
+      "items": [
+        {
+          "title": "a16z、Pangram CEOのMax Speroと対談。AI生成コンテンツの検出の仕組みと開示の意味を議論",
+          "link": "https://a16z.com/podcast/why-chatgpt-and-claude-still-dont-write-like-humans/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Amazon、配達員と協働して荷物を玄関先まで運ぶ配達ロボットの小規模実地テストをテキサス州オースティンで開始",
+          "link": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenRouter、LLM APIキー漏えい時の対処手順を公開。まず無効化し、使用履歴を確認して利用上限と有効期限付きの新キーへ切り替え",
+          "link": "https://openrouter.ai/blog/tutorials/llm-api-key-leaked/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Vals AIハッカソン発のTeen Mania Benchで、AnthropicとOpenAIの12モデル全てが10代の初期の軽躁を見落とした",
+          "link": "https://www.vals.ai/blogs/teen-mania-bench",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261207T222615Z",
       "title": "Morning AI(2026年12月8日 7:26)",
@@ -1254,19 +1285,6 @@
         {
           "title": "Sakana AI、防衛・インテリジェンス領域に特化した子会社「Sakana Defense株式会社」を11月27日に設立",
           "link": "https://sakana.ai/sakana-defense/",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261127T183931Z",
-      "title": "Morning AI(2026年11月28日 3:39)",
-      "date": "2026-11-27T18:39:31.672222+00:00",
-      "items": [
-        {
-          "title": "Hugging Face、AWS Trainium3 の半分で LTX-2.5 を最適化し、音声付き10秒動画を22〜23秒で生成",
-          "link": "https://huggingface.co/blog/video-trainium3",
           "label": null,
           "extra": []
         }

@@ -1,5 +1,9 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/12514",
+    "https://www.artagenda.jp/exhibition/detail/13148",
+    "https://www.artagenda.jp/exhibition/detail/12188",
+    "https://www.artagenda.jp/exhibition/detail/12175",
     "https://www.artagenda.jp/exhibition/detail/12553",
     "https://www.artagenda.jp/exhibition/detail/11771",
     "https://www.artagenda.jp/exhibition/detail/12562",
@@ -92,7 +96,6 @@
     "https://www.artagenda.jp/exhibition/detail/12424",
     "https://www.artagenda.jp/exhibition/detail/12900",
     "https://www.artagenda.jp/exhibition/detail/7589",
-    "https://www.artagenda.jp/exhibition/detail/12175",
     "https://www.artagenda.jp/exhibition/detail/12829",
     "https://www.artagenda.jp/exhibition/detail/12920",
     "https://www.artagenda.jp/exhibition/detail/11883",
@@ -496,12 +499,40 @@
     "https://www.artagenda.jp/exhibition/detail/12292",
     "https://www.artagenda.jp/exhibition/detail/11664",
     "https://www.artagenda.jp/exhibition/detail/11289",
-    "https://www.artagenda.jp/exhibition/detail/12012",
-    "https://www.artagenda.jp/exhibition/detail/12024",
-    "https://www.artagenda.jp/exhibition/detail/12747",
-    "https://www.artagenda.jp/exhibition/detail/11615"
+    "https://www.artagenda.jp/exhibition/detail/12012"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261208T070101Z",
+      "title": "アートアジェンダ 展覧会(2026年12月8日 16:01)",
+      "date": "2026-12-08T07:01:01.886062+00:00",
+      "items": [
+        {
+          "title": "カンボジアの染織 描かれた祈り",
+          "link": "https://www.artagenda.jp/exhibition/detail/13148",
+          "label": "12/2〜2027/2/7",
+          "extra": [
+            "福岡市美術館｜福岡県"
+          ]
+        },
+        {
+          "title": "企画展「SUMI－美と知の結晶―」",
+          "link": "https://www.artagenda.jp/exhibition/detail/12188",
+          "label": "2027/1/30〜2027/3/28",
+          "extra": [
+            "林原美術館｜岡山県"
+          ]
+        },
+        {
+          "title": "皇居三の丸尚蔵館グランドオープン記念特別展 「国宝 動植綵絵 いろどりの世界」",
+          "link": "https://www.artagenda.jp/exhibition/detail/12514",
+          "label": "2027/2/4〜2027/3/14",
+          "extra": [
+            "皇居三の丸尚蔵館｜東京都"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261207T222827Z",
       "title": "アートアジェンダ 展覧会(2026年12月8日 7:28)",
@@ -925,45 +956,6 @@
           "label": "2027/1/16〜2027/2/7",
           "extra": [
             "福島県立美術館｜福島県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261125T185857Z",
-      "title": "アートアジェンダ 展覧会(2026年11月26日 3:58)",
-      "date": "2026-11-25T18:58:57.643569+00:00",
-      "items": [
-        {
-          "title": "企画展 彫る漆",
-          "link": "https://www.artagenda.jp/exhibition/detail/11726",
-          "label": "12/5〜2027/1/17",
-          "extra": [
-            "根津美術館｜東京都"
-          ]
-        },
-        {
-          "title": "夢二郷土美術館 本館企画展「創立60周年記念 THE 夢二郷土美術館 COLLECTION」",
-          "link": "https://www.artagenda.jp/exhibition/detail/12976",
-          "label": "12/11〜2027/3/14",
-          "extra": [
-            "夢二郷土美術館 本館｜岡山県"
-          ]
-        },
-        {
-          "title": "特別陳列 春日若宮おん祭の信仰と美術",
-          "link": "https://www.artagenda.jp/exhibition/detail/13078",
-          "label": "12/12〜2027/1/17",
-          "extra": [
-            "奈良国立博物館｜奈良県"
-          ]
-        },
-        {
-          "title": "夢二郷土美術館創立60周年 夢二生家企画展「雪の朝、花の暮」",
-          "link": "https://www.artagenda.jp/exhibition/detail/12975",
-          "label": "12/16〜2027/2/28",
-          "extra": [
-            "夢二郷土美術館 夢二生家記念館・少年山荘｜岡山県"
           ]
         }
       ]

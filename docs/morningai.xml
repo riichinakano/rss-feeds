@@ -6,7 +6,17 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 07 Dec 2026 22:26:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:58:48 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月8日 15:58)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261208T065848Z</guid>
+      <pubDate>Tue, 08 Dec 2026 06:58:48 +0000</pubDate>
+      <description>&lt;p&gt;a16z、Pangram CEOのMax Speroと対談。AI生成コンテンツの検出の仕組みと開示の意味を議論&lt;br&gt;&lt;a href="https://a16z.com/podcast/why-chatgpt-and-claude-still-dont-write-like-humans/"&gt;https://a16z.com/podcast/why-chatgpt-and-claude-still-dont-write-like-humans/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Amazon、配達員と協働して荷物を玄関先まで運ぶ配達ロボットの小規模実地テストをテキサス州オースティンで開始&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation"&gt;https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenRouter、LLM APIキー漏えい時の対処手順を公開。まず無効化し、使用履歴を確認して利用上限と有効期限付きの新キーへ切り替え&lt;br&gt;&lt;a href="https://openrouter.ai/blog/tutorials/llm-api-key-leaked/"&gt;https://openrouter.ai/blog/tutorials/llm-api-key-leaked/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Vals AIハッカソン発のTeen Mania Benchで、AnthropicとOpenAIの12モデル全てが10代の初期の軽躁を見落とした&lt;br&gt;&lt;a href="https://www.vals.ai/blogs/teen-mania-bench"&gt;https://www.vals.ai/blogs/teen-mania-bench&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月8日 7:26)</title>
       <link>https://morningaiapp.com</link>
@@ -195,13 +205,6 @@
       <guid isPermaLink="false">morningai-20261130T022642Z</guid>
       <pubDate>Mon, 30 Nov 2026 02:26:42 +0000</pubDate>
       <description>&lt;p&gt;Sakana AI、防衛・インテリジェンス領域に特化した子会社「Sakana Defense株式会社」を11月27日に設立&lt;br&gt;&lt;a href="https://sakana.ai/sakana-defense/"&gt;https://sakana.ai/sakana-defense/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年11月28日 3:39)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261127T183931Z</guid>
-      <pubDate>Fri, 27 Nov 2026 18:39:31 +0000</pubDate>
-      <description>&lt;p&gt;Hugging Face、AWS Trainium3 の半分で LTX-2.5 を最適化し、音声付き10秒動画を22〜23秒で生成&lt;br&gt;&lt;a href="https://huggingface.co/blog/video-trainium3"&gt;https://huggingface.co/blog/video-trainium3&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
