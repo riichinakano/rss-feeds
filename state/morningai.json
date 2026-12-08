@@ -1,5 +1,25 @@
 {
   "seen": [
+    "https://huggingface.co/blog/allenai/specter3",
+    "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "https://blog.cloudflare.com/ai-discovery/",
+    "https://claude.com/resources/articles/workload-authorization-grant",
+    "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+    "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+    "https://a16z.com/the-venture-barbell-is-a-founder-preference/",
+    "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "https://blog.box.com/muse-ember-11-real-enterprise-work",
+    "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+    "https://openai.com/index/millennium-expands-openai-access",
+    "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+    "https://huggingface.co/blog/ssh-post-quantum",
     "https://a16z.com/podcast/why-chatgpt-and-claude-still-dont-write-like-humans/",
     "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
     "https://openrouter.ai/blog/tutorials/llm-api-key-leaked/",
@@ -479,29 +499,136 @@
     "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
     "https://openai.com/index/lifeval",
-    "https://openai.com/index/grid-protectors-program",
-    "https://a16z.com/announcement/investing-in-tutor-intelligence/",
-    "https://a16z.com/how-ai-applications-earn-their-premium/",
-    "https://a16z.com/welcome-andy-baker/",
-    "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
-    "https://sakana.ai/symposium-2026/",
-    "https://www.parameter.ai/labs/we-found-a-gap-at-openai",
-    "https://github.com/deepseek-ai/dsh-superagent-prototype/",
-    "https://cursor.com/blog/claude-code-extension-security-notice",
-    "https://openrouter.ai/blog/tutorials/ai-code-review/",
-    "https://openrouter.ai/blog/tutorials/build-always-on-ai-agent/",
-    "https://x.com/claudeai/status/2116220869479428500",
-    "https://openai.com/index/fair-use-benefits-everyone",
-    "https://huggingface.co/blog/nvidia/nemotron-halloween",
-    "https://openai.com/index/helping-websites-express-ai-training-preferences",
-    "https://www.aboutamazon.com/news/company-news/aws-growth-ai-demand-q3-2026-earnings",
-    "https://www.aboutamazon.com/news/company-news/amazon-stores-growth-q3-2026-earnings",
-    "https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings",
-    "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-    "https://openai.com/index/credit-saison",
-    "https://a16z.com/new-founder-archetypes-in-the-ai-age/"
+    "https://openai.com/index/grid-protectors-program"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261208T210548Z",
+      "title": "Morning AI(2026年12月9日 6:05)",
+      "date": "2026-12-08T21:05:48.693535+00:00",
+      "items": [
+        {
+          "title": "科学論文・特許検索向けの埋め込みモデル群SPECTER3が4モデルで公開。評価用のSPECTER-BenchでSPECTER2を上回った",
+          "link": "https://huggingface.co/blog/allenai/specter3",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic、Claude Approvalsで変更の96%を人間1人以下のレビューでマージ。revert率は約3分の2減少",
+          "link": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "トロント大学の博士課程学生がClaude Fable 5.2で公開アーカイブを探索し、5時間弱で直径700〜900kmの準惑星候補を発見",
+          "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Perplexity、ソフトウェア開発全般をCodexで進め、Daybreakで複数システムをまたぐセキュリティ問題を発見",
+          "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Cloudflare、本文は渡さずページの存在や変更を検索・AIサービスに共有する機能を2027年1月15日から全プランで既定で有効化",
+          "link": "https://blog.cloudflare.com/ai-discovery/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic、エージェントに追跡可能な識別情報と範囲を絞った権限を与えるオープン標準WAGに対応。Claude Tagなどでベータ提供",
+          "link": "https://claude.com/resources/articles/workload-authorization-grant",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、MedGemma 2 E4BをGoogle AI Edgeでオンデバイス対応。スマホやPCで100%オフライン実行できる",
+          "link": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "GoogleがNano Banana 3を発表。画像を背景・物体・テキストのレイヤーに分け、ほかを崩さず一部だけ編集できる",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google DeepMind、画像モデル Nano Banana 3 を公開。Gemini でオブジェクト単位の編集や透過背景に対応",
+          "link": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google Flow に Nano Banana 3 と新しい画像エディタが登場。参照画像は最大14枚、最大8Kまでアップスケールできる",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Claude、Intuitと提携しQuickBooksの総勘定元帳を読み書きできるプラグイン公開。AI経由の元帳操作はIntuit初",
+          "link": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "a16z、VCのメガファンド化は創業者の選好に市場が応えた結果と主張。大手VCは資金だけでなく「パワー」を提供",
+          "link": "https://a16z.com/the-venture-barbell-is-a-founder-preference/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "claude.dev、Claude の邪魔になるハーネスのアンチパターンを解説。harness-audit 等の監査コマンドも提供",
+          "link": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google DeepMind、画像モデル「Nano Banana 3」を発表。画像内の物体を個別に分離し、シーンの他の部分を変えずに編集できる",
+          "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "BoxがBox AIでMuse Ember 1.1を提供開始。自社評価で定量業務の成績が前版を上回り、消費財は90.0%に",
+          "link": "https://blog.box.com/muse-ember-11-real-enterprise-work",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、TPU v7xでSplash Attentionをカーネルなしの標準JAXで実装し、カスタムカーネル比1.10x高速化した",
+          "link": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "投資会社MillenniumがOpenAIと複数年契約を締結、ChatGPTとCodex、OpenAIの専門家支援の利用を拡大",
+          "link": "https://openai.com/index/millennium-expands-openai-access",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AnthropicのFDEチーム、エージェントを本番運用に移す5フェーズ・13ステップの手法を公開。遅れの主因は承認など周辺作業",
+          "link": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Artificial Analysis、ブラウザ上のOffice操作ベンチマークで上位モデルが98%に到達。失点の大半は画面の読み間違い",
+          "link": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Hugging Face が12月9日に SSH ホスト鍵を耐量子鍵入りの新セットへ交換。SSH 利用者は known_hosts の更新が必要",
+          "link": "https://huggingface.co/blog/ssh-post-quantum",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261208T065848Z",
       "title": "Morning AI(2026年12月8日 15:58)",
@@ -1272,19 +1399,6 @@
         {
           "title": "AWSがAWS Quickを拡充し、人とエージェントが一緒に作業するAIネイティブのQuick Docs・Quick Sheets・Quick Slidesを投入",
           "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261130T022642Z",
-      "title": "Morning AI(2026年11月30日 11:26)",
-      "date": "2026-11-30T02:26:42.918741+00:00",
-      "items": [
-        {
-          "title": "Sakana AI、防衛・インテリジェンス領域に特化した子会社「Sakana Defense株式会社」を11月27日に設立",
-          "link": "https://sakana.ai/sakana-defense/",
           "label": null,
           "extra": []
         }

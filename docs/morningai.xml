@@ -6,7 +6,33 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 06:58:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:05:48 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月9日 6:05)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261208T210548Z</guid>
+      <pubDate>Tue, 08 Dec 2026 21:05:48 +0000</pubDate>
+      <description>&lt;p&gt;科学論文・特許検索向けの埋め込みモデル群SPECTER3が4モデルで公開。評価用のSPECTER-BenchでSPECTER2を上回った&lt;br&gt;&lt;a href="https://huggingface.co/blog/allenai/specter3"&gt;https://huggingface.co/blog/allenai/specter3&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic、Claude Approvalsで変更の96%を人間1人以下のレビューでマージ。revert率は約3分の2減少&lt;br&gt;&lt;a href="https://claude.dev/blog/our-prs-doubled-every-45-days/"&gt;https://claude.dev/blog/our-prs-doubled-every-45-days/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;トロント大学の博士課程学生がClaude Fable 5.2で公開アーカイブを探索し、5時間弱で直径700〜900kmの準惑星候補を発見&lt;br&gt;&lt;a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"&gt;https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Perplexity、ソフトウェア開発全般をCodexで進め、Daybreakで複数システムをまたぐセキュリティ問題を発見&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"&gt;https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Cloudflare、本文は渡さずページの存在や変更を検索・AIサービスに共有する機能を2027年1月15日から全プランで既定で有効化&lt;br&gt;&lt;a href="https://blog.cloudflare.com/ai-discovery/"&gt;https://blog.cloudflare.com/ai-discovery/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic、エージェントに追跡可能な識別情報と範囲を絞った権限を与えるオープン標準WAGに対応。Claude Tagなどでベータ提供&lt;br&gt;&lt;a href="https://claude.com/resources/articles/workload-authorization-grant"&gt;https://claude.com/resources/articles/workload-authorization-grant&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、MedGemma 2 E4BをGoogle AI Edgeでオンデバイス対応。スマホやPCで100%オフライン実行できる&lt;br&gt;&lt;a href="https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/"&gt;https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;GoogleがNano Banana 3を発表。画像を背景・物体・テキストのレイヤーに分け、ほかを崩さず一部だけ編集できる&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google DeepMind、画像モデル Nano Banana 3 を公開。Gemini でオブジェクト単位の編集や透過背景に対応&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"&gt;https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google Flow に Nano Banana 3 と新しい画像エディタが登場。参照画像は最大14枚、最大8Kまでアップスケールできる&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Claude、Intuitと提携しQuickBooksの総勘定元帳を読み書きできるプラグイン公開。AI経由の元帳操作はIntuit初&lt;br&gt;&lt;a href="https://claude.com/resources/articles/intuit-quickbooks-in-claude"&gt;https://claude.com/resources/articles/intuit-quickbooks-in-claude&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;a16z、VCのメガファンド化は創業者の選好に市場が応えた結果と主張。大手VCは資金だけでなく「パワー」を提供&lt;br&gt;&lt;a href="https://a16z.com/the-venture-barbell-is-a-founder-preference/"&gt;https://a16z.com/the-venture-barbell-is-a-founder-preference/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;claude.dev、Claude の邪魔になるハーネスのアンチパターンを解説。harness-audit 等の監査コマンドも提供&lt;br&gt;&lt;a href="https://claude.dev/blog/unhobbling-agent-harnesses/"&gt;https://claude.dev/blog/unhobbling-agent-harnesses/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google DeepMind、画像モデル「Nano Banana 3」を発表。画像内の物体を個別に分離し、シーンの他の部分を変えずに編集できる&lt;br&gt;&lt;a href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"&gt;https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;BoxがBox AIでMuse Ember 1.1を提供開始。自社評価で定量業務の成績が前版を上回り、消費財は90.0%に&lt;br&gt;&lt;a href="https://blog.box.com/muse-ember-11-real-enterprise-work"&gt;https://blog.box.com/muse-ember-11-real-enterprise-work&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、TPU v7xでSplash Attentionをカーネルなしの標準JAXで実装し、カスタムカーネル比1.10x高速化した&lt;br&gt;&lt;a href="https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/"&gt;https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;投資会社MillenniumがOpenAIと複数年契約を締結、ChatGPTとCodex、OpenAIの専門家支援の利用を拡大&lt;br&gt;&lt;a href="https://openai.com/index/millennium-expands-openai-access"&gt;https://openai.com/index/millennium-expands-openai-access&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;AnthropicのFDEチーム、エージェントを本番運用に移す5フェーズ・13ステップの手法を公開。遅れの主因は承認など周辺作業&lt;br&gt;&lt;a href="https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"&gt;https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Artificial Analysis、ブラウザ上のOffice操作ベンチマークで上位モデルが98%に到達。失点の大半は画面の読み間違い&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/ai-agents-office-work-browser"&gt;https://artificialanalysis.ai/articles/ai-agents-office-work-browser&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Hugging Face が12月9日に SSH ホスト鍵を耐量子鍵入りの新セットへ交換。SSH 利用者は known_hosts の更新が必要&lt;br&gt;&lt;a href="https://huggingface.co/blog/ssh-post-quantum"&gt;https://huggingface.co/blog/ssh-post-quantum&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月8日 15:58)</title>
       <link>https://morningaiapp.com</link>
@@ -198,13 +224,6 @@
 &lt;p&gt;Claude、artifactをMac・Windowsのデスクトップアプリにできる「Install as app」をベータ提供。PCへのアクセス権限は3段階で制御&lt;br&gt;&lt;a href="https://claude.com/resources/articles/install-as-app"&gt;https://claude.com/resources/articles/install-as-app&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Arm、4つの特化モデルを組み合わせてネット接続なしのリアルタイム音声翻訳を実現。エッジAIの鍵はモデルの連携と提言&lt;br&gt;&lt;a href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland"&gt;https://huggingface.co/blog/Arm/edge-ai-in-wonderland&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;AWSがAWS Quickを拡充し、人とエージェントが一緒に作業するAIネイティブのQuick Docs・Quick Sheets・Quick Slidesを投入&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"&gt;https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年11月30日 11:26)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261130T022642Z</guid>
-      <pubDate>Mon, 30 Nov 2026 02:26:42 +0000</pubDate>
-      <description>&lt;p&gt;Sakana AI、防衛・インテリジェンス領域に特化した子会社「Sakana Defense株式会社」を11月27日に設立&lt;br&gt;&lt;a href="https://sakana.ai/sakana-defense/"&gt;https://sakana.ai/sakana-defense/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,13 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/12840",
+    "https://www.artagenda.jp/exhibition/detail/12195",
+    "https://www.artagenda.jp/exhibition/detail/12784",
+    "https://www.artagenda.jp/exhibition/detail/12610",
+    "https://www.artagenda.jp/exhibition/detail/13081",
+    "https://www.artagenda.jp/exhibition/detail/12318",
+    "https://www.artagenda.jp/exhibition/detail/13077",
+    "https://www.artagenda.jp/exhibition/detail/12958",
     "https://www.artagenda.jp/exhibition/detail/12514",
     "https://www.artagenda.jp/exhibition/detail/13148",
     "https://www.artagenda.jp/exhibition/detail/12188",
@@ -8,7 +16,6 @@
     "https://www.artagenda.jp/exhibition/detail/11771",
     "https://www.artagenda.jp/exhibition/detail/12562",
     "https://www.artagenda.jp/exhibition/detail/10183",
-    "https://www.artagenda.jp/exhibition/detail/12840",
     "https://www.artagenda.jp/exhibition/detail/12407",
     "https://www.artagenda.jp/exhibition/detail/13125",
     "https://www.artagenda.jp/exhibition/detail/13031",
@@ -36,7 +43,6 @@
     "https://www.artagenda.jp/exhibition/detail/12919",
     "https://www.artagenda.jp/exhibition/detail/12650",
     "https://www.artagenda.jp/exhibition/detail/13108",
-    "https://www.artagenda.jp/exhibition/detail/12195",
     "https://www.artagenda.jp/exhibition/detail/12607",
     "https://www.artagenda.jp/exhibition/detail/12789",
     "https://www.artagenda.jp/exhibition/detail/12948",
@@ -437,7 +443,6 @@
     "https://www.artagenda.jp/exhibition/detail/12413",
     "https://www.artagenda.jp/exhibition/detail/12663",
     "https://www.artagenda.jp/exhibition/detail/12706",
-    "https://www.artagenda.jp/exhibition/detail/12610",
     "https://www.artagenda.jp/exhibition/detail/12700",
     "https://www.artagenda.jp/exhibition/detail/11730",
     "https://www.artagenda.jp/exhibition/detail/12635",
@@ -494,14 +499,56 @@
     "https://www.artagenda.jp/exhibition/detail/12411",
     "https://www.artagenda.jp/exhibition/detail/11742",
     "https://www.artagenda.jp/exhibition/detail/11942",
-    "https://www.artagenda.jp/exhibition/detail/11804",
-    "https://www.artagenda.jp/exhibition/detail/11953",
-    "https://www.artagenda.jp/exhibition/detail/12292",
-    "https://www.artagenda.jp/exhibition/detail/11664",
-    "https://www.artagenda.jp/exhibition/detail/11289",
-    "https://www.artagenda.jp/exhibition/detail/12012"
+    "https://www.artagenda.jp/exhibition/detail/11804"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261208T210753Z",
+      "title": "アートアジェンダ 展覧会(2026年12月9日 6:07)",
+      "date": "2026-12-08T21:07:53.394910+00:00",
+      "items": [
+        {
+          "title": "髙橋匡太 atmos",
+          "link": "https://www.artagenda.jp/exhibition/detail/13077",
+          "label": "11/28〜2027/1/11",
+          "extra": [
+            "彫刻の森美術館｜神奈川県"
+          ]
+        },
+        {
+          "title": "ギンザ・グラフィック・ギャラリー第418企画展 フランチェスカ・ゲルマンディ と ジャンルイ…",
+          "link": "https://www.artagenda.jp/exhibition/detail/12784",
+          "label": "12/9〜2027/3/25",
+          "extra": [
+            "ギンザ・グラフィック・ギャラリー｜東京都"
+          ]
+        },
+        {
+          "title": "企画展 海南の古刹 願成寺",
+          "link": "https://www.artagenda.jp/exhibition/detail/12958",
+          "label": "12/19〜2027/2/14",
+          "extra": [
+            "和歌山県立博物館｜和歌山県"
+          ]
+        },
+        {
+          "title": "第3期所蔵品展「好太郎の春夏秋冬」",
+          "link": "https://www.artagenda.jp/exhibition/detail/12318",
+          "label": "2027/1/5〜2027/3/22",
+          "extra": [
+            "mima 北海道立三岸好太郎美術館｜北海道"
+          ]
+        },
+        {
+          "title": "渡仏100年記念 山王美術館コレクションでつづる荻須高徳 展",
+          "link": "https://www.artagenda.jp/exhibition/detail/13081",
+          "label": "2027/3/4〜2027/8/2",
+          "extra": [
+            "山王美術館｜大阪府"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261208T070101Z",
       "title": "アートアジェンダ 展覧会(2026年12月8日 16:01)",
@@ -933,29 +980,6 @@
           "label": "2028/1/3〜2028/3/5",
           "extra": [
             "愛知県美術館｜愛知県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261126T184928Z",
-      "title": "アートアジェンダ 展覧会(2026年11月27日 3:49)",
-      "date": "2026-11-26T18:49:28.448992+00:00",
-      "items": [
-        {
-          "title": "特別企画展 歌舞音曲の美術",
-          "link": "https://www.artagenda.jp/exhibition/detail/12103",
-          "label": "12/12〜2027/1/24",
-          "extra": [
-            "大和文華館｜奈良県"
-          ]
-        },
-        {
-          "title": "［特集展示］重なりあうまなざし 美術でたどるアメリカと日本",
-          "link": "https://www.artagenda.jp/exhibition/detail/12350",
-          "label": "2027/1/16〜2027/2/7",
-          "extra": [
-            "福島県立美術館｜福島県"
           ]
         }
       ]
