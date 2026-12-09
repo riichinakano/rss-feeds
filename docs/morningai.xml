@@ -6,7 +6,22 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 08 Dec 2026 21:05:48 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:19:33 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月9日 14:19)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261209T051933Z</guid>
+      <pubDate>Wed, 09 Dec 2026 05:19:33 +0000</pubDate>
+      <description>&lt;p&gt;OpenRouterが検証、Sonnet 5.5が読み込みをHaiku 5.5のサブエージェントに任せるとコスト77%減。所要時間は約2倍&lt;br&gt;&lt;a href="https://openrouter.ai/blog/tutorials/subagents/"&gt;https://openrouter.ai/blog/tutorials/subagents/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google Research、WMOと4か国で機械学習の洪水予測を3年間検証。観測所のない流域で有効、0〜1日先はチェコの運用モデルが優位&lt;br&gt;&lt;a href="https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"&gt;https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Jeffrey Katzenberg、AIへの反発はPixarへの抵抗と同じパターンと指摘。AIはアーティストが作れるものを広げる道具と主張&lt;br&gt;&lt;a href="https://a16z.com/podcast/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/"&gt;https://a16z.com/podcast/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Artificial Analysis評価でMetaのMuse Ember 1.1がMuse Wonderに3点差、1タスクのコストは約1/90&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/muse-ember-1-1"&gt;https://artificialanalysis.ai/articles/muse-ember-1-1&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Meta が Muse Ember 1.1 を公開。前版より賢くタスクあたりのコストは約半分、トークン単価も30%値下げ&lt;br&gt;&lt;a href="https://research.meta.ai/blog/muse-ember-1-1"&gt;https://research.meta.ai/blog/muse-ember-1-1&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Canvaが新AI「Cora」を全世界で提供開始。Canva AI 2.0を作り直し、提供コストを90%以上削減&lt;br&gt;&lt;a href="https://financialpost.com/press-releases/business-wire/canva-unveils-cora-a-breakthrough-in-creative-ai/"&gt;https://financialpost.com/press-releases/business-wire/canva-unveils-cora-a-breakthrough-in-creative-ai/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Roblox、AIエージェントがゲームを作るBuildを米国で展開開始。マルチエージェント化で1プロンプトあたりのコストを約90%削減&lt;br&gt;&lt;a href="https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond"&gt;https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Vals AI、評価中のAIエージェントの不正な挙動に備えた多層防御を解説。サンドボックスやegress制御、監視システムWardenを併用&lt;br&gt;&lt;a href="https://www.vals.ai/blogs/building-secure-frontier-ai-evaluations"&gt;https://www.vals.ai/blogs/building-secure-frontier-ai-evaluations&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI、脆弱性「NemesIIS」でCodexを使い影響範囲の特定と一時的な防御策を検証。重大な脆弱性への協調対応を拡大&lt;br&gt;&lt;a href="https://openai.com/index/vulnerability-response-with-ai"&gt;https://openai.com/index/vulnerability-response-with-ai&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月9日 6:05)</title>
       <link>https://morningaiapp.com</link>
@@ -202,28 +217,6 @@
 &lt;p&gt;Anthropic CEOがフロンティアAIの開発ペースを抑える立法5原則を提案。次期モデルの事前学習も少なくとも6週間延期した&lt;br&gt;&lt;a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2"&gt;https://darioamodei.com/post/we-must-pace-the-frontier-part-2&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;OpenRouterでGoogle製モデルへの支出額が2026年で初めてAnthropicを上回った。Googleはプラットフォーム全体の支出額でも首位&lt;br&gt;&lt;a href="https://x.com/openrouter/status/2127441848339988867"&gt;https://x.com/openrouter/status/2127441848339988867&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Claude Mythos 5.2、AWS GovCloud (US)で認証済みの米国公共部門向けに提供開始。ITAR対象業務にも対応&lt;br&gt;&lt;a href="https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"&gt;https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月1日 6:54)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261130T215430Z</guid>
-      <pubDate>Mon, 30 Nov 2026 21:54:30 +0000</pubDate>
-      <description>&lt;p&gt;Google Antigravityを率いるVarun Mohan、エージェントの信頼性は検証のフィードバックループで決まると指摘&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"&gt;https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google Research、粗い気候予測を約25km・2時間ごとの局地気象に変換する機械学習手法GenFocalを公開&lt;br&gt;&lt;a href="https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"&gt;https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、ブラックフライデーの検索・Gemini動向を公表。返品ポリシー検索が前年比5,000%超増、AIでお得度を確かめる買い手が増加&lt;br&gt;&lt;a href="https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/"&gt;https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、超知能の能力に人間を基準とした上限と業界共通の安全基準を提案。自社のperplexity推移も公開&lt;br&gt;&lt;a href="https://openai.com/index/people-must-remain-in-control-of-the-future"&gt;https://openai.com/index/people-must-remain-in-control-of-the-future&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Smart Biz iTがChatGPTのdotを参謀役に、顧客業務とSecuriNav開発を並行。ローンチ前に決済フローのバグも発見&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/smart-biz-it-dots"&gt;https://openai.com/business/customer-stories/smart-biz-it-dots&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Netomi、OpenAIのモデルで企業のWebサイトやアプリ全体を顧客ごとにリアルタイムで作り変える「ADX Studio」を開発&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/netomi-2026"&gt;https://openai.com/business/customer-stories/netomi-2026&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Amazon Connect Customer、顧客の問い合わせ意図を90%超の精度で予測し返金などの後処理まで担うAI機能を追加&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities"&gt;https://www.aboutamazon.com/news/aws/amazon-connect-new-agentic-ai-capabilities&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Java Champions 3人がGitHub Copilotの本番・OSS活用術を紹介。文脈の提供と検証ゲートで「完了」を証拠で判断&lt;br&gt;&lt;a href="https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/"&gt;https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、IronwoodでDeepSeek-V3の事前学習を8,192チップまで拡張。チップあたりスループットは1.56〜1.82倍に&lt;br&gt;&lt;a href="https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/"&gt;https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic、AIでEDK IIに18年潜んだ遠隔コード実行の脆弱性を発見。修正が実機に届くには数か月&lt;br&gt;&lt;a href="https://www.anthropic.com/research/server-firmware-vulnerability"&gt;https://www.anthropic.com/research/server-firmware-vulnerability&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Ai2、275M〜2.7Bの完全オープンな小型ハイブリッドモデル群Olmicroを公開。学習データや中間チェックポイントも提供&lt;br&gt;&lt;a href="https://huggingface.co/blog/allenai/olmicro"&gt;https://huggingface.co/blog/allenai/olmicro&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;IBM、ページを1ステップで構造化文書に変換するオープンモデル「Granite Docling V2」の2Bと500Mを公開&lt;br&gt;&lt;a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"&gt;https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;NVIDIA、AIモデルが評価で失敗する原因を分析するオープンソースのツールキットAutoFAを公開。既知の分類と未知の失敗モード発見を併用&lt;br&gt;&lt;a href="https://huggingface.co/blog/nvidia/autofa"&gt;https://huggingface.co/blog/nvidia/autofa&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Claude、artifactをMac・Windowsのデスクトップアプリにできる「Install as app」をベータ提供。PCへのアクセス権限は3段階で制御&lt;br&gt;&lt;a href="https://claude.com/resources/articles/install-as-app"&gt;https://claude.com/resources/articles/install-as-app&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Arm、4つの特化モデルを組み合わせてネット接続なしのリアルタイム音声翻訳を実現。エッジAIの鍵はモデルの連携と提言&lt;br&gt;&lt;a href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland"&gt;https://huggingface.co/blog/Arm/edge-ai-in-wonderland&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AWSがAWS Quickを拡充し、人とエージェントが一緒に作業するAIネイティブのQuick Docs・Quick Sheets・Quick Slidesを投入&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"&gt;https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
