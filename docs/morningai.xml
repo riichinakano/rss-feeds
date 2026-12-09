@@ -6,7 +6,33 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 05:19:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:51:46 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月10日 8:51)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261209T235146Z</guid>
+      <pubDate>Wed, 09 Dec 2026 23:51:46 +0000</pubDate>
+      <description>&lt;p&gt;Google DeepMind、Google AI Ultra加入者がAmpなど外部コーディングツールでGemini 4を使える試験を開始&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"&gt;https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google Workspace、「agentic workspace」を発表。目標を渡すとGeminiが複数アプリをまたいで作業を完了&lt;br&gt;&lt;a href="https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"&gt;https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAIがChatGPTとCodexの1クエリあたりの電力と水を推計。中央値で電力0.33Wh、データセンターの水0.002mL&lt;br&gt;&lt;a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use"&gt;https://openai.com/index/how-much-water-and-electricity-does-ai-use&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;米大統領が連邦許認可改革法BAAJAに署名し成立。審査期限の裁判所による強制やNEPA訴訟の150日期限を導入&lt;br&gt;&lt;a href="https://a16z.com/a-historic-victory-for-american-reindustrialization/"&gt;https://a16z.com/a-historic-victory-for-american-reindustrialization/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、企業向けGemini agentの提供を世界中に拡大。Google Workspaceに組み込み、Claude Opus 5.5なども選択できる&lt;br&gt;&lt;a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"&gt;https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Kodak がマイクロフィルムの製造を再開。業界最後の大手供給元が2025年に撤退し供給が細るなか、2027年から全世界で販売&lt;br&gt;&lt;a href="https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"&gt;https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAIがMoonshotと共同でChatGPTに暴力関連の警告や会話終了を導入。導入群は危害リスクを示すメッセージが平均43%少なかった&lt;br&gt;&lt;a href="https://openai.com/index/violence-interventions-in-chatgpt"&gt;https://openai.com/index/violence-interventions-in-chatgpt&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Cloudflare、脆弱性監査スキル security-audit-skill の新版をオープンソースで公開。フル監査は約$15〜100&lt;br&gt;&lt;a href="https://blog.cloudflare.com/new-security-audit-skill/"&gt;https://blog.cloudflare.com/new-security-audit-skill/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Claude、同僚が作ったアーティファクトを探して自分版に作り変えられる「Explore」ページをベータ公開&lt;br&gt;&lt;a href="https://claude.com/resources/articles/explore-artifacts"&gt;https://claude.com/resources/articles/explore-artifacts&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Dharma、ThinkStation PGX 1台に機密を社外AIに出さないゲートウェイを構築。判定精度68.0%を一晩で87.6%に改善&lt;br&gt;&lt;a href="https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"&gt;https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Thinking Machines Lab、学習したモデルをそのまま本番APIで提供できるTinker Servingのパブリックベータを開始&lt;br&gt;&lt;a href="https://thinkingmachines.ai/news/tinker-serving/"&gt;https://thinkingmachines.ai/news/tinker-serving/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic、AIエージェント集団の失敗5類型を政治経済学で検証。金銭やピア制裁より役割を明示するルールが効いた&lt;br&gt;&lt;a href="https://www.anthropic.com/research/multi-agent-governance"&gt;https://www.anthropic.com/research/multi-agent-governance&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Claude Enterprise、Microsoft Purview の秘密度ラベルに対応。ラベル付きのファイルやメールをブロックできる&lt;br&gt;&lt;a href="https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"&gt;https://claude.com/resources/articles/microsoft-purview-sensitivity-labels&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;a16z、物理AIの解釈可能性ツールを開発するWorld Mechanicsの3,000万ドルのプレシードラウンドをリード&lt;br&gt;&lt;a href="https://a16z.com/announcement/investing-in-world-mechanics/"&gt;https://a16z.com/announcement/investing-in-world-mechanics/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;ElevenLabs、ディクテーションと会議メモを統合したデスクトップアプリElevenAIをアーリーアクセス公開。Scribe v3を搭載&lt;br&gt;&lt;a href="https://elevenlabs.io/blog/elevenai"&gt;https://elevenlabs.io/blog/elevenai&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;IBMのエージェントハーネスCUGA、新機能EventsとChannelsでプロンプトなしに起動しDiscordやSlackへ自ら報告できる&lt;br&gt;&lt;a href="https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"&gt;https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google DeepMind、がん研究データのAI活用に向けCRUK Scotland Instituteの3年間フェローシップに資金提供&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Claude Tag が Slack で一般提供開始。Team と Enterprise プランで @Claude に仕事を任せられる&lt;br&gt;&lt;a href="https://claude.com/resources/articles/claude-tag-generally-available-in-slack"&gt;https://claude.com/resources/articles/claude-tag-generally-available-in-slack&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、ADK for Kotlin 2.0を公開。Kotlin DSLのグラフ型ワークフローでエージェント連携を決定的に制御&lt;br&gt;&lt;a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/"&gt;https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、結婚式準備をGeminiで効率化する7つの使い方を紹介。予算の内訳づくりや契約書のチェック、席次表の作成に使える&lt;br&gt;&lt;a href="https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"&gt;https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月9日 14:19)</title>
       <link>https://morningaiapp.com</link>
@@ -202,21 +228,6 @@
 &lt;p&gt;DeepMind、Antigravityに論文データ抽出のDataset Curatorと引用検証のCitation Checkerを追加&lt;br&gt;&lt;a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"&gt;https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Google DeepMind、細胞の薬剤反応を予測するオープンモデル CellGemma を公開。GPU 1台で仮想スクリーニングを実行できる&lt;br&gt;&lt;a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"&gt;https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;エージェントCUGA、GPT-OSS-120Bのままハーネスを改善しVAKRAのmultihop成功率を19%から52.8%に向上&lt;br&gt;&lt;a href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"&gt;https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月1日 18:43)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261201T094357Z</guid>
-      <pubDate>Tue, 01 Dec 2026 09:43:57 +0000</pubDate>
-      <description>&lt;p&gt;AWS、チームで1つのAIエージェント作業空間を共有できるshared Kiro Crewを発表。1人の修正が全員のスキルになる&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise"&gt;https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AWS、AIと自動推論でバグを探すProject C2を一部顧客に提供開始。オープンソース22件で800件超のバグを発見&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss"&gt;https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AWSがコーディングエージェント向けに設計した新しいAWS Amplifyを発表。ホスティングとバックエンドを1つのAWSアカウントで用意する&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/what-is-aws-amplify"&gt;https://www.aboutamazon.com/news/aws/what-is-aws-amplify&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AWS、re:Invent 2026でエージェント時代の基盤として新しいAWS AmplifyやKiro Crewsなどを発表&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"&gt;https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Cloudflare、Anthropicの格子暗号への量子攻撃研究は理論上の成果で、ML-KEMとML-DSAの安全性に影響しないと解説&lt;br&gt;&lt;a href="https://blog.cloudflare.com/pq-is-still-safe/"&gt;https://blog.cloudflare.com/pq-is-still-safe/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Faceが2026年秋のオープンソース動向を報告。オープンモデルは最先端に数か月差、コストは約10分の1&lt;br&gt;&lt;a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"&gt;https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic CEOがフロンティアAIの開発ペースを抑える立法5原則を提案。次期モデルの事前学習も少なくとも6週間延期した&lt;br&gt;&lt;a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2"&gt;https://darioamodei.com/post/we-must-pace-the-frontier-part-2&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenRouterでGoogle製モデルへの支出額が2026年で初めてAnthropicを上回った。Googleはプラットフォーム全体の支出額でも首位&lt;br&gt;&lt;a href="https://x.com/openrouter/status/2127441848339988867"&gt;https://x.com/openrouter/status/2127441848339988867&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Claude Mythos 5.2、AWS GovCloud (US)で認証済みの米国公共部門向けに提供開始。ITAR対象業務にも対応&lt;br&gt;&lt;a href="https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"&gt;https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

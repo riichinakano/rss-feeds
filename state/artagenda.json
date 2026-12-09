@@ -1,5 +1,13 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/12735",
+    "https://www.artagenda.jp/exhibition/detail/11591",
+    "https://www.artagenda.jp/exhibition/detail/13013",
+    "https://www.artagenda.jp/exhibition/detail/12230",
+    "https://www.artagenda.jp/exhibition/detail/13072",
+    "https://www.artagenda.jp/exhibition/detail/13134",
+    "https://www.artagenda.jp/exhibition/detail/13144",
+    "https://www.artagenda.jp/exhibition/detail/12289",
     "https://www.artagenda.jp/exhibition/detail/12840",
     "https://www.artagenda.jp/exhibition/detail/12195",
     "https://www.artagenda.jp/exhibition/detail/12784",
@@ -150,7 +158,6 @@
     "https://www.artagenda.jp/exhibition/detail/12544",
     "https://www.artagenda.jp/exhibition/detail/12180",
     "https://www.artagenda.jp/exhibition/detail/13032",
-    "https://www.artagenda.jp/exhibition/detail/13013",
     "https://www.artagenda.jp/exhibition/detail/13012",
     "https://www.artagenda.jp/exhibition/detail/12983",
     "https://www.artagenda.jp/exhibition/detail/12979",
@@ -183,8 +190,6 @@
     "https://www.artagenda.jp/exhibition/detail/11951",
     "https://www.artagenda.jp/exhibition/detail/12738",
     "https://www.artagenda.jp/exhibition/detail/12964",
-    "https://www.artagenda.jp/exhibition/detail/11591",
-    "https://www.artagenda.jp/exhibition/detail/12735",
     "https://www.artagenda.jp/exhibition/detail/12952",
     "https://www.artagenda.jp/exhibition/detail/12744",
     "https://www.artagenda.jp/exhibition/detail/11869",
@@ -494,14 +499,56 @@
     "https://www.artagenda.jp/exhibition/detail/11916",
     "https://www.artagenda.jp/exhibition/detail/11844",
     "https://www.artagenda.jp/exhibition/detail/12207",
-    "https://www.artagenda.jp/exhibition/detail/12349",
-    "https://www.artagenda.jp/exhibition/detail/12003",
-    "https://www.artagenda.jp/exhibition/detail/12411",
-    "https://www.artagenda.jp/exhibition/detail/11742",
-    "https://www.artagenda.jp/exhibition/detail/11942",
-    "https://www.artagenda.jp/exhibition/detail/11804"
+    "https://www.artagenda.jp/exhibition/detail/12349"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261209T235400Z",
+      "title": "アートアジェンダ 展覧会(2026年12月10日 8:54)",
+      "date": "2026-12-09T23:54:00.910603+00:00",
+      "items": [
+        {
+          "title": "佐川晃司展 絵画、居場所のこと",
+          "link": "https://www.artagenda.jp/exhibition/detail/12230",
+          "label": "2027/1/15〜2027/3/22",
+          "extra": [
+            "滋賀県立美術館｜滋賀県"
+          ]
+        },
+        {
+          "title": "棟方志功記念館コレクションによる 棟方志功展",
+          "link": "https://www.artagenda.jp/exhibition/detail/12289",
+          "label": "2027/2/6〜2027/3/28",
+          "extra": [
+            "宮城県美術館｜宮城県"
+          ]
+        },
+        {
+          "title": "Mozuミニチュア展２ のぞいてみよう、ちいさなせかい",
+          "link": "https://www.artagenda.jp/exhibition/detail/13072",
+          "label": "2027/3/20〜2027/5/16",
+          "extra": [
+            "福岡市科学館｜福岡県"
+          ]
+        },
+        {
+          "title": "はしもとみお木彫展「たからづかアニマルランド」",
+          "link": "https://www.artagenda.jp/exhibition/detail/13134",
+          "label": "2027/4/23〜2027/6/27",
+          "extra": [
+            "宝塚市立文化芸術センター｜兵庫県"
+          ]
+        },
+        {
+          "title": "特別展 田中達也展 みたてのくみたて",
+          "link": "https://www.artagenda.jp/exhibition/detail/13144",
+          "label": "2027/7/24〜2027/10/18",
+          "extra": [
+            "大阪歴史博物館｜大阪府"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261208T210753Z",
       "title": "アートアジェンダ 展覧会(2026年12月9日 6:07)",
@@ -917,69 +964,6 @@
           "label": "2027/1/30〜2027/4/11",
           "extra": [
             "茨城県近代美術館｜茨城県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261127T184140Z",
-      "title": "アートアジェンダ 展覧会(2026年11月28日 3:41)",
-      "date": "2026-11-27T18:41:40.206818+00:00",
-      "items": [
-        {
-          "title": "国立アイヌ民族博物館企画展「多蘭泊から稚咲内へ ―樺太アイヌの近現代」",
-          "link": "https://www.artagenda.jp/exhibition/detail/13082",
-          "label": "12/12〜2027/2/14",
-          "extra": [
-            "国立アイヌ民族博物館｜北海道"
-          ]
-        },
-        {
-          "title": "南桂子 ―銅版が紡ぐひそやかな夢―",
-          "link": "https://www.artagenda.jp/exhibition/detail/12097",
-          "label": "2027/1/16〜2027/4/4",
-          "extra": [
-            "群馬県立館林美術館｜群馬県"
-          ]
-        },
-        {
-          "title": "クヴェレ美術館 開館記念展Ⅲ Meet 美の交差点 棟方志功と清宮質文",
-          "link": "https://www.artagenda.jp/exhibition/detail/13090",
-          "label": "2027/1/23〜2027/4/11",
-          "extra": [
-            "クヴェレ美術館｜茨城県"
-          ]
-        },
-        {
-          "title": "シルクロードの手仕事──中央アジアの華麗なる刺繍とジュエリー 広島県立美術館コレクション…",
-          "link": "https://www.artagenda.jp/exhibition/detail/13068",
-          "label": "2027/4/29〜2027/6/27",
-          "extra": [
-            "愛知県美術館｜愛知県"
-          ]
-        },
-        {
-          "title": "没後50年 熊谷守一展",
-          "link": "https://www.artagenda.jp/exhibition/detail/13069",
-          "label": "2027/7/16〜2027/9/12",
-          "extra": [
-            "愛知県美術館｜愛知県"
-          ]
-        },
-        {
-          "title": "雨夜に星を見いだす 木村定三の陶磁コレクション",
-          "link": "https://www.artagenda.jp/exhibition/detail/13070",
-          "label": "2027/10/1〜2027/12/5",
-          "extra": [
-            "愛知県美術館｜愛知県"
-          ]
-        },
-        {
-          "title": "幕末土佐の天才絵師 絵金",
-          "link": "https://www.artagenda.jp/exhibition/detail/13071",
-          "label": "2028/1/3〜2028/3/5",
-          "extra": [
-            "愛知県美術館｜愛知県"
           ]
         }
       ]

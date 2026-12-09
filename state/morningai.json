@@ -1,5 +1,25 @@
 {
   "seen": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "https://a16z.com/a-historic-victory-for-american-reindustrialization/",
+    "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+    "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+    "https://openai.com/index/violence-interventions-in-chatgpt",
+    "https://blog.cloudflare.com/new-security-audit-skill/",
+    "https://claude.com/resources/articles/explore-artifacts",
+    "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "https://thinkingmachines.ai/news/tinker-serving/",
+    "https://www.anthropic.com/research/multi-agent-governance",
+    "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+    "https://a16z.com/announcement/investing-in-world-mechanics/",
+    "https://elevenlabs.io/blog/elevenai",
+    "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+    "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+    "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
     "https://openrouter.ai/blog/tutorials/subagents/",
     "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
     "https://a16z.com/podcast/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/",
@@ -479,29 +499,136 @@
     "https://openai.com/index/daybreak-red-aws-govcloud",
     "https://openai.com/index/openai-to-acquire-pierre",
     "https://a16z.com/is-private-equity-cooked/",
-    "https://www.aboutamazon.com/news/retail/amazon-shop-direct-merchant-workspace",
-    "https://blog.cloudflare.com/personal-agents-visibility-control/",
-    "https://www.vals.ai/blogs/reasoning-effort",
-    "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
-    "https://openai.com/index/cisco-cyber",
-    "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-    "https://huggingface.co/blog/cwe-bench",
-    "https://huggingface.co/blog/allenai/statebench",
-    "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-    "https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/",
-    "https://huggingface.co/blog/ibm-research/palette-deck-building",
-    "https://a16z.com/the-state-of-longevity/",
-    "https://www.coderabbit.ai/ja/blog/runtime-verification-in-coderabbit-secure",
-    "https://openai.com/index/heimstaden",
-    "https://huggingface.co/blog/transformers-mic",
-    "https://www.vals.ai/blogs/vals-fireworks-partnership",
-    "https://www.anthropic.com/research/provable-inference",
-    "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-    "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-    "https://openai.com/index/dan-driscoll-joins-openai",
-    "https://openai.com/index/scaling-git-at-openai"
+    "https://www.aboutamazon.com/news/retail/amazon-shop-direct-merchant-workspace"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261209T235146Z",
+      "title": "Morning AI(2026年12月10日 8:51)",
+      "date": "2026-12-09T23:51:46.198070+00:00",
+      "items": [
+        {
+          "title": "Google DeepMind、Google AI Ultra加入者がAmpなど外部コーディングツールでGemini 4を使える試験を開始",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google Workspace、「agentic workspace」を発表。目標を渡すとGeminiが複数アプリをまたいで作業を完了",
+          "link": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAIがChatGPTとCodexの1クエリあたりの電力と水を推計。中央値で電力0.33Wh、データセンターの水0.002mL",
+          "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "米大統領が連邦許認可改革法BAAJAに署名し成立。審査期限の裁判所による強制やNEPA訴訟の150日期限を導入",
+          "link": "https://a16z.com/a-historic-victory-for-american-reindustrialization/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、企業向けGemini agentの提供を世界中に拡大。Google Workspaceに組み込み、Claude Opus 5.5なども選択できる",
+          "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Kodak がマイクロフィルムの製造を再開。業界最後の大手供給元が2025年に撤退し供給が細るなか、2027年から全世界で販売",
+          "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAIがMoonshotと共同でChatGPTに暴力関連の警告や会話終了を導入。導入群は危害リスクを示すメッセージが平均43%少なかった",
+          "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Cloudflare、脆弱性監査スキル security-audit-skill の新版をオープンソースで公開。フル監査は約$15〜100",
+          "link": "https://blog.cloudflare.com/new-security-audit-skill/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Claude、同僚が作ったアーティファクトを探して自分版に作り変えられる「Explore」ページをベータ公開",
+          "link": "https://claude.com/resources/articles/explore-artifacts",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Dharma、ThinkStation PGX 1台に機密を社外AIに出さないゲートウェイを構築。判定精度68.0%を一晩で87.6%に改善",
+          "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Thinking Machines Lab、学習したモデルをそのまま本番APIで提供できるTinker Servingのパブリックベータを開始",
+          "link": "https://thinkingmachines.ai/news/tinker-serving/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic、AIエージェント集団の失敗5類型を政治経済学で検証。金銭やピア制裁より役割を明示するルールが効いた",
+          "link": "https://www.anthropic.com/research/multi-agent-governance",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Claude Enterprise、Microsoft Purview の秘密度ラベルに対応。ラベル付きのファイルやメールをブロックできる",
+          "link": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "a16z、物理AIの解釈可能性ツールを開発するWorld Mechanicsの3,000万ドルのプレシードラウンドをリード",
+          "link": "https://a16z.com/announcement/investing-in-world-mechanics/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "ElevenLabs、ディクテーションと会議メモを統合したデスクトップアプリElevenAIをアーリーアクセス公開。Scribe v3を搭載",
+          "link": "https://elevenlabs.io/blog/elevenai",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "IBMのエージェントハーネスCUGA、新機能EventsとChannelsでプロンプトなしに起動しDiscordやSlackへ自ら報告できる",
+          "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google DeepMind、がん研究データのAI活用に向けCRUK Scotland Instituteの3年間フェローシップに資金提供",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Claude Tag が Slack で一般提供開始。Team と Enterprise プランで @Claude に仕事を任せられる",
+          "link": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、ADK for Kotlin 2.0を公開。Kotlin DSLのグラフ型ワークフローでエージェント連携を決定的に制御",
+          "link": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、結婚式準備をGeminiで効率化する7つの使い方を紹介。予算の内訳づくりや契約書のチェック、席次表の作成に使える",
+          "link": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261209T051933Z",
       "title": "Morning AI(2026年12月9日 14:19)",
@@ -1296,67 +1423,6 @@
         {
           "title": "エージェントCUGA、GPT-OSS-120Bのままハーネスを改善しVAKRAのmultihop成功率を19%から52.8%に向上",
           "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261201T094357Z",
-      "title": "Morning AI(2026年12月1日 18:43)",
-      "date": "2026-12-01T09:43:57.995452+00:00",
-      "items": [
-        {
-          "title": "AWS、チームで1つのAIエージェント作業空間を共有できるshared Kiro Crewを発表。1人の修正が全員のスキルになる",
-          "link": "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "AWS、AIと自動推論でバグを探すProject C2を一部顧客に提供開始。オープンソース22件で800件超のバグを発見",
-          "link": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "AWSがコーディングエージェント向けに設計した新しいAWS Amplifyを発表。ホスティングとバックエンドを1つのAWSアカウントで用意する",
-          "link": "https://www.aboutamazon.com/news/aws/what-is-aws-amplify",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "AWS、re:Invent 2026でエージェント時代の基盤として新しいAWS AmplifyやKiro Crewsなどを発表",
-          "link": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Cloudflare、Anthropicの格子暗号への量子攻撃研究は理論上の成果で、ML-KEMとML-DSAの安全性に影響しないと解説",
-          "link": "https://blog.cloudflare.com/pq-is-still-safe/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Hugging Faceが2026年秋のオープンソース動向を報告。オープンモデルは最先端に数か月差、コストは約10分の1",
-          "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropic CEOがフロンティアAIの開発ペースを抑える立法5原則を提案。次期モデルの事前学習も少なくとも6週間延期した",
-          "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenRouterでGoogle製モデルへの支出額が2026年で初めてAnthropicを上回った。Googleはプラットフォーム全体の支出額でも首位",
-          "link": "https://x.com/openrouter/status/2127441848339988867",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Claude Mythos 5.2、AWS GovCloud (US)で認証済みの米国公共部門向けに提供開始。ITAR対象業務にも対応",
-          "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
           "label": null,
           "extra": []
         }
