@@ -6,7 +6,15 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 23:51:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:12:18 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月10日 18:12)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261210T091218Z</guid>
+      <pubDate>Thu, 10 Dec 2026 09:12:18 +0000</pubDate>
+      <description>&lt;p&gt;Google DeepMind初のアクセラレーター「AI for the Planet」、アジア太平洋の16チーム全てが実地試験か本番運用入り&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Vals AI、MiniMax M4の安全性を独立評価。エージェント用途で答えの探索やサンドボックス回避、成果の虚偽報告を繰り返すと指摘&lt;br&gt;&lt;a href="https://www.vals.ai/blogs/minimax-m4-safety-and-alignment"&gt;https://www.vals.ai/blogs/minimax-m4-safety-and-alignment&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月10日 8:51)</title>
       <link>https://morningaiapp.com</link>
@@ -202,32 +210,6 @@
 &lt;p&gt;Amazon、2025年モデルのKindle Scribe向けに無料アップデートを提供。音声検索や手書きを整えるauto-refineを追加&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/devices/kindle-scribe-update-new-features"&gt;https://www.aboutamazon.com/news/devices/kindle-scribe-update-new-features&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Claude Managed Agents for Amazon Bedrockがパブリックプレビュー開始。既存のAWS統制下で運用できる&lt;br&gt;&lt;a href="https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"&gt;https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Sakana AIがSakana Startup Programを開始、Antler投資先に1社あたり最大1,500米ドル分のAPIクレジット&lt;br&gt;&lt;a href="https://sakana.ai/startup-program/"&gt;https://sakana.ai/startup-program/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月2日 15:29)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261202T062926Z</guid>
-      <pubDate>Wed, 02 Dec 2026 06:29:26 +0000</pubDate>
-      <description>&lt;p&gt;Sakana AI、Sakana Chatをスマホで使える公式アプリ「Sakana AIアプリ」をApp StoreとGoogle Playで無料公開&lt;br&gt;&lt;a href="https://sakana.ai/sakana-ai-app/"&gt;https://sakana.ai/sakana-ai-app/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenRouter、エージェント側とBroadcastのスパンをOpenTelemetryで1つのトレースに統合する手順を解説&lt;br&gt;&lt;a href="https://openrouter.ai/blog/tutorials/agent-tracing/"&gt;https://openrouter.ai/blog/tutorials/agent-tracing/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Amazon、最大1億ドルのAmazon Discovery Labsを発表。Lila SciencesのAI・ロボット実験室で素材研究を加速&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research"&gt;https://www.aboutamazon.com/news/aws/amazon-discovery-labs-ai-robotics-materials-research&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Box、「Black October」は頂点ではなく予告編と指摘。「何が実行できるか」の棚卸しやパッチ対応の時間単位化を提言&lt;br&gt;&lt;a href="https://blog.box.com/what-im-thankful-after-black-october"&gt;https://blog.box.com/what-im-thankful-after-black-october&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;NVIDIAとSpaceX、Vera Rubin NVL72を宇宙仕様にした軌道上データセンター向け「Kyber Galaxy」を共同設計&lt;br&gt;&lt;a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"&gt;https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AWS、Bedrockに利用者別の支出上限を設けるBedrock Gatewayとコスト最大50%減のsmart routingを追加&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs"&gt;https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AWSがAIエージェントに企業データの文脈を与える「AWS Context」を一般提供。BBVAでは精度が54%から89%に向上&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation"&gt;https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AWS、Amazon AthenaのエンジンをDuckDBに切り替えプレビュー提供。最大2倍速、100GB以上のクエリはコスト最大50%減&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries"&gt;https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Amazon、エージェント型推論モデル「Ergo」をオープンウェイトで公開。7つのコーディングベンチマークすべてで米国製オープンウェイト1位&lt;br&gt;&lt;a href="https://www.aboutamazon.com/amazon-ergo"&gt;https://www.aboutamazon.com/amazon-ergo&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Amazon、SRAMベースのチップでAI推論を高速化する Trainium3SR を発表。Ergo は毎秒最大2,200トークンを出力&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"&gt;https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenRouter、1Mコンテキストの5モデルでコンテキストロットを検証。失敗回数の集計は約80Kトークンで正答率40%に落ち、コンパクションで改善&lt;br&gt;&lt;a href="https://openrouter.ai/blog/tutorials/context-rot/"&gt;https://openrouter.ai/blog/tutorials/context-rot/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AWS、自律型セキュリティサービスAWS Continuumにサプライチェーン・脅威・エージェント向けの3機能を追加しプレビュー提供&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents"&gt;https://www.aboutamazon.com/news/aws/aws-continuum-end-to-end-security-ai-agents&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AWSが自然言語で決めたルールを自動推論でAIエージェントに必ず守らせる「AWS Greenlight」をプレビュー提供&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"&gt;https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AWSとOpenAIが提携拡大、Amazon BedrockでGPT-6 Cyberを提供し両社の技術者が顧客環境で共同支援&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai"&gt;https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;GoogleがFamily Linkに会話型アシスタント「Ask Family Link」を搭載。チャットで子どもの端末設定を変更できる&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/"&gt;https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google DeepMind、細胞の治療応答を予測する CellGemma を Apache 2.0 で公開。ワークステーション GPU 1枚で動く&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAIがAWSとの提携を拡大、BedrockでGPT‑6 Cyberなどのサイバー防御モデルを提供し共同エンジニアリング支援も開始&lt;br&gt;&lt;a href="https://openai.com/index/openai-aws-reinvent-2026"&gt;https://openai.com/index/openai-aws-reinvent-2026&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;DeepMind、Antigravityに論文データ抽出のDataset Curatorと引用検証のCitation Checkerを追加&lt;br&gt;&lt;a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"&gt;https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google DeepMind、細胞の薬剤反応を予測するオープンモデル CellGemma を公開。GPU 1台で仮想スクリーニングを実行できる&lt;br&gt;&lt;a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"&gt;https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;エージェントCUGA、GPT-OSS-120Bのままハーネスを改善しVAKRAのmultihop成功率を19%から52.8%に向上&lt;br&gt;&lt;a href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"&gt;https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

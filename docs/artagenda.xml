@@ -6,7 +6,16 @@
     <description>アートアジェンダ 展覧会 の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/artagenda.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 09 Dec 2026 23:54:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:14:35 +0000</lastBuildDate>
+    <item>
+      <title>アートアジェンダ 展覧会(2026年12月10日 18:14)</title>
+      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
+      <guid isPermaLink="false">artagenda-20261210T091435Z</guid>
+      <pubDate>Thu, 10 Dec 2026 09:14:35 +0000</pubDate>
+      <description>&lt;p&gt;[12/13〜2027/6/6] 特集展示「幕末・明治の画家たち」&lt;br&gt;岡田美術館｜神奈川県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13156"&gt;https://www.artagenda.jp/exhibition/detail/13156&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[2027/1/26〜2027/3/28] 遊廓の美術史&lt;br&gt;太田記念美術館｜東京都&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/11944"&gt;https://www.artagenda.jp/exhibition/detail/11944&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[2027/1/30〜2027/5/16] 特集展示 版画の彩 笹島喜平と師 棟方志功&lt;br&gt;半蔵門ミュージアム｜東京都&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13094"&gt;https://www.artagenda.jp/exhibition/detail/13094&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>アートアジェンダ 展覧会(2026年12月10日 8:54)</title>
       <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
@@ -128,14 +137,6 @@
       <guid isPermaLink="false">artagenda-20261129T172549Z</guid>
       <pubDate>Sun, 29 Nov 2026 17:25:49 +0000</pubDate>
       <description>&lt;p&gt;[2027/1/23〜2027/3/22] 美を綴る 挿絵本の時代 言葉と美術で広がる小さな世界&lt;br&gt;栃木県立美術館｜栃木県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12265"&gt;https://www.artagenda.jp/exhibition/detail/12265&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>アートアジェンダ 展覧会(2026年11月29日 2:21)</title>
-      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
-      <guid isPermaLink="false">artagenda-20261128T172117Z</guid>
-      <pubDate>Sat, 28 Nov 2026 17:21:17 +0000</pubDate>
-      <description>&lt;p&gt;[2027/1/22〜2027/3/22] 特別展 畦地梅太郎展 山のまなざし、生きている版&lt;br&gt;八王子市夢美術館｜東京都&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12533"&gt;https://www.artagenda.jp/exhibition/detail/12533&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;[2027/1/30〜2027/4/11] ポップ・アート 時代を変えた４人 POP ART: THE FAB 4! ＆ 4 SPECIAL GUESTS&lt;br&gt;茨城県近代美術館｜茨城県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12123"&gt;https://www.artagenda.jp/exhibition/detail/12123&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

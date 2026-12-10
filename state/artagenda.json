@@ -1,12 +1,16 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/12854",
+    "https://www.artagenda.jp/exhibition/detail/13144",
+    "https://www.artagenda.jp/exhibition/detail/11944",
+    "https://www.artagenda.jp/exhibition/detail/13156",
+    "https://www.artagenda.jp/exhibition/detail/13094",
     "https://www.artagenda.jp/exhibition/detail/12735",
     "https://www.artagenda.jp/exhibition/detail/11591",
     "https://www.artagenda.jp/exhibition/detail/13013",
     "https://www.artagenda.jp/exhibition/detail/12230",
     "https://www.artagenda.jp/exhibition/detail/13072",
     "https://www.artagenda.jp/exhibition/detail/13134",
-    "https://www.artagenda.jp/exhibition/detail/13144",
     "https://www.artagenda.jp/exhibition/detail/12289",
     "https://www.artagenda.jp/exhibition/detail/12840",
     "https://www.artagenda.jp/exhibition/detail/12195",
@@ -381,7 +385,6 @@
     "https://www.artagenda.jp/exhibition/detail/12852",
     "https://www.artagenda.jp/exhibition/detail/12694",
     "https://www.artagenda.jp/exhibition/detail/12851",
-    "https://www.artagenda.jp/exhibition/detail/12854",
     "https://www.artagenda.jp/exhibition/detail/12828",
     "https://www.artagenda.jp/exhibition/detail/12150",
     "https://www.artagenda.jp/exhibition/detail/12152",
@@ -496,12 +499,40 @@
     "https://www.artagenda.jp/exhibition/detail/12813",
     "https://www.artagenda.jp/exhibition/detail/12102",
     "https://www.artagenda.jp/exhibition/detail/12577",
-    "https://www.artagenda.jp/exhibition/detail/11916",
-    "https://www.artagenda.jp/exhibition/detail/11844",
-    "https://www.artagenda.jp/exhibition/detail/12207",
-    "https://www.artagenda.jp/exhibition/detail/12349"
+    "https://www.artagenda.jp/exhibition/detail/11916"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261210T091435Z",
+      "title": "アートアジェンダ 展覧会(2026年12月10日 18:14)",
+      "date": "2026-12-10T09:14:35.700525+00:00",
+      "items": [
+        {
+          "title": "特集展示「幕末・明治の画家たち」",
+          "link": "https://www.artagenda.jp/exhibition/detail/13156",
+          "label": "12/13〜2027/6/6",
+          "extra": [
+            "岡田美術館｜神奈川県"
+          ]
+        },
+        {
+          "title": "遊廓の美術史",
+          "link": "https://www.artagenda.jp/exhibition/detail/11944",
+          "label": "2027/1/26〜2027/3/28",
+          "extra": [
+            "太田記念美術館｜東京都"
+          ]
+        },
+        {
+          "title": "特集展示 版画の彩 笹島喜平と師 棟方志功",
+          "link": "https://www.artagenda.jp/exhibition/detail/13094",
+          "label": "2027/1/30〜2027/5/16",
+          "extra": [
+            "半蔵門ミュージアム｜東京都"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261209T235400Z",
       "title": "アートアジェンダ 展覧会(2026年12月10日 8:54)",
@@ -941,29 +972,6 @@
           "label": "2027/1/23〜2027/3/22",
           "extra": [
             "栃木県立美術館｜栃木県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261128T172117Z",
-      "title": "アートアジェンダ 展覧会(2026年11月29日 2:21)",
-      "date": "2026-11-28T17:21:17.811818+00:00",
-      "items": [
-        {
-          "title": "特別展 畦地梅太郎展 山のまなざし、生きている版",
-          "link": "https://www.artagenda.jp/exhibition/detail/12533",
-          "label": "2027/1/22〜2027/3/22",
-          "extra": [
-            "八王子市夢美術館｜東京都"
-          ]
-        },
-        {
-          "title": "ポップ・アート 時代を変えた４人 POP ART: THE FAB 4! ＆ 4 SPECIAL GUESTS",
-          "link": "https://www.artagenda.jp/exhibition/detail/12123",
-          "label": "2027/1/30〜2027/4/11",
-          "extra": [
-            "茨城県近代美術館｜茨城県"
           ]
         }
       ]
