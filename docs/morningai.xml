@@ -6,7 +6,33 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 09:12:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:16:23 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月11日 11:16)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261211T021623Z</guid>
+      <pubDate>Fri, 11 Dec 2026 02:16:23 +0000</pubDate>
+      <description>&lt;p&gt;Anthropic、AI R&amp;amp;D自動化の破局的リスク評価を「低」から「不確実」に引き上げ。次期フロンティアモデルの事前学習を1月まで延期&lt;br&gt;&lt;a href="https://www.anthropic.com/news/risk-report-updates"&gt;https://www.anthropic.com/news/risk-report-updates&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropicの研究者ら、対策なしならAIが2028年末までにほとんどの認知タスクで最高の人間を大きく上回る確率は五分五分超との見立て&lt;br&gt;&lt;a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities"&gt;https://www.anthropic.com/research/acceleration-in-ai-capabilities&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic、仕事エージェント「Claude Duet」を150か国以上のPro・Max・Ultra・Teamプランで正式提供&lt;br&gt;&lt;a href="https://claude.com/resources/articles/claude-duet-waitlist-lifted"&gt;https://claude.com/resources/articles/claude-duet-waitlist-lifted&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;YouTube、米国で本の専用ページ youtube.com/books を公開。ジャンル別の棚やTBRリストへの保存機能を搭載&lt;br&gt;&lt;a href="https://blog.youtube/news-and-events/new-chapter-books-youtube/"&gt;https://blog.youtube/news-and-events/new-chapter-books-youtube/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAIのGPT‑6.2 Astra、cryo-EMデータから専用ソフトなしで分子構造を再構成。一部で専門家並みの分解能&lt;br&gt;&lt;a href="https://openai.com/index/reconstructing-molecular-structures-with-ai"&gt;https://openai.com/index/reconstructing-molecular-structures-with-ai&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI、豪州ユーザー向け追加プライバシー情報を公開。プロンプトや推定年齢をプログラムで執行措置や広告に使いうると明示&lt;br&gt;&lt;a href="https://openai.com/policies/au-privacy-information"&gt;https://openai.com/policies/au-privacy-information&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Artificial Analysis、カレンダー管理ベンチAA-CalendarBenchを公開。4モデルが84.6%で首位に並ぶ&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/aa-calendarbench"&gt;https://artificialanalysis.ai/articles/aa-calendarbench&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;NVIDIA、Nemotron 3と3.5の事前学習・事後学習に使った72個のデータセットをHugging Faceで公開&lt;br&gt;&lt;a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"&gt;https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;NVIDIA、オープンモデルの特化指針を解説。Nemotron 3.5 Super VLの最終学習は中央値約11時間・約3,000ドル&lt;br&gt;&lt;a href="https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models"&gt;https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;GoogleがGemini in Chromeのスキル機能を更新。参照ファイルの添付やチャットでの作成、保存済みスキルの自動適用に対応&lt;br&gt;&lt;a href="https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"&gt;https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;ClaudeがMessages APIでasync toolsを一般提供。Claude Opus 4.8以降でツールの結果を待たずに作業を続けられる&lt;br&gt;&lt;a href="https://claude.com/resources/articles/async-tools"&gt;https://claude.com/resources/articles/async-tools&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropicが自社への要望を尋ねた調査で、世界全体の最多は「より安全なAI」、低所得国では「より良いアクセス」が最多&lt;br&gt;&lt;a href="https://institute.anthropic.com/your-thoughts-on-ai"&gt;https://institute.anthropic.com/your-thoughts-on-ai&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、Gemini Transcribe Live 1とGemini Transcribe 1を公開。文字起こし精度が前世代より向上&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、Gemini の連携アプリを累計70以上に拡大。GoDaddy や Calm など新たな連携先を本日から順次提供&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"&gt;https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google DeepMind、雑音の多い電話音声に強い文字起こしモデルGemini Transcribe Live 1など2種を提供開始&lt;br&gt;&lt;a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"&gt;https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;AIアシスタントColor、Hugging FaceのS2Sフレームワークで音声処理を刷新。ターン判定の待ち時間を61%短縮&lt;br&gt;&lt;a href="https://huggingface.co/blog/color-speech"&gt;https://huggingface.co/blog/color-speech&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;端末で動く約40MパラメータのTTS「Phonon」が日本語など10言語を追加し、計15言語に対応&lt;br&gt;&lt;a href="https://huggingface.co/blog/phonon-15-languages"&gt;https://huggingface.co/blog/phonon-15-languages&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Ai2、Google CloudのTPUで次期Olmoを事前学習。予備評価でOlmo 3 32B同等以上の性能を学習計算量約70%減で達成&lt;br&gt;&lt;a href="https://huggingface.co/blog/allenai/google-cloud-neurips"&gt;https://huggingface.co/blog/allenai/google-cloud-neurips&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAIがサンフランシスコの住宅建設に最大1億ドルの融資を約束。承認済みでもコスト高で止まった案件の着工を後押し&lt;br&gt;&lt;a href="https://openai.com/index/investing-in-san-francisco-housing"&gt;https://openai.com/index/investing-in-san-francisco-housing&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;a16z、Daisy WolfがBio + HealthのGeneral Partnerに就任。AI・ヘルスケア・生物学の交差領域への投資を主導&lt;br&gt;&lt;a href="https://a16z.com/daisy-wolf/"&gt;https://a16z.com/daisy-wolf/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月10日 18:12)</title>
       <link>https://morningaiapp.com</link>
@@ -198,18 +224,6 @@
 &lt;p&gt;Google、Ironwood 8,192チップのDeepSeek-V3事前学習で通信を隠すbatch-split schedulingを解説&lt;br&gt;&lt;a href="https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/"&gt;https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;視覚型WebエージェントMolmoWeb 2、RLで強化し重みと学習データを公開。27BはOdysseysで46.0%を完全達成&lt;br&gt;&lt;a href="https://huggingface.co/blog/allenai/molmoweb2"&gt;https://huggingface.co/blog/allenai/molmoweb2&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;a16z、スタートアップ採用は職務でなく人を起点にすべきと主張。トップ人材には即オファーし役割は後から作る方式を提唱&lt;br&gt;&lt;a href="https://a16z.com/upside-down-hiring/"&gt;https://a16z.com/upside-down-hiring/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月3日 1:34)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261202T163459Z</guid>
-      <pubDate>Wed, 02 Dec 2026 16:34:59 +0000</pubDate>
-      <description>&lt;p&gt;Hugging Face、音声エージェント評価EVA-Benchの9言語版を公開。全9言語で正確性に合格したシナリオは最高12%&lt;br&gt;&lt;a href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"&gt;https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、能動的なアシスタント「dots」をChatGPT Plusで世界提供。EEA・英国・スイスにも拡大&lt;br&gt;&lt;a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"&gt;https://openai.com/index/bringing-dots-to-more-people-in-chatgpt&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AWS、AWS AI FactoriesでClaudeを初めてオンプレミス提供。Claude Managed Agentsもプレビュー開始&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"&gt;https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Amazon、2025年モデルのKindle Scribe向けに無料アップデートを提供。音声検索や手書きを整えるauto-refineを追加&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/devices/kindle-scribe-update-new-features"&gt;https://www.aboutamazon.com/news/devices/kindle-scribe-update-new-features&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Claude Managed Agents for Amazon Bedrockがパブリックプレビュー開始。既存のAWS統制下で運用できる&lt;br&gt;&lt;a href="https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock"&gt;https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Sakana AIがSakana Startup Programを開始、Antler投資先に1社あたり最大1,500米ドル分のAPIクレジット&lt;br&gt;&lt;a href="https://sakana.ai/startup-program/"&gt;https://sakana.ai/startup-program/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

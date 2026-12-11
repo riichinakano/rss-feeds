@@ -6,7 +6,14 @@
     <description>アートアジェンダ 展覧会 の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/artagenda.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 09:14:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:18:40 +0000</lastBuildDate>
+    <item>
+      <title>アートアジェンダ 展覧会(2026年12月11日 11:18)</title>
+      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
+      <guid isPermaLink="false">artagenda-20261211T021840Z</guid>
+      <pubDate>Fri, 11 Dec 2026 02:18:40 +0000</pubDate>
+      <description>&lt;p&gt;[2027/3/6〜2027/5/9] 忍たま乱太郎 35年展「ようこそ忍術学園へ！の段」&lt;br&gt;PLAY! MUSEUM｜東京都&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13169"&gt;https://www.artagenda.jp/exhibition/detail/13169&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>アートアジェンダ 展覧会(2026年12月10日 18:14)</title>
       <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
@@ -130,13 +137,6 @@
       <guid isPermaLink="false">artagenda-20261130T215635Z</guid>
       <pubDate>Mon, 30 Nov 2026 21:56:35 +0000</pubDate>
       <description>&lt;p&gt;[2027/2/5〜2027/4/4] KINGDOM HEARTS 25th ANNIVERSARY EXHIBITION&lt;br&gt;森アーツセンターギャラリー｜東京都&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13008"&gt;https://www.artagenda.jp/exhibition/detail/13008&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>アートアジェンダ 展覧会(2026年11月30日 2:25)</title>
-      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
-      <guid isPermaLink="false">artagenda-20261129T172549Z</guid>
-      <pubDate>Sun, 29 Nov 2026 17:25:49 +0000</pubDate>
-      <description>&lt;p&gt;[2027/1/23〜2027/3/22] 美を綴る 挿絵本の時代 言葉と美術で広がる小さな世界&lt;br&gt;栃木県立美術館｜栃木県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12265"&gt;https://www.artagenda.jp/exhibition/detail/12265&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
