@@ -6,7 +6,15 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 02:16:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:46:36 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月11日 19:46)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261211T104636Z</guid>
+      <pubDate>Fri, 11 Dec 2026 10:46:36 +0000</pubDate>
+      <description>&lt;p&gt;Sakana AIが日立製作所とサイバーセキュリティ・ソブリンAIで戦略的アライアンス。フィジカルAIの社会インフラへの安全な実装が目的&lt;br&gt;&lt;a href="https://sakana.ai/hitachi-sakanaai/"&gt;https://sakana.ai/hitachi-sakanaai/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Artificial Analysis、話者分離ランキングを公開。NVIDIA Nemotron 3.5 TranscribeがWDER 3.6%で首位&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/artificial-analysis-diarization-index"&gt;https://artificialanalysis.ai/articles/artificial-analysis-diarization-index&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月11日 11:16)</title>
       <link>https://morningaiapp.com</link>
@@ -199,31 +207,6 @@
 &lt;p&gt;Google、Antigravity の Eclipse 向け拡張を公開。Gemini 搭載の自律型 AI エージェントを利用可能&lt;br&gt;&lt;a href="https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"&gt;https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;IntuitとOpenAIがAIセキュリティレビューのNightFalconを共同開発しオープンソース化。社内で指摘の87%が実際の脆弱性&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/intuit"&gt;https://openai.com/business/customer-stories/intuit&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Artificial Analysis、OpenBMB の MiniCPM5-15B-A2.5B を評価。アクティブ2.77Bで知能対パラメータの Pareto frontier に位置&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters"&gt;https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月3日 19:57)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261203T105702Z</guid>
-      <pubDate>Thu, 03 Dec 2026 10:57:02 +0000</pubDate>
-      <description>&lt;p&gt;Tether AI Research、1B未満の端末向けVLM「VisionPsy2」を公開。850M版は4B未満のVLMで最高スコア&lt;br&gt;&lt;a href="https://huggingface.co/blog/qvac/visionpsy2-blog"&gt;https://huggingface.co/blog/qvac/visionpsy2-blog&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAIやAmazon、Googleなど8社が共同声明、NISTの耐量子暗号（PQC）標準への早期移行を求める米政府指針を支持&lt;br&gt;&lt;a href="https://openai.com/index/joint-statement-post-quantum-cryptography"&gt;https://openai.com/index/joint-statement-post-quantum-cryptography&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AnthropicやGoogleなど8社、NISTの耐量子暗号（PQC）標準への早期移行を促す米国政府の指針を支持する共同声明&lt;br&gt;&lt;a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"&gt;https://www.anthropic.com/news/joint-statement-post-quantum-cryptography&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Momentic、GPT‑6.2 SolとGPT‑6 Lunaで製品の変化に合わせて自ら保守されるテストとAI QAエンジニアMoを提供&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/momentic"&gt;https://openai.com/business/customer-stories/momentic&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;GoDaddyがOpenAI Daybreakで侵入テスト基盤を構築。新製品や大きな機能追加のたびにセキュリティテストを自動で実施&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/godaddy"&gt;https://openai.com/business/customer-stories/godaddy&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Leave a NestのCIOがOpenAIのdotsを活用。頼まずとも古いスライドを指摘し、変更は本人の確認後に実行&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/leave-a-nest"&gt;https://openai.com/business/customer-stories/leave-a-nest&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenRouter、RAGとMCPを3,000商品カタログの40問で比較。MCPツールは40/40、ハイブリッドRAGは16/40の正答&lt;br&gt;&lt;a href="https://openrouter.ai/blog/insights/rag-vs-mcp/"&gt;https://openrouter.ai/blog/insights/rag-vs-mcp/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face、Open ASR LeaderboardにVoice Code Benchを追加。WER同程度でも重要な値の一致率に8.5ポイント差&lt;br&gt;&lt;a href="https://huggingface.co/blog/voice-code-bench"&gt;https://huggingface.co/blog/voice-code-bench&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAIとSalesforceが提携拡大、ChatGPTとdotsでSalesforceの業務を扱える強化版プラグインをベータ提供&lt;br&gt;&lt;a href="https://openai.com/index/expanding-our-salesforce-partnership"&gt;https://openai.com/index/expanding-our-salesforce-partnership&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、企業ユーザー1人あたりの最先端推論モデルへの週間依頼数が約7か月で3.5倍に。全モデル合計の1.4倍を上回る伸び&lt;br&gt;&lt;a href="https://openai.com/index/the-demand-for-frontier-intelligence"&gt;https://openai.com/index/the-demand-for-frontier-intelligence&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;動的 Google Pay ボタンが保存済みカードの下4桁を表示。採用した PayerMax はコンバージョン率が6.3%向上&lt;br&gt;&lt;a href="https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/"&gt;https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic、Claudeユーザー約2,000人を調査。ウェルビーイングと関連したのはAIの利用量ではなく意図的な使い方&lt;br&gt;&lt;a href="https://www.anthropic.com/research/wellbeing-ai-use"&gt;https://www.anthropic.com/research/wellbeing-ai-use&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、Gemini 4のCarbon・Hydrogen・Neonで開発者が作った3Dワールドやミニゲームの作例を紹介&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic Frontier Red Team、Claude Codeのコードレビューでロジックバグ21件中11件を再発見。ファジング等の手法は0件&lt;br&gt;&lt;a href="https://www.anthropic.com/research/finding-logic-bugs"&gt;https://www.anthropic.com/research/finding-logic-bugs&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、リアルタイム音声モデルGemini 4 Liveを発表。初期遅延を0.39秒に縮め、翻訳モデルも展開&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;コーディングエージェント導入でPR作成数は35.7%増、マージまでは1.99日延長。CodeRabbitがレビューのキュー計測を提案&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/ai-coding-agents-are-changing-the-economics-of-code-review"&gt;https://www.coderabbit.ai/ja/blog/ai-coding-agents-are-changing-the-economics-of-code-review&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、Ironwood 8,192チップのDeepSeek-V3事前学習で通信を隠すbatch-split schedulingを解説&lt;br&gt;&lt;a href="https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/"&gt;https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;視覚型WebエージェントMolmoWeb 2、RLで強化し重みと学習データを公開。27BはOdysseysで46.0%を完全達成&lt;br&gt;&lt;a href="https://huggingface.co/blog/allenai/molmoweb2"&gt;https://huggingface.co/blog/allenai/molmoweb2&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;a16z、スタートアップ採用は職務でなく人を起点にすべきと主張。トップ人材には即オファーし役割は後から作る方式を提唱&lt;br&gt;&lt;a href="https://a16z.com/upside-down-hiring/"&gt;https://a16z.com/upside-down-hiring/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

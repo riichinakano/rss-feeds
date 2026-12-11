@@ -1,5 +1,18 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/12852",
+    "https://www.artagenda.jp/exhibition/detail/13100",
+    "https://www.artagenda.jp/exhibition/detail/13102",
+    "https://www.artagenda.jp/exhibition/detail/13103",
+    "https://www.artagenda.jp/exhibition/detail/13104",
+    "https://www.artagenda.jp/exhibition/detail/13105",
+    "https://www.artagenda.jp/exhibition/detail/13106",
+    "https://www.artagenda.jp/exhibition/detail/13107",
+    "https://www.artagenda.jp/exhibition/detail/12313",
+    "https://www.artagenda.jp/exhibition/detail/12039",
+    "https://www.artagenda.jp/exhibition/detail/12692",
+    "https://www.artagenda.jp/exhibition/detail/12085",
+    "https://www.artagenda.jp/exhibition/detail/12604",
     "https://www.artagenda.jp/exhibition/detail/12976",
     "https://www.artagenda.jp/exhibition/detail/13031",
     "https://www.artagenda.jp/exhibition/detail/13169",
@@ -383,7 +396,6 @@
     "https://www.artagenda.jp/exhibition/detail/12793",
     "https://www.artagenda.jp/exhibition/detail/12331",
     "https://www.artagenda.jp/exhibition/detail/11743",
-    "https://www.artagenda.jp/exhibition/detail/12852",
     "https://www.artagenda.jp/exhibition/detail/12694",
     "https://www.artagenda.jp/exhibition/detail/12851",
     "https://www.artagenda.jp/exhibition/detail/12828",
@@ -490,18 +502,112 @@
     "https://www.artagenda.jp/exhibition/detail/4738",
     "https://www.artagenda.jp/exhibition/detail/4734",
     "https://www.artagenda.jp/exhibition/detail/3960",
-    "https://www.artagenda.jp/exhibition/detail/4402",
-    "https://www.artagenda.jp/exhibition/detail/12317",
-    "https://www.artagenda.jp/exhibition/detail/13063",
-    "https://www.artagenda.jp/exhibition/detail/12915",
-    "https://www.artagenda.jp/exhibition/detail/12644",
-    "https://www.artagenda.jp/exhibition/detail/12179",
-    "https://www.artagenda.jp/exhibition/detail/11936",
-    "https://www.artagenda.jp/exhibition/detail/12813",
-    "https://www.artagenda.jp/exhibition/detail/12102",
-    "https://www.artagenda.jp/exhibition/detail/12577"
+    "https://www.artagenda.jp/exhibition/detail/4402"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261211T104852Z",
+      "title": "アートアジェンダ 展覧会(2026年12月11日 19:48)",
+      "date": "2026-12-11T10:48:52.302382+00:00",
+      "items": [
+        {
+          "title": "企画展 酒田の旧家に伝わったコレクション",
+          "link": "https://www.artagenda.jp/exhibition/detail/12313",
+          "label": "2027/1/9〜2027/2/22",
+          "extra": [
+            "本間美術館｜山形県"
+          ]
+        },
+        {
+          "title": "めぐり逢うコレクション ―名品から新収蔵品まで―",
+          "link": "https://www.artagenda.jp/exhibition/detail/12085",
+          "label": "2027/1/20〜2027/3/22",
+          "extra": [
+            "京都府立堂本印象美術館｜京都府"
+          ]
+        },
+        {
+          "title": "群馬青年ビエンナーレ50周年記念特別賞 受賞作家展 郭 家伶 空 白 行",
+          "link": "https://www.artagenda.jp/exhibition/detail/12692",
+          "label": "2027/1/23〜2027/4/4",
+          "extra": [
+            "群馬県立近代美術館｜群馬県"
+          ]
+        },
+        {
+          "title": "昆野清一 溯源画巻 かなしみの河を溯る",
+          "link": "https://www.artagenda.jp/exhibition/detail/12604",
+          "label": "2027/1/30〜2027/2/21",
+          "extra": [
+            "八戸市美術館｜青森県"
+          ]
+        },
+        {
+          "title": "特集展示 雛まつりと人形",
+          "link": "https://www.artagenda.jp/exhibition/detail/12039",
+          "label": "2027/2/13〜2027/3/22",
+          "extra": [
+            "京都国立博物館｜京都府"
+          ]
+        },
+        {
+          "title": "生誕100年 岩澤重夫",
+          "link": "https://www.artagenda.jp/exhibition/detail/13100",
+          "label": "2027/4/8〜2027/5/30",
+          "extra": [
+            "大分県立美術館（OPAM）｜大分県"
+          ]
+        },
+        {
+          "title": "恐竜博2027",
+          "link": "https://www.artagenda.jp/exhibition/detail/13102",
+          "label": "2027/7/3〜2027/9/5",
+          "extra": [
+            "大分県立美術館（OPAM）｜大分県"
+          ]
+        },
+        {
+          "title": "福岡市博物館収蔵 幽霊・妖怪画コレクション展",
+          "link": "https://www.artagenda.jp/exhibition/detail/13103",
+          "label": "2027/7/17〜2027/9/20",
+          "extra": [
+            "大分県立美術館（OPAM）｜大分県"
+          ]
+        },
+        {
+          "title": "生誕250年 田能村竹田",
+          "link": "https://www.artagenda.jp/exhibition/detail/13104",
+          "label": "2027/10/9〜2027/12/5",
+          "extra": [
+            "大分県立美術館（OPAM）｜大分県"
+          ]
+        },
+        {
+          "title": "30周年記念展 「ALL OF EVANGELION」",
+          "link": "https://www.artagenda.jp/exhibition/detail/13105",
+          "label": "2027/11/27〜2028/1/23",
+          "extra": [
+            "大分県立美術館（OPAM）｜大分県"
+          ]
+        },
+        {
+          "title": "おおいた美術紀行",
+          "link": "https://www.artagenda.jp/exhibition/detail/13106",
+          "label": "2028/2/4〜2028/3/20",
+          "extra": [
+            "大分県立美術館（OPAM）｜大分県"
+          ]
+        },
+        {
+          "title": "ミュシャ・トラスト所蔵 ミュシャ ── 祈りとヴィジョン 知られざる〈スラヴ叙事詩〉への軌跡",
+          "link": "https://www.artagenda.jp/exhibition/detail/13107",
+          "label": "2028/2/5〜2028/4/9",
+          "extra": [
+            "大分県立美術館（OPAM）｜大分県"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261211T021840Z",
       "title": "アートアジェンダ 展覧会(2026年12月11日 11:18)",
@@ -957,21 +1063,6 @@
           "label": "2027/4/27〜2027/11/25",
           "extra": [
             "ポーラ美術館｜神奈川県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261130T215635Z",
-      "title": "アートアジェンダ 展覧会(2026年12月1日 6:56)",
-      "date": "2026-11-30T21:56:35.702244+00:00",
-      "items": [
-        {
-          "title": "KINGDOM HEARTS 25th ANNIVERSARY EXHIBITION",
-          "link": "https://www.artagenda.jp/exhibition/detail/13008",
-          "label": "2027/2/5〜2027/4/4",
-          "extra": [
-            "森アーツセンターギャラリー｜東京都"
           ]
         }
       ]
