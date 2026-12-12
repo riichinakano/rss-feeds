@@ -1,5 +1,19 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/11838",
+    "https://www.artagenda.jp/exhibition/detail/12214",
+    "https://www.artagenda.jp/exhibition/detail/11845",
+    "https://www.artagenda.jp/exhibition/detail/11943",
+    "https://www.artagenda.jp/exhibition/detail/11891",
+    "https://www.artagenda.jp/exhibition/detail/12944",
+    "https://www.artagenda.jp/exhibition/detail/12920",
+    "https://www.artagenda.jp/exhibition/detail/13078",
+    "https://www.artagenda.jp/exhibition/detail/12103",
+    "https://www.artagenda.jp/exhibition/detail/13082",
+    "https://www.artagenda.jp/exhibition/detail/13097",
+    "https://www.artagenda.jp/exhibition/detail/13163",
+    "https://www.artagenda.jp/exhibition/detail/13164",
+    "https://www.artagenda.jp/exhibition/detail/13165",
     "https://www.artagenda.jp/exhibition/detail/12852",
     "https://www.artagenda.jp/exhibition/detail/13100",
     "https://www.artagenda.jp/exhibition/detail/13102",
@@ -46,7 +60,6 @@
     "https://www.artagenda.jp/exhibition/detail/10183",
     "https://www.artagenda.jp/exhibition/detail/12407",
     "https://www.artagenda.jp/exhibition/detail/13125",
-    "https://www.artagenda.jp/exhibition/detail/13097",
     "https://www.artagenda.jp/exhibition/detail/12385",
     "https://www.artagenda.jp/exhibition/detail/13124",
     "https://www.artagenda.jp/exhibition/detail/11677",
@@ -109,7 +122,6 @@
     "https://www.artagenda.jp/exhibition/detail/13070",
     "https://www.artagenda.jp/exhibition/detail/13071",
     "https://www.artagenda.jp/exhibition/detail/12097",
-    "https://www.artagenda.jp/exhibition/detail/13082",
     "https://www.artagenda.jp/exhibition/detail/11550",
     "https://www.artagenda.jp/exhibition/detail/13090",
     "https://www.artagenda.jp/exhibition/detail/12177",
@@ -119,9 +131,7 @@
     "https://www.artagenda.jp/exhibition/detail/11805",
     "https://www.artagenda.jp/exhibition/detail/11975",
     "https://www.artagenda.jp/exhibition/detail/12382",
-    "https://www.artagenda.jp/exhibition/detail/12103",
     "https://www.artagenda.jp/exhibition/detail/12350",
-    "https://www.artagenda.jp/exhibition/detail/13078",
     "https://www.artagenda.jp/exhibition/detail/12986",
     "https://www.artagenda.jp/exhibition/detail/12975",
     "https://www.artagenda.jp/exhibition/detail/13066",
@@ -129,7 +139,6 @@
     "https://www.artagenda.jp/exhibition/detail/12900",
     "https://www.artagenda.jp/exhibition/detail/7589",
     "https://www.artagenda.jp/exhibition/detail/12829",
-    "https://www.artagenda.jp/exhibition/detail/12920",
     "https://www.artagenda.jp/exhibition/detail/11883",
     "https://www.artagenda.jp/exhibition/detail/11885",
     "https://www.artagenda.jp/exhibition/detail/11884",
@@ -162,7 +171,6 @@
     "https://www.artagenda.jp/exhibition/detail/12034",
     "https://www.artagenda.jp/exhibition/detail/13058",
     "https://www.artagenda.jp/exhibition/detail/11765",
-    "https://www.artagenda.jp/exhibition/detail/12944",
     "https://www.artagenda.jp/exhibition/detail/11937",
     "https://www.artagenda.jp/exhibition/detail/13062",
     "https://www.artagenda.jp/exhibition/detail/12758",
@@ -179,7 +187,6 @@
     "https://www.artagenda.jp/exhibition/detail/13012",
     "https://www.artagenda.jp/exhibition/detail/12983",
     "https://www.artagenda.jp/exhibition/detail/12979",
-    "https://www.artagenda.jp/exhibition/detail/12214",
     "https://www.artagenda.jp/exhibition/detail/11979",
     "https://www.artagenda.jp/exhibition/detail/12532",
     "https://www.artagenda.jp/exhibition/detail/12825",
@@ -191,7 +198,6 @@
     "https://www.artagenda.jp/exhibition/detail/12592",
     "https://www.artagenda.jp/exhibition/detail/12539",
     "https://www.artagenda.jp/exhibition/detail/12575",
-    "https://www.artagenda.jp/exhibition/detail/11891",
     "https://www.artagenda.jp/exhibition/detail/12684",
     "https://www.artagenda.jp/exhibition/detail/11909",
     "https://www.artagenda.jp/exhibition/detail/11546",
@@ -215,7 +221,6 @@
     "https://www.artagenda.jp/exhibition/detail/12117",
     "https://www.artagenda.jp/exhibition/detail/12940",
     "https://www.artagenda.jp/exhibition/detail/12939",
-    "https://www.artagenda.jp/exhibition/detail/11943",
     "https://www.artagenda.jp/exhibition/detail/12961",
     "https://www.artagenda.jp/exhibition/detail/12953",
     "https://www.artagenda.jp/exhibition/detail/12300",
@@ -426,7 +431,6 @@
     "https://www.artagenda.jp/exhibition/detail/11887",
     "https://www.artagenda.jp/exhibition/detail/12749",
     "https://www.artagenda.jp/exhibition/detail/12545",
-    "https://www.artagenda.jp/exhibition/detail/11838",
     "https://www.artagenda.jp/exhibition/detail/12822",
     "https://www.artagenda.jp/exhibition/detail/12275",
     "https://www.artagenda.jp/exhibition/detail/12820",
@@ -476,7 +480,6 @@
     "https://www.artagenda.jp/exhibition/detail/12156",
     "https://www.artagenda.jp/exhibition/detail/12393",
     "https://www.artagenda.jp/exhibition/detail/11839",
-    "https://www.artagenda.jp/exhibition/detail/11845",
     "https://www.artagenda.jp/exhibition/detail/11846",
     "https://www.artagenda.jp/exhibition/detail/12438",
     "https://www.artagenda.jp/exhibition/detail/12332",
@@ -505,6 +508,37 @@
     "https://www.artagenda.jp/exhibition/detail/4402"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261212T020720Z",
+      "title": "アートアジェンダ 展覧会(2026年12月12日 11:07)",
+      "date": "2026-12-12T02:07:20.389807+00:00",
+      "items": [
+        {
+          "title": "辰野登恵子 多次元の絵画",
+          "link": "https://www.artagenda.jp/exhibition/detail/13163",
+          "label": "2027/4/10〜2027/6/24",
+          "extra": [
+            "東京オペラシティ アートギャラリー｜東京都"
+          ]
+        },
+        {
+          "title": "川島小鳥 すてきなことばかり（仮称）",
+          "link": "https://www.artagenda.jp/exhibition/detail/13164",
+          "label": "2027/7/14〜2027/9/20",
+          "extra": [
+            "東京オペラシティ アートギャラリー｜東京都"
+          ]
+        },
+        {
+          "title": "ホー・ツーニェン Mobilis in mobili",
+          "link": "https://www.artagenda.jp/exhibition/detail/13165",
+          "label": "2027/10/9〜2027/12/19",
+          "extra": [
+            "東京オペラシティ アートギャラリー｜東京都"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261211T104852Z",
       "title": "アートアジェンダ 展覧会(2026年12月11日 19:48)",
@@ -992,77 +1026,6 @@
           "label": "2027/1/23〜2027/3/7",
           "extra": [
             "静岡市歴史博物館｜静岡県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261201T094611Z",
-      "title": "アートアジェンダ 展覧会(2026年12月1日 18:46)",
-      "date": "2026-12-01T09:46:11.949609+00:00",
-      "items": [
-        {
-          "title": "企画展「工芸にみる雪月花 ～日本の美を愉しむ～」",
-          "link": "https://www.artagenda.jp/exhibition/detail/12945",
-          "label": "12/15〜2027/3/7",
-          "extra": [
-            "金沢市立中村記念美術館｜石川県"
-          ]
-        },
-        {
-          "title": "函館美術館開館40周年記念 和歌山静子 絵本原画展 「ぼくは王さま」と平和の絵本",
-          "link": "https://www.artagenda.jp/exhibition/detail/12066",
-          "label": "12/22〜2027/3/22",
-          "extra": [
-            "北海道立函館美術館｜北海道"
-          ]
-        },
-        {
-          "title": "第14回市原湖畔美術館子ども絵画展『くつ』",
-          "link": "https://www.artagenda.jp/exhibition/detail/13099",
-          "label": "2027/1/9〜2027/2/7",
-          "extra": [
-            "市原湖畔美術館｜千葉県"
-          ]
-        },
-        {
-          "title": "『時をかける少女』20周年記念 細田守の原点/展",
-          "link": "https://www.artagenda.jp/exhibition/detail/12296",
-          "label": "2027/1/22〜2027/3/28",
-          "extra": [
-            "福岡市美術館｜福岡県"
-          ]
-        },
-        {
-          "title": "開館40周年記念展 おかげさまで展 静岡県立美術館を支える寄贈コレクション",
-          "link": "https://www.artagenda.jp/exhibition/detail/12208",
-          "label": "2027/1/23〜2027/3/28",
-          "extra": [
-            "静岡県立美術館｜静岡県"
-          ]
-        },
-        {
-          "title": "わたしたちのルノワール",
-          "link": "https://www.artagenda.jp/exhibition/detail/11830",
-          "label": "2027/1/26〜2027/3/28",
-          "extra": [
-            "東京富士美術館｜東京都"
-          ]
-        },
-        {
-          "title": "横尾忠則のビフォー／アフター",
-          "link": "https://www.artagenda.jp/exhibition/detail/11888",
-          "label": "2027/1/30〜2027/5/5",
-          "extra": [
-            "横尾忠則現代美術館｜兵庫県"
-          ]
-        },
-        {
-          "title": "開館25周年記念「リフレクション-アートは世界を映しだす 印象派から現代美術」",
-          "link": "https://www.artagenda.jp/exhibition/detail/13091",
-          "label": "2027/4/27〜2027/11/25",
-          "extra": [
-            "ポーラ美術館｜神奈川県"
           ]
         }
       ]

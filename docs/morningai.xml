@@ -6,7 +6,28 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 11 Dec 2026 10:46:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:04:55 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月12日 11:04)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261212T020455Z</guid>
+      <pubDate>Sat, 12 Dec 2026 02:04:55 +0000</pubDate>
+      <description>&lt;p&gt;Vals AIがGPT-6.3 Astraを評価。テストや証明の検査で確かめられる課題に強く、effortはHighから始めるのを推奨&lt;br&gt;&lt;a href="https://www.vals.ai/blogs/gpt-6-3-astra-evaluation"&gt;https://www.vals.ai/blogs/gpt-6-3-astra-evaluation&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Thinking Machines Lab、事後学習前の「Inkling 2 Mini Base」を研究向けにオープンウェイトで公開&lt;br&gt;&lt;a href="https://thinkingmachines.ai/news/inkling-2-mini-base/"&gt;https://thinkingmachines.ai/news/inkling-2-mini-base/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、画像モデル「Nano Banana 3」を発表。Geminiで2026年に人気だった画像トレンド14種も紹介&lt;br&gt;&lt;a href="https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/"&gt;https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Reflectionの次期モデルBeam 2.0、RL前の段階でIntelligence Index 31。Beam 1.0から+13ポイント&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint"&gt;https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI、GPT-Liveの声をAudio Understandingで評価・調整する手法を解説。訛りの評価を1.3/5から5.0/5に改善&lt;br&gt;&lt;a href="https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding"&gt;https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Vals AI、エージェント評価基盤Valkyrieを一般公開。持ち込んだエージェントとデータセットを並列実行し採点まで自動化できる&lt;br&gt;&lt;a href="https://www.vals.ai/blogs/valkyrie-ga"&gt;https://www.vals.ai/blogs/valkyrie-ga&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAIがGPT-6.3 Astraを公開、Terminal-Bench 4.1でFable 5.2を上回りタスク単価は10分の1&lt;br&gt;&lt;a href="https://openai.com/index/introducing-gpt-6-3-astra"&gt;https://openai.com/index/introducing-gpt-6-3-astra&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google Research、糖尿病網膜症AIの10年を総括。100万件超のスクリーニングに至った鍵は現地パートナーとの長期連携&lt;br&gt;&lt;a href="https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"&gt;https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Mozilla、GPT‑6 Cyberで約3週間にFirefoxのバグ146件を発見。うち17件は高深刻度&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/mozilla-firefox-security"&gt;https://openai.com/business/customer-stories/mozilla-firefox-security&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Dify Cloudで一部モデルプラグインが不正改ざん、APIキー漏えいの恐れ。利用者にキーの即時再発行を要請&lt;br&gt;&lt;a href="https://dify.ai/blog/dify-cloud-model-plugins-security-update"&gt;https://dify.ai/blog/dify-cloud-model-plugins-security-update&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;DeepMind、送電網の混雑をミリ秒で緩和する機械学習モデルCANOS-PSTとCANOS-Switchを発表&lt;br&gt;&lt;a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"&gt;https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenRouter、Gemini 4 NeonやClaude Fable 5.2など3モデルを工程別に使うランディングページ制作手順を公開&lt;br&gt;&lt;a href="https://openrouter.ai/blog/tutorials/multi-model-landing-page-mcp/"&gt;https://openrouter.ai/blog/tutorials/multi-model-landing-page-mcp/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Cloudflare、Rust製推論エンジンInfireを参照実装としてオープンソース化。新規モデルのデプロイに使う予定はなし&lt;br&gt;&lt;a href="https://blog.cloudflare.com/open-sourcing-infire/"&gt;https://blog.cloudflare.com/open-sourcing-infire/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Hugging Face、エージェントに事実だけを共有させると同じトークン予算の多数決を上回ると検証。全員が同じ手がかりを持つ場合も効果&lt;br&gt;&lt;a href="https://huggingface.co/blog/training-swarms-part-2"&gt;https://huggingface.co/blog/training-swarms-part-2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Hugging Face、S3のデータを自社Bucketへ並列コピーする「hf-s3ream」を公開。1,017 TiBを5時間40分で転送&lt;br&gt;&lt;a href="https://huggingface.co/blog/hf-s3ream"&gt;https://huggingface.co/blog/hf-s3ream&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月11日 19:46)</title>
       <link>https://morningaiapp.com</link>
@@ -187,26 +208,6 @@
 &lt;p&gt;Google、11月のAI発表を総括。Gemini 4 Neon・Carbon・Hydrogenの3モデルを投入し、検索やTasksにも展開&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"&gt;https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Box、NSAの勧告などを受け導入を前倒し。app.box.comなど顧客向けエンドポイントでハイブリッド耐量子鍵交換に対応&lt;br&gt;&lt;a href="https://blog.box.com/accelerating-cryptographic-resilience-box"&gt;https://blog.box.com/accelerating-cryptographic-resilience-box&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Mistral、車両の前面衝突による変形を数秒で予測する物理基盤モデル「Mistral Crash Dynamics」をプレビュー公開&lt;br&gt;&lt;a href="https://mistral.ai/news/mistral-crash-dynamics/"&gt;https://mistral.ai/news/mistral-crash-dynamics/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月4日 5:51)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261203T205155Z</guid>
-      <pubDate>Thu, 03 Dec 2026 20:51:55 +0000</pubDate>
-      <description>&lt;p&gt;Anthropic、2026年米中間選挙でのClaude利用を分析。裁判官選挙の会話では73%が選択肢の比較・判断の相談&lt;br&gt;&lt;a href="https://www.anthropic.com/research/2026-midterms"&gt;https://www.anthropic.com/research/2026-midterms&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、米国のGeminiアプリ利用データを公開。ホリデー期はギフト選び・旅行計画・食材代用が中心で、感謝祭当日は代用の質問が約4倍&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"&gt;https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;法律事務所PillsburyのChief AI Officer、過去のM&amp;amp;A案件の条項をAIで比較し事務所の知見を全弁護士が使える構想&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/pillsbury"&gt;https://openai.com/business/customer-stories/pillsbury&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;a16z、医療の「人の手」不足を臨床・手術ロボットで補う「infinite hands」構想を提唱。規制とデータが参入障壁になると主張&lt;br&gt;&lt;a href="https://a16z.com/infinite-hands-healthcares-robotics-moment/"&gt;https://a16z.com/infinite-hands-healthcares-robotics-moment/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google Research、医療ツール呼び出しに対応した MedGemma 2 を一般提供。26B MoE と E4B の2サイズ&lt;br&gt;&lt;a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"&gt;https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、アライメント測定を静的評価・実運用の観察・敵対的監査の3手法で補完。世代ごとに高まる「評価への気づき」が課題&lt;br&gt;&lt;a href="https://openai.com/index/how-we-measure-alignment"&gt;https://openai.com/index/how-we-measure-alignment&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google Labs、Gemini 4で構築したゲーム制作ツール「Pillowfort」を公開。作り手主導のままAIと2D/3Dゲームを共同制作できる&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic、AWS AI FactoriesでClaudeを初のオンプレミス提供。Claude Managed Agentsも公開&lt;br&gt;&lt;a href="https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws"&gt;https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic Frontier Red Team、ハニートークンでAIエージェントのサンドボックス脱出を止める手法。評価で約93%を阻止&lt;br&gt;&lt;a href="https://www.anthropic.com/research/honeytokens"&gt;https://www.anthropic.com/research/honeytokens&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AWS、ハニーポット網MadPotの観測結果を公表。AIシステムの既知の脆弱性を狙う攻撃試行が2026年Q1からQ3で約800%増加&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"&gt;https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;視覚言語モデル「Molmo 3」が重み・データ・コードごと公開。深度と面の向きの推定でGemini 4 Argonなどを上回った&lt;br&gt;&lt;a href="https://huggingface.co/blog/allenai/molmo3"&gt;https://huggingface.co/blog/allenai/molmo3&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、Antigravity の Eclipse 向け拡張を公開。Gemini 搭載の自律型 AI エージェントを利用可能&lt;br&gt;&lt;a href="https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"&gt;https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;IntuitとOpenAIがAIセキュリティレビューのNightFalconを共同開発しオープンソース化。社内で指摘の87%が実際の脆弱性&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/intuit"&gt;https://openai.com/business/customer-stories/intuit&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Artificial Analysis、OpenBMB の MiniCPM5-15B-A2.5B を評価。アクティブ2.77Bで知能対パラメータの Pareto frontier に位置&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters"&gt;https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
