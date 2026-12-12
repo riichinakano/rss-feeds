@@ -1,5 +1,6 @@
 {
   "seen": [
+    "https://www.coderabbit.ai/ja/blog/gpt-6-3-astra-code-review",
     "https://www.vals.ai/blogs/gpt-6-3-astra-evaluation",
     "https://thinkingmachines.ai/news/inkling-2-mini-base/",
     "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
@@ -498,10 +499,22 @@
     "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
     "https://openai.com/index/partnering-with-hacktron",
     "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs",
-    "https://a16z.com/defense-in-depth-rebuilt-for-machine-speed/",
-    "https://developers.googleblog.com/agent-distraction/"
+    "https://a16z.com/defense-in-depth-rebuilt-for-machine-speed/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261212T105255Z",
+      "title": "Morning AI(2026年12月12日 19:52)",
+      "date": "2026-12-12T10:52:55.635464+00:00",
+      "items": [
+        {
+          "title": "CodeRabbitがGPT-6.3 Astraをコードレビューで検証、検出率は保ったまま適合率が6.2の12.2%から31.5%に向上",
+          "link": "https://www.coderabbit.ai/ja/blog/gpt-6-3-astra-code-review",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261212T020455Z",
       "title": "Morning AI(2026年12月12日 11:04)",
@@ -1260,49 +1273,6 @@
         {
           "title": "IDC調査、Claude Codeを使う米国企業4社で開発者の作業時間を平均46.7%削減、1人あたり週18.7時間分の余力と推計",
           "link": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261204T103032Z",
-      "title": "Morning AI(2026年12月4日 19:30)",
-      "date": "2026-12-04T10:30:32.888156+00:00",
-      "items": [
-        {
-          "title": "Alibaba の Qwen チームが Qwen4-35B-A3B を公開。アクティブ約3.8Bで1Mトークン文脈と画像・動画入力に対応",
-          "link": "https://huggingface.co/blog/qwen4",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenRouter、エージェント記憶の4設計を12セッションで比較。要約ノートは全履歴と同等の正答率で1リクエストのトークンは1%未満",
-          "link": "https://openrouter.ai/blog/tutorials/agent-memory/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Microsoftのセキュリティ特化モデル「MAI Cyber 2 Flash」、GPT-6 Astra超えをタスクあたり2%未満のコストで実現",
-          "link": "https://microsoft.ai/news/introducing-mai-cyber-2-flash/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、11月のAI発表を総括。Gemini 4 Neon・Carbon・Hydrogenの3モデルを投入し、検索やTasksにも展開",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Box、NSAの勧告などを受け導入を前倒し。app.box.comなど顧客向けエンドポイントでハイブリッド耐量子鍵交換に対応",
-          "link": "https://blog.box.com/accelerating-cryptographic-resilience-box",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Mistral、車両の前面衝突による変形を数秒で予測する物理基盤モデル「Mistral Crash Dynamics」をプレビュー公開",
-          "link": "https://mistral.ai/news/mistral-crash-dynamics/",
           "label": null,
           "extra": []
         }

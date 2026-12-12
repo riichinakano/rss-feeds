@@ -6,7 +6,14 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 02:04:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:52:55 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月12日 19:52)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261212T105255Z</guid>
+      <pubDate>Sat, 12 Dec 2026 10:52:55 +0000</pubDate>
+      <description>&lt;p&gt;CodeRabbitがGPT-6.3 Astraをコードレビューで検証、検出率は保ったまま適合率が6.2の12.2%から31.5%に向上&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/gpt-6-3-astra-code-review"&gt;https://www.coderabbit.ai/ja/blog/gpt-6-3-astra-code-review&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月12日 11:04)</title>
       <link>https://morningaiapp.com</link>
@@ -196,18 +203,6 @@
 &lt;p&gt;Amazon、データセンターを拠点ごとの気候や水事情に合わせて冷却し、水効率は業界平均の7倍&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water"&gt;https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Amazon、データセンターの水使用は「クローズドループ冷却」でなくWUEで評価すべきと主張。全施設への一律義務化に反対&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/sustainability/closed-loop-cooling-amazon-data-center-water-efficiency"&gt;https://www.aboutamazon.com/news/sustainability/closed-loop-cooling-amazon-data-center-water-efficiency&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;IDC調査、Claude Codeを使う米国企業4社で開発者の作業時間を平均46.7%削減、1人あたり週18.7時間分の余力と推計&lt;br&gt;&lt;a href="https://claude.com/resources/articles/understanding-the-business-value-of-claude-code"&gt;https://claude.com/resources/articles/understanding-the-business-value-of-claude-code&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月4日 19:30)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261204T103032Z</guid>
-      <pubDate>Fri, 04 Dec 2026 10:30:32 +0000</pubDate>
-      <description>&lt;p&gt;Alibaba の Qwen チームが Qwen4-35B-A3B を公開。アクティブ約3.8Bで1Mトークン文脈と画像・動画入力に対応&lt;br&gt;&lt;a href="https://huggingface.co/blog/qwen4"&gt;https://huggingface.co/blog/qwen4&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenRouter、エージェント記憶の4設計を12セッションで比較。要約ノートは全履歴と同等の正答率で1リクエストのトークンは1%未満&lt;br&gt;&lt;a href="https://openrouter.ai/blog/tutorials/agent-memory/"&gt;https://openrouter.ai/blog/tutorials/agent-memory/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Microsoftのセキュリティ特化モデル「MAI Cyber 2 Flash」、GPT-6 Astra超えをタスクあたり2%未満のコストで実現&lt;br&gt;&lt;a href="https://microsoft.ai/news/introducing-mai-cyber-2-flash/"&gt;https://microsoft.ai/news/introducing-mai-cyber-2-flash/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、11月のAI発表を総括。Gemini 4 Neon・Carbon・Hydrogenの3モデルを投入し、検索やTasksにも展開&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"&gt;https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Box、NSAの勧告などを受け導入を前倒し。app.box.comなど顧客向けエンドポイントでハイブリッド耐量子鍵交換に対応&lt;br&gt;&lt;a href="https://blog.box.com/accelerating-cryptographic-resilience-box"&gt;https://blog.box.com/accelerating-cryptographic-resilience-box&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Mistral、車両の前面衝突による変形を数秒で予測する物理基盤モデル「Mistral Crash Dynamics」をプレビュー公開&lt;br&gt;&lt;a href="https://mistral.ai/news/mistral-crash-dynamics/"&gt;https://mistral.ai/news/mistral-crash-dynamics/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
