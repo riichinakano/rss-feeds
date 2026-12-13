@@ -1,5 +1,7 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/13175",
+    "https://www.artagenda.jp/exhibition/detail/12393",
     "https://www.artagenda.jp/exhibition/detail/13156",
     "https://www.artagenda.jp/exhibition/detail/11838",
     "https://www.artagenda.jp/exhibition/detail/12214",
@@ -478,7 +480,6 @@
     "https://www.artagenda.jp/exhibition/detail/12518",
     "https://www.artagenda.jp/exhibition/detail/12190",
     "https://www.artagenda.jp/exhibition/detail/12156",
-    "https://www.artagenda.jp/exhibition/detail/12393",
     "https://www.artagenda.jp/exhibition/detail/11839",
     "https://www.artagenda.jp/exhibition/detail/11846",
     "https://www.artagenda.jp/exhibition/detail/12438",
@@ -508,6 +509,21 @@
     "https://www.artagenda.jp/exhibition/detail/4402"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261213T090127Z",
+      "title": "アートアジェンダ 展覧会(2026年12月13日 18:01)",
+      "date": "2026-12-13T09:01:27.249439+00:00",
+      "items": [
+        {
+          "title": "特別企画展 熊谷守一美術館42周年展 守一のまなざし",
+          "link": "https://www.artagenda.jp/exhibition/detail/13175",
+          "label": "2027/4/13〜2027/6/27",
+          "extra": [
+            "豊島区立熊谷守一美術館｜東京都"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261212T020720Z",
       "title": "アートアジェンダ 展覧会(2026年12月12日 11:07)",
@@ -995,37 +1011,6 @@
           "label": "2027/2/27〜2027/10/11",
           "extra": [
             "松岡美術館｜東京都"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261202T163703Z",
-      "title": "アートアジェンダ 展覧会(2026年12月3日 1:37)",
-      "date": "2026-12-02T16:37:03.364825+00:00",
-      "items": [
-        {
-          "title": "ガウディ：未来をひらく窓",
-          "link": "https://www.artagenda.jp/exhibition/detail/13096",
-          "label": "11/29〜2027/1/22",
-          "extra": [
-            "富山市ガラス美術館｜富山県"
-          ]
-        },
-        {
-          "title": "開館25周年記念展 吉祥百景－祝いのこころ、日本のかたち",
-          "link": "https://www.artagenda.jp/exhibition/detail/12244",
-          "label": "2027/1/16〜2027/3/22",
-          "extra": [
-            "高崎市タワー美術館｜群馬県"
-          ]
-        },
-        {
-          "title": "絵地図と古写真で静岡めぐり",
-          "link": "https://www.artagenda.jp/exhibition/detail/12581",
-          "label": "2027/1/23〜2027/3/7",
-          "extra": [
-            "静岡市歴史博物館｜静岡県"
           ]
         }
       ]

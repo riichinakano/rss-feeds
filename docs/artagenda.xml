@@ -6,7 +6,14 @@
     <description>アートアジェンダ 展覧会 の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/artagenda.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 02:07:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:01:27 +0000</lastBuildDate>
+    <item>
+      <title>アートアジェンダ 展覧会(2026年12月13日 18:01)</title>
+      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
+      <guid isPermaLink="false">artagenda-20261213T090127Z</guid>
+      <pubDate>Sun, 13 Dec 2026 09:01:27 +0000</pubDate>
+      <description>&lt;p&gt;[2027/4/13〜2027/6/27] 特別企画展 熊谷守一美術館42周年展 守一のまなざし&lt;br&gt;豊島区立熊谷守一美術館｜東京都&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13175"&gt;https://www.artagenda.jp/exhibition/detail/13175&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>アートアジェンダ 展覧会(2026年12月12日 11:07)</title>
       <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
@@ -134,15 +141,6 @@
       <description>&lt;p&gt;[12/9〜2027/2/11] 八木一夫、その家族&lt;br&gt;千葉市美術館｜千葉県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12195"&gt;https://www.artagenda.jp/exhibition/detail/12195&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;[2027/1/9〜2027/3/28] 所蔵企画展 祈りのありか&lt;br&gt;メナード美術館｜愛知県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12948"&gt;https://www.artagenda.jp/exhibition/detail/12948&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;[2027/2/27〜2027/10/11] エコール・ド・パリ ―ユトリロ、フジタ、シャガール&lt;br&gt;松岡美術館｜東京都&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13108"&gt;https://www.artagenda.jp/exhibition/detail/13108&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>アートアジェンダ 展覧会(2026年12月3日 1:37)</title>
-      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
-      <guid isPermaLink="false">artagenda-20261202T163703Z</guid>
-      <pubDate>Wed, 02 Dec 2026 16:37:03 +0000</pubDate>
-      <description>&lt;p&gt;[11/29〜2027/1/22] ガウディ：未来をひらく窓&lt;br&gt;富山市ガラス美術館｜富山県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13096"&gt;https://www.artagenda.jp/exhibition/detail/13096&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;[2027/1/16〜2027/3/22] 開館25周年記念展 吉祥百景－祝いのこころ、日本のかたち&lt;br&gt;高崎市タワー美術館｜群馬県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12244"&gt;https://www.artagenda.jp/exhibition/detail/12244&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;[2027/1/23〜2027/3/7] 絵地図と古写真で静岡めぐり&lt;br&gt;静岡市歴史博物館｜静岡県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12581"&gt;https://www.artagenda.jp/exhibition/detail/12581&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
