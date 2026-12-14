@@ -6,7 +6,15 @@
     <description>アートアジェンダ 展覧会 の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/artagenda.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 09:01:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 09:23:36 +0000</lastBuildDate>
+    <item>
+      <title>アートアジェンダ 展覧会(2026年12月14日 18:23)</title>
+      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
+      <guid isPermaLink="false">artagenda-20261214T092336Z</guid>
+      <pubDate>Mon, 14 Dec 2026 09:23:36 +0000</pubDate>
+      <description>&lt;p&gt;[2027/1/31〜2027/3/22] コンクリート／アブストラクション 柴田敏雄－写真と抽象&lt;br&gt;郡山市立美術館｜福島県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12540"&gt;https://www.artagenda.jp/exhibition/detail/12540&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[2027/7/22〜2027/10/11] 特別展「皇室と刀剣」&lt;br&gt;皇居三の丸尚蔵館｜東京都&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13095"&gt;https://www.artagenda.jp/exhibition/detail/13095&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>アートアジェンダ 展覧会(2026年12月13日 18:01)</title>
       <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
@@ -132,15 +140,6 @@
 &lt;p&gt;[2027/1/23〜2027/3/14] 特別展 京の百景&lt;br&gt;浜松市秋野不矩美術館｜静岡県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12205"&gt;https://www.artagenda.jp/exhibition/detail/12205&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;[2027/3/20〜2027/3/31] 所蔵品展 慈愛の心Ⅴ～ 空 ～&lt;br&gt;浜松市秋野不矩美術館｜静岡県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13115"&gt;https://www.artagenda.jp/exhibition/detail/13115&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;[2027/4/17〜2027/6/15] 善光寺御開帳記念 ― 祈りの美 国宝、重文が紡ぐ名刀物語&lt;br&gt;長野県立美術館｜長野県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13109"&gt;https://www.artagenda.jp/exhibition/detail/13109&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>アートアジェンダ 展覧会(2026年12月3日 19:59)</title>
-      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
-      <guid isPermaLink="false">artagenda-20261203T105909Z</guid>
-      <pubDate>Thu, 03 Dec 2026 10:59:09 +0000</pubDate>
-      <description>&lt;p&gt;[12/9〜2027/2/11] 八木一夫、その家族&lt;br&gt;千葉市美術館｜千葉県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12195"&gt;https://www.artagenda.jp/exhibition/detail/12195&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;[2027/1/9〜2027/3/28] 所蔵企画展 祈りのありか&lt;br&gt;メナード美術館｜愛知県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12948"&gt;https://www.artagenda.jp/exhibition/detail/12948&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;[2027/2/27〜2027/10/11] エコール・ド・パリ ―ユトリロ、フジタ、シャガール&lt;br&gt;松岡美術館｜東京都&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13108"&gt;https://www.artagenda.jp/exhibition/detail/13108&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

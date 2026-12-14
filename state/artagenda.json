@@ -1,5 +1,9 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/12540",
+    "https://www.artagenda.jp/exhibition/detail/13095",
+    "https://www.artagenda.jp/exhibition/detail/11983",
+    "https://www.artagenda.jp/exhibition/detail/11760",
     "https://www.artagenda.jp/exhibition/detail/13175",
     "https://www.artagenda.jp/exhibition/detail/12393",
     "https://www.artagenda.jp/exhibition/detail/13156",
@@ -81,7 +85,6 @@
     "https://www.artagenda.jp/exhibition/detail/12092",
     "https://www.artagenda.jp/exhibition/detail/12878",
     "https://www.artagenda.jp/exhibition/detail/12751",
-    "https://www.artagenda.jp/exhibition/detail/11760",
     "https://www.artagenda.jp/exhibition/detail/12919",
     "https://www.artagenda.jp/exhibition/detail/12650",
     "https://www.artagenda.jp/exhibition/detail/13108",
@@ -461,7 +464,6 @@
     "https://www.artagenda.jp/exhibition/detail/12274",
     "https://www.artagenda.jp/exhibition/detail/12142",
     "https://www.artagenda.jp/exhibition/detail/11740",
-    "https://www.artagenda.jp/exhibition/detail/11983",
     "https://www.artagenda.jp/exhibition/detail/11821",
     "https://www.artagenda.jp/exhibition/detail/11911",
     "https://www.artagenda.jp/exhibition/detail/11695",
@@ -497,11 +499,32 @@
     "https://www.artagenda.jp/exhibition/detail/12384",
     "https://www.artagenda.jp/exhibition/detail/11820",
     "https://www.artagenda.jp/exhibition/detail/12065",
-    "https://www.artagenda.jp/exhibition/detail/11882",
-    "https://www.artagenda.jp/exhibition/detail/11925",
-    "https://www.artagenda.jp/exhibition/detail/12793"
+    "https://www.artagenda.jp/exhibition/detail/11882"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261214T092336Z",
+      "title": "アートアジェンダ 展覧会(2026年12月14日 18:23)",
+      "date": "2026-12-14T09:23:36.850138+00:00",
+      "items": [
+        {
+          "title": "コンクリート／アブストラクション 柴田敏雄－写真と抽象",
+          "link": "https://www.artagenda.jp/exhibition/detail/12540",
+          "label": "2027/1/31〜2027/3/22",
+          "extra": [
+            "郡山市立美術館｜福島県"
+          ]
+        },
+        {
+          "title": "特別展「皇室と刀剣」",
+          "link": "https://www.artagenda.jp/exhibition/detail/13095",
+          "label": "2027/7/22〜2027/10/11",
+          "extra": [
+            "皇居三の丸尚蔵館｜東京都"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261213T090127Z",
       "title": "アートアジェンダ 展覧会(2026年12月13日 18:01)",
@@ -973,37 +996,6 @@
           "label": "2027/4/17〜2027/6/15",
           "extra": [
             "長野県立美術館｜長野県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261203T105909Z",
-      "title": "アートアジェンダ 展覧会(2026年12月3日 19:59)",
-      "date": "2026-12-03T10:59:09.992188+00:00",
-      "items": [
-        {
-          "title": "八木一夫、その家族",
-          "link": "https://www.artagenda.jp/exhibition/detail/12195",
-          "label": "12/9〜2027/2/11",
-          "extra": [
-            "千葉市美術館｜千葉県"
-          ]
-        },
-        {
-          "title": "所蔵企画展 祈りのありか",
-          "link": "https://www.artagenda.jp/exhibition/detail/12948",
-          "label": "2027/1/9〜2027/3/28",
-          "extra": [
-            "メナード美術館｜愛知県"
-          ]
-        },
-        {
-          "title": "エコール・ド・パリ ―ユトリロ、フジタ、シャガール",
-          "link": "https://www.artagenda.jp/exhibition/detail/13108",
-          "label": "2027/2/27〜2027/10/11",
-          "extra": [
-            "松岡美術館｜東京都"
           ]
         }
       ]
