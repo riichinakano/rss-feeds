@@ -1,5 +1,9 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/11781",
+    "https://www.artagenda.jp/exhibition/detail/12975",
+    "https://www.artagenda.jp/exhibition/detail/11793",
+    "https://www.artagenda.jp/exhibition/detail/13173",
     "https://www.artagenda.jp/exhibition/detail/13172",
     "https://www.artagenda.jp/exhibition/detail/13176",
     "https://www.artagenda.jp/exhibition/detail/12544",
@@ -151,7 +155,6 @@
     "https://www.artagenda.jp/exhibition/detail/12382",
     "https://www.artagenda.jp/exhibition/detail/12350",
     "https://www.artagenda.jp/exhibition/detail/12986",
-    "https://www.artagenda.jp/exhibition/detail/12975",
     "https://www.artagenda.jp/exhibition/detail/13066",
     "https://www.artagenda.jp/exhibition/detail/12424",
     "https://www.artagenda.jp/exhibition/detail/12900",
@@ -190,7 +193,6 @@
     "https://www.artagenda.jp/exhibition/detail/11937",
     "https://www.artagenda.jp/exhibition/detail/13062",
     "https://www.artagenda.jp/exhibition/detail/12758",
-    "https://www.artagenda.jp/exhibition/detail/11781",
     "https://www.artagenda.jp/exhibition/detail/12896",
     "https://www.artagenda.jp/exhibition/detail/12909",
     "https://www.artagenda.jp/exhibition/detail/12974",
@@ -412,7 +414,6 @@
     "https://www.artagenda.jp/exhibition/detail/12837",
     "https://www.artagenda.jp/exhibition/detail/12838",
     "https://www.artagenda.jp/exhibition/detail/12028",
-    "https://www.artagenda.jp/exhibition/detail/12722",
     "https://www.artagenda.jp/exhibition/detail/12543",
     "https://www.artagenda.jp/exhibition/detail/11444",
     "https://www.artagenda.jp/exhibition/detail/12217",
@@ -425,11 +426,7 @@
     "https://www.artagenda.jp/exhibition/detail/12820",
     "https://www.artagenda.jp/exhibition/detail/12726",
     "https://www.artagenda.jp/exhibition/detail/12753",
-    "https://www.artagenda.jp/exhibition/detail/12225",
-    "https://www.artagenda.jp/exhibition/detail/12224",
-    "https://www.artagenda.jp/exhibition/detail/12223",
     "https://www.artagenda.jp/exhibition/detail/12752",
-    "https://www.artagenda.jp/exhibition/detail/12721",
     "https://www.artagenda.jp/exhibition/detail/12750",
     "https://www.artagenda.jp/exhibition/detail/12780",
     "https://www.artagenda.jp/exhibition/detail/12226",
@@ -490,6 +487,11 @@
     "https://www.artagenda.jp/exhibition/detail/4734",
     "https://www.artagenda.jp/exhibition/detail/3960",
     "https://www.artagenda.jp/exhibition/detail/4402",
+    "https://www.artagenda.jp/exhibition/detail/12722",
+    "https://www.artagenda.jp/exhibition/detail/12225",
+    "https://www.artagenda.jp/exhibition/detail/12224",
+    "https://www.artagenda.jp/exhibition/detail/12223",
+    "https://www.artagenda.jp/exhibition/detail/12721",
     "https://www.artagenda.jp/exhibition/detail/12312",
     "https://www.artagenda.jp/exhibition/detail/12299",
     "https://www.artagenda.jp/exhibition/detail/12821",
@@ -497,11 +499,32 @@
     "https://www.artagenda.jp/exhibition/detail/11551",
     "https://www.artagenda.jp/exhibition/detail/12176",
     "https://www.artagenda.jp/exhibition/detail/12302",
-    "https://www.artagenda.jp/exhibition/detail/12139",
-    "https://www.artagenda.jp/exhibition/detail/12326",
-    "https://www.artagenda.jp/exhibition/detail/12680"
+    "https://www.artagenda.jp/exhibition/detail/12139"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261215T151843Z",
+      "title": "アートアジェンダ 展覧会(2026年12月16日 0:18)",
+      "date": "2026-12-15T15:18:43.405819+00:00",
+      "items": [
+        {
+          "title": "Beautiful Hokusai ー北斎、美の観点ー",
+          "link": "https://www.artagenda.jp/exhibition/detail/11793",
+          "label": "2027/1/23〜2027/3/28",
+          "extra": [
+            "北斎館｜長野県"
+          ]
+        },
+        {
+          "title": "高橋まゆみ人形展 拝啓、お元気ですか。",
+          "link": "https://www.artagenda.jp/exhibition/detail/13173",
+          "label": "2027/3/6〜2027/5/9",
+          "extra": [
+            "笠間日動美術館｜茨城県"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261215T060410Z",
       "title": "アートアジェンダ 展覧会(2026年12月15日 15:04)",
@@ -989,29 +1012,6 @@
           "label": "2027/2/13〜2027/6/20",
           "extra": [
             "軽井沢安東美術館｜長野県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261204T174236Z",
-      "title": "アートアジェンダ 展覧会(2026年12月5日 2:42)",
-      "date": "2026-12-04T17:42:36.387108+00:00",
-      "items": [
-        {
-          "title": "武豊 デビュー40年 ～前人未到の記録～",
-          "link": "https://www.artagenda.jp/exhibition/detail/12962",
-          "label": "12/18〜2027/1/31",
-          "extra": [
-            "そごう美術館｜神奈川県"
-          ]
-        },
-        {
-          "title": "特別陳列 お水取り",
-          "link": "https://www.artagenda.jp/exhibition/detail/12987",
-          "label": "2027/2/6〜2027/3/14",
-          "extra": [
-            "奈良国立博物館｜奈良県"
           ]
         }
       ]

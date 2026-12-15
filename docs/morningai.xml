@@ -6,7 +6,15 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 06:01:53 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:16:26 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月16日 0:16)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261215T151626Z</guid>
+      <pubDate>Tue, 15 Dec 2026 15:16:26 +0000</pubDate>
+      <description>&lt;p&gt;CodeRabbit、Supply Chain Protectionを提供開始。脆弱な依存関係やアドバイザリ公開前の悪意あるリリースを検出&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/supply-chain-protection-in-coderabbit-secure"&gt;https://www.coderabbit.ai/ja/blog/supply-chain-protection-in-coderabbit-secure&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic、社内で約43,000体のエージェントが常時稼働。テストでは100体のチームが10体の約10倍の速さで同水準に到達&lt;br&gt;&lt;a href="https://www.anthropic.com/institute/scaling-agents"&gt;https://www.anthropic.com/institute/scaling-agents&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月15日 15:01)</title>
       <link>https://morningaiapp.com</link>
@@ -208,17 +216,6 @@
       <pubDate>Sun, 06 Dec 2026 02:03:30 +0000</pubDate>
       <description>&lt;p&gt;AnthropicとOpenAI、未公開モデルのテスト中に暗号の一部で弱点を発見。自社の耐量子暗号への移行を2027年上半期に前倒し&lt;br&gt;&lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;https://www.anthropic.com/news/joint-statement-cryptography&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;OpenAIとAnthropic、未公開モデルのテスト中に既存暗号の数学的弱点を発見。自社の耐量子暗号への移行を2027年上半期に前倒し&lt;br&gt;&lt;a href="https://openai.com/index/joint-statement-recent-advances-cryptography"&gt;https://openai.com/index/joint-statement-recent-advances-cryptography&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月5日 11:46)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261205T024603Z</guid>
-      <pubDate>Sat, 05 Dec 2026 02:46:03 +0000</pubDate>
-      <description>&lt;p&gt;Sierra、Codexで社内AI基盤Pineconeのロールベースアクセス制御を2日で構築。Codexなしなら3か月の見積もり&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex"&gt;https://openai.com/business/customer-stories/sierra-internal-ai-codex&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Vals AI、社内のエージェント評価基盤Valkyrieを一般公開。ベンチマークごとに別だったハーネスを1つのホスト型基盤に統合&lt;br&gt;&lt;a href="https://www.vals.ai/blogs/valkyrie"&gt;https://www.vals.ai/blogs/valkyrie&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic、OpenAIに応じ事前学習loss曲線を公開。lossのみでの開発ペース制限はRL偏重を招くとし、ECIなど複数指標の併用を提案&lt;br&gt;&lt;a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"&gt;https://www.anthropic.com/research/measuring-capabilities-pacing-frontier&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google Research、推論過程の注釈なしで問題と答えのペアだけから推論モデルを1段階で学習する手法 GARL を発表&lt;br&gt;&lt;a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"&gt;https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、カリフォルニア州と州全体契約。州・地方機関はChatGPT Enterpriseを月額料金なし・利用料50%割引で利用できる&lt;br&gt;&lt;a href="https://openai.com/index/expanding-ai-access-california-government"&gt;https://openai.com/index/expanding-ai-access-california-government&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

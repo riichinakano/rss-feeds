@@ -6,7 +6,15 @@
     <description>アートアジェンダ 展覧会 の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/artagenda.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 06:04:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:18:43 +0000</lastBuildDate>
+    <item>
+      <title>アートアジェンダ 展覧会(2026年12月16日 0:18)</title>
+      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
+      <guid isPermaLink="false">artagenda-20261215T151843Z</guid>
+      <pubDate>Tue, 15 Dec 2026 15:18:43 +0000</pubDate>
+      <description>&lt;p&gt;[2027/1/23〜2027/3/28] Beautiful Hokusai ー北斎、美の観点ー&lt;br&gt;北斎館｜長野県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/11793"&gt;https://www.artagenda.jp/exhibition/detail/11793&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[2027/3/6〜2027/5/9] 高橋まゆみ人形展 拝啓、お元気ですか。&lt;br&gt;笠間日動美術館｜茨城県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13173"&gt;https://www.artagenda.jp/exhibition/detail/13173&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>アートアジェンダ 展覧会(2026年12月15日 15:04)</title>
       <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
@@ -134,14 +142,6 @@
       <guid isPermaLink="false">artagenda-20261205T174428Z</guid>
       <pubDate>Sat, 05 Dec 2026 17:44:28 +0000</pubDate>
       <description>&lt;p&gt;[2027/2/13〜2027/6/20] 秋田県立美術館×軽井沢安東美術館 交流展 藤田嗣治が愛したマドレーヌ・ルクー&lt;br&gt;軽井沢安東美術館｜長野県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13124"&gt;https://www.artagenda.jp/exhibition/detail/13124&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>アートアジェンダ 展覧会(2026年12月5日 2:42)</title>
-      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
-      <guid isPermaLink="false">artagenda-20261204T174236Z</guid>
-      <pubDate>Fri, 04 Dec 2026 17:42:36 +0000</pubDate>
-      <description>&lt;p&gt;[12/18〜2027/1/31] 武豊 デビュー40年 ～前人未到の記録～&lt;br&gt;そごう美術館｜神奈川県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12962"&gt;https://www.artagenda.jp/exhibition/detail/12962&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;[2027/2/6〜2027/3/14] 特別陳列 お水取り&lt;br&gt;奈良国立博物館｜奈良県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12987"&gt;https://www.artagenda.jp/exhibition/detail/12987&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

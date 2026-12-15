@@ -1,5 +1,7 @@
 {
   "seen": [
+    "https://www.coderabbit.ai/ja/blog/supply-chain-protection-in-coderabbit-secure",
+    "https://www.anthropic.com/institute/scaling-agents",
     "https://www.vals.ai/research/teen-mania-bench",
     "https://www.vals.ai/research/building-secure-frontier-ai-evaluations",
     "https://www.vals.ai/research/minimax-m4-safety-and-alignment",
@@ -497,11 +499,28 @@
     "https://developers.openai.com/blog/build-a-game-with-modretro-chromatic",
     "https://www.anthropic.com/research/claude-electronics-design",
     "https://openai.com/index/kuken",
-    "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/",
-    "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-    "https://about.fb.com/news/2026/11/expanding-teen-account-protections-to-teens-around-the-world/"
+    "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261215T151626Z",
+      "title": "Morning AI(2026年12月16日 0:16)",
+      "date": "2026-12-15T15:16:26.918687+00:00",
+      "items": [
+        {
+          "title": "CodeRabbit、Supply Chain Protectionを提供開始。脆弱な依存関係やアドバイザリ公開前の悪意あるリリースを検出",
+          "link": "https://www.coderabbit.ai/ja/blog/supply-chain-protection-in-coderabbit-secure",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic、社内で約43,000体のエージェントが常時稼働。テストでは100体のチームが10体の約10倍の速さで同水準に到達",
+          "link": "https://www.anthropic.com/institute/scaling-agents",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261215T060153Z",
       "title": "Morning AI(2026年12月15日 15:01)",
@@ -1332,43 +1351,6 @@
         {
           "title": "OpenAIとAnthropic、未公開モデルのテスト中に既存暗号の数学的弱点を発見。自社の耐量子暗号への移行を2027年上半期に前倒し",
           "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261205T024603Z",
-      "title": "Morning AI(2026年12月5日 11:46)",
-      "date": "2026-12-05T02:46:03.053737+00:00",
-      "items": [
-        {
-          "title": "Sierra、Codexで社内AI基盤Pineconeのロールベースアクセス制御を2日で構築。Codexなしなら3か月の見積もり",
-          "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Vals AI、社内のエージェント評価基盤Valkyrieを一般公開。ベンチマークごとに別だったハーネスを1つのホスト型基盤に統合",
-          "link": "https://www.vals.ai/blogs/valkyrie",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropic、OpenAIに応じ事前学習loss曲線を公開。lossのみでの開発ペース制限はRL偏重を招くとし、ECIなど複数指標の併用を提案",
-          "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google Research、推論過程の注釈なしで問題と答えのペアだけから推論モデルを1段階で学習する手法 GARL を発表",
-          "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、カリフォルニア州と州全体契約。州・地方機関はChatGPT Enterpriseを月額料金なし・利用料50%割引で利用できる",
-          "link": "https://openai.com/index/expanding-ai-access-california-government",
           "label": null,
           "extra": []
         }
