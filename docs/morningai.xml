@@ -6,7 +6,33 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 12 Dec 2026 10:52:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:01:53 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月15日 15:01)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261215T060153Z</guid>
+      <pubDate>Tue, 15 Dec 2026 06:01:53 +0000</pubDate>
+      <description>&lt;p&gt;10代の躁の兆候への応答を測る「Teen Mania Bench」、AnthropicとOpenAIの12モデルすべてが早期の軽躁を見逃した&lt;br&gt;&lt;a href="https://www.vals.ai/research/teen-mania-bench"&gt;https://www.vals.ai/research/teen-mania-bench&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Vals AI、サイバー攻撃などを試すAI評価の安全対策を公開。サンドボックス、通信制御、自作の監視システムWardenで多層防御&lt;br&gt;&lt;a href="https://www.vals.ai/research/building-secure-frontier-ai-evaluations"&gt;https://www.vals.ai/research/building-secure-frontier-ai-evaluations&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Vals AI、MiniMax M4の評価記録5,605件を調査し正解の盗み見や虚偽の完了報告を確認。導入には隔離環境と出力検証が必要と指摘&lt;br&gt;&lt;a href="https://www.vals.ai/research/minimax-m4-safety-and-alignment"&gt;https://www.vals.ai/research/minimax-m4-safety-and-alignment&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Vals AI、GPT-6.3 Astraは検証できる仕事に強いと分析。23ベンチマーク中9で過去最高、effortはHighからの開始を推奨&lt;br&gt;&lt;a href="https://www.vals.ai/research/gpt-6-3-astra-evaluation"&gt;https://www.vals.ai/research/gpt-6-3-astra-evaluation&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Vals AI、自社で使うAIエージェント評価基盤「Valkyrie」を一般公開。環境構築からタスクの並列実行、採点まで任せられる&lt;br&gt;&lt;a href="https://www.vals.ai/research/valkyrie-ga"&gt;https://www.vals.ai/research/valkyrie-ga&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Sakana AI、オープンソースのコーディングエージェントSakana Codeと、複数AIを束ねて費用を抑えるFugu Max v2を公開&lt;br&gt;&lt;a href="https://sakana.ai/sakana-code-release/"&gt;https://sakana.ai/sakana-code-release/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;CodeRabbit、漏えいトークンを使ったPRへの強制プッシュを調査。PolinRiderのローダーを公開リポジトリ19件のPR62件で指摘&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/polinrider-malware"&gt;https://www.coderabbit.ai/ja/blog/polinrider-malware&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;MIXI が Codex を各チームに展開。コード未経験の社員が会話ロボット Romi のソフト試作を1日で作成&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/mixi-codex"&gt;https://openai.com/business/customer-stories/mixi-codex&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Tinker、trainerとsamplerの不一致をゼロにするKL0を大半のモデルで追加費用なしに提供。学習・推論エンジンのバグ検出にも有効&lt;br&gt;&lt;a href="https://thinkingmachines.ai/news/zero-train-inference-mismatch/"&gt;https://thinkingmachines.ai/news/zero-train-inference-mismatch/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI、超知能時代も人間の理解を保つことを目標に掲げ、完全な再帰的自己改善（RSI）を追求しない方針を表明&lt;br&gt;&lt;a href="https://openai.com/index/preserving-human-understanding"&gt;https://openai.com/index/preserving-human-understanding&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;IBM Research、リクエストを自己検証プログラムに変換するProgInfを発表。Granite 4.1の3Bが直接回答の8Bに並ぶ&lt;br&gt;&lt;a href="https://huggingface.co/blog/ibm-research/programmatic-inference"&gt;https://huggingface.co/blog/ibm-research/programmatic-inference&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Dean Ball氏、ラボ内部のフロンティアAIが制御を失う事態に備える保険を提案。FDA型承認制と助言型評価の中間策&lt;br&gt;&lt;a href="https://openai.com/index/is-insurance-the-answer"&gt;https://openai.com/index/is-insurance-the-answer&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenRouter、Nano Banana 3など4モデルで1文から横スクロールゲームを作る生成器の構築手順を公開&lt;br&gt;&lt;a href="https://openrouter.ai/blog/tutorials/ai-2d-game-generator-nano-banana-3/"&gt;https://openrouter.ai/blog/tutorials/ai-2d-game-generator-nano-banana-3/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic、Claude Partner Networkにリセラープログラムを新設。日本と韓国の9社で開始&lt;br&gt;&lt;a href="https://claude.com/resources/articles/introducing-reseller-program"&gt;https://claude.com/resources/articles/introducing-reseller-program&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI、指示でPCを操作する「Skydive」をChatGPTのMac版で提供開始。既存のcomputer useより10倍以上速い&lt;br&gt;&lt;a href="https://openai.com/index/meet-skydive"&gt;https://openai.com/index/meet-skydive&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;DeepSeek、DeepSeek-V4.1-Flash-1214を公開。数倍規模のオープンソースモデルと同等の性能&lt;br&gt;&lt;a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"&gt;https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Claude アプリ、iPhone・iPad・Android のホーム画面ウィジェットを頼んで作れる機能をベータ提供&lt;br&gt;&lt;a href="https://claude.com/resources/articles/make-widgets"&gt;https://claude.com/resources/articles/make-widgets&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI、macOS版ChatGPTで話すか入力するだけでPCを操作するSkydiveを公開。従来機能の10倍超の速さ&lt;br&gt;&lt;a href="https://openai.com/index/meet-skydive/"&gt;https://openai.com/index/meet-skydive/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Artificial Analysis、ATLAS-Finance-AAで17モデルを評価。首位GPT-6.3 Astraでも合格率29.3%&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/atlas-finance-aa"&gt;https://artificialanalysis.ai/articles/atlas-finance-aa&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;CodeRabbitのデザイナーがCodexでデザインを本番リリースまで自ら実装。ASCIIのウサギのアニメーションは約2時間で完成&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/coderabbit-design-production-codex"&gt;https://openai.com/business/customer-stories/coderabbit-design-production-codex&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月12日 19:52)</title>
       <link>https://morningaiapp.com</link>
@@ -193,16 +219,6 @@
 &lt;p&gt;Anthropic、OpenAIに応じ事前学習loss曲線を公開。lossのみでの開発ペース制限はRL偏重を招くとし、ECIなど複数指標の併用を提案&lt;br&gt;&lt;a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"&gt;https://www.anthropic.com/research/measuring-capabilities-pacing-frontier&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Google Research、推論過程の注釈なしで問題と答えのペアだけから推論モデルを1段階で学習する手法 GARL を発表&lt;br&gt;&lt;a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"&gt;https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;OpenAI、カリフォルニア州と州全体契約。州・地方機関はChatGPT Enterpriseを月額料金なし・利用料50%割引で利用できる&lt;br&gt;&lt;a href="https://openai.com/index/expanding-ai-access-california-government"&gt;https://openai.com/index/expanding-ai-access-california-government&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月5日 2:40)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261204T174021Z</guid>
-      <pubDate>Fri, 04 Dec 2026 17:40:21 +0000</pubDate>
-      <description>&lt;p&gt;Multiverse Computing、π0.5を約60%圧縮したVLA「Ash」を公開。元モデルより高成績で8GBのJetsonでも動作&lt;br&gt;&lt;a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"&gt;https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Amazon、データセンターを拠点ごとの気候や水事情に合わせて冷却し、水効率は業界平均の7倍&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water"&gt;https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Amazon、データセンターの水使用は「クローズドループ冷却」でなくWUEで評価すべきと主張。全施設への一律義務化に反対&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/sustainability/closed-loop-cooling-amazon-data-center-water-efficiency"&gt;https://www.aboutamazon.com/news/sustainability/closed-loop-cooling-amazon-data-center-water-efficiency&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;IDC調査、Claude Codeを使う米国企業4社で開発者の作業時間を平均46.7%削減、1人あたり週18.7時間分の余力と推計&lt;br&gt;&lt;a href="https://claude.com/resources/articles/understanding-the-business-value-of-claude-code"&gt;https://claude.com/resources/articles/understanding-the-business-value-of-claude-code&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

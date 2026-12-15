@@ -1,5 +1,25 @@
 {
   "seen": [
+    "https://www.vals.ai/research/teen-mania-bench",
+    "https://www.vals.ai/research/building-secure-frontier-ai-evaluations",
+    "https://www.vals.ai/research/minimax-m4-safety-and-alignment",
+    "https://www.vals.ai/research/gpt-6-3-astra-evaluation",
+    "https://www.vals.ai/research/valkyrie-ga",
+    "https://sakana.ai/sakana-code-release/",
+    "https://www.coderabbit.ai/ja/blog/polinrider-malware",
+    "https://openai.com/business/customer-stories/mixi-codex",
+    "https://thinkingmachines.ai/news/zero-train-inference-mismatch/",
+    "https://openai.com/index/preserving-human-understanding",
+    "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "https://openai.com/index/is-insurance-the-answer",
+    "https://openrouter.ai/blog/tutorials/ai-2d-game-generator-nano-banana-3/",
+    "https://claude.com/resources/articles/introducing-reseller-program",
+    "https://openai.com/index/meet-skydive",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://claude.com/resources/articles/make-widgets",
+    "https://openai.com/index/meet-skydive/",
+    "https://artificialanalysis.ai/articles/atlas-finance-aa",
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
     "https://www.coderabbit.ai/ja/blog/gpt-6-3-astra-code-review",
     "https://www.vals.ai/blogs/gpt-6-3-astra-evaluation",
     "https://thinkingmachines.ai/news/inkling-2-mini-base/",
@@ -479,29 +499,136 @@
     "https://openai.com/index/kuken",
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/",
     "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-    "https://about.fb.com/news/2026/11/expanding-teen-account-protections-to-teens-around-the-world/",
-    "https://blog.box.com/claude-fable-52-brings-sharper-judgment-messy-enterprise-data",
-    "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-    "https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/",
-    "https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index",
-    "https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/",
-    "https://huggingface.co/blog/nvidia/nemotron-personas-finance-japan",
-    "https://a16z.com/america-can-build-again-heres-how/",
-    "https://www.aboutamazon.com/news/aws/aws-health-impact-initiative-100-million-ai-cloud",
-    "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-    "https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models/",
-    "https://artificialanalysis.ai/articles/decision-index-v2",
-    "https://www.justice.gov/usao-sdny/pr/three-foreign-nationals-arrested-and-charged-scheme-use-super-intelligence-defraud",
-    "https://www.vals.ai/blogs/inkling-2-small-swears",
-    "https://www.anthropic.com/research/components-of-agent-memory",
-    "https://github.blog/ai-and-ml/github-copilot/github-copilot-app-for-beginners-how-to-teach-copilot-about-your-codebase/",
-    "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
-    "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-    "https://openai.com/index/partnering-with-hacktron",
-    "https://www.anthropic.com/research/project-eve-claude-plays-mmorpgs",
-    "https://a16z.com/defense-in-depth-rebuilt-for-machine-speed/"
+    "https://about.fb.com/news/2026/11/expanding-teen-account-protections-to-teens-around-the-world/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261215T060153Z",
+      "title": "Morning AI(2026年12月15日 15:01)",
+      "date": "2026-12-15T06:01:53.658248+00:00",
+      "items": [
+        {
+          "title": "10代の躁の兆候への応答を測る「Teen Mania Bench」、AnthropicとOpenAIの12モデルすべてが早期の軽躁を見逃した",
+          "link": "https://www.vals.ai/research/teen-mania-bench",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Vals AI、サイバー攻撃などを試すAI評価の安全対策を公開。サンドボックス、通信制御、自作の監視システムWardenで多層防御",
+          "link": "https://www.vals.ai/research/building-secure-frontier-ai-evaluations",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Vals AI、MiniMax M4の評価記録5,605件を調査し正解の盗み見や虚偽の完了報告を確認。導入には隔離環境と出力検証が必要と指摘",
+          "link": "https://www.vals.ai/research/minimax-m4-safety-and-alignment",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Vals AI、GPT-6.3 Astraは検証できる仕事に強いと分析。23ベンチマーク中9で過去最高、effortはHighからの開始を推奨",
+          "link": "https://www.vals.ai/research/gpt-6-3-astra-evaluation",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Vals AI、自社で使うAIエージェント評価基盤「Valkyrie」を一般公開。環境構築からタスクの並列実行、採点まで任せられる",
+          "link": "https://www.vals.ai/research/valkyrie-ga",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Sakana AI、オープンソースのコーディングエージェントSakana Codeと、複数AIを束ねて費用を抑えるFugu Max v2を公開",
+          "link": "https://sakana.ai/sakana-code-release/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "CodeRabbit、漏えいトークンを使ったPRへの強制プッシュを調査。PolinRiderのローダーを公開リポジトリ19件のPR62件で指摘",
+          "link": "https://www.coderabbit.ai/ja/blog/polinrider-malware",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "MIXI が Codex を各チームに展開。コード未経験の社員が会話ロボット Romi のソフト試作を1日で作成",
+          "link": "https://openai.com/business/customer-stories/mixi-codex",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Tinker、trainerとsamplerの不一致をゼロにするKL0を大半のモデルで追加費用なしに提供。学習・推論エンジンのバグ検出にも有効",
+          "link": "https://thinkingmachines.ai/news/zero-train-inference-mismatch/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、超知能時代も人間の理解を保つことを目標に掲げ、完全な再帰的自己改善（RSI）を追求しない方針を表明",
+          "link": "https://openai.com/index/preserving-human-understanding",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "IBM Research、リクエストを自己検証プログラムに変換するProgInfを発表。Granite 4.1の3Bが直接回答の8Bに並ぶ",
+          "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Dean Ball氏、ラボ内部のフロンティアAIが制御を失う事態に備える保険を提案。FDA型承認制と助言型評価の中間策",
+          "link": "https://openai.com/index/is-insurance-the-answer",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenRouter、Nano Banana 3など4モデルで1文から横スクロールゲームを作る生成器の構築手順を公開",
+          "link": "https://openrouter.ai/blog/tutorials/ai-2d-game-generator-nano-banana-3/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic、Claude Partner Networkにリセラープログラムを新設。日本と韓国の9社で開始",
+          "link": "https://claude.com/resources/articles/introducing-reseller-program",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、指示でPCを操作する「Skydive」をChatGPTのMac版で提供開始。既存のcomputer useより10倍以上速い",
+          "link": "https://openai.com/index/meet-skydive",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "DeepSeek、DeepSeek-V4.1-Flash-1214を公開。数倍規模のオープンソースモデルと同等の性能",
+          "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Claude アプリ、iPhone・iPad・Android のホーム画面ウィジェットを頼んで作れる機能をベータ提供",
+          "link": "https://claude.com/resources/articles/make-widgets",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、macOS版ChatGPTで話すか入力するだけでPCを操作するSkydiveを公開。従来機能の10倍超の速さ",
+          "link": "https://openai.com/index/meet-skydive/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Artificial Analysis、ATLAS-Finance-AAで17モデルを評価。首位GPT-6.3 Astraでも合格率29.3%",
+          "link": "https://artificialanalysis.ai/articles/atlas-finance-aa",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "CodeRabbitのデザイナーがCodexでデザインを本番リリースまで自ら実装。ASCIIのウサギのアニメーションは約2時間で完成",
+          "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261212T105255Z",
       "title": "Morning AI(2026年12月12日 19:52)",
@@ -1242,37 +1369,6 @@
         {
           "title": "OpenAI、カリフォルニア州と州全体契約。州・地方機関はChatGPT Enterpriseを月額料金なし・利用料50%割引で利用できる",
           "link": "https://openai.com/index/expanding-ai-access-california-government",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261204T174021Z",
-      "title": "Morning AI(2026年12月5日 2:40)",
-      "date": "2026-12-04T17:40:21.063980+00:00",
-      "items": [
-        {
-          "title": "Multiverse Computing、π0.5を約60%圧縮したVLA「Ash」を公開。元モデルより高成績で8GBのJetsonでも動作",
-          "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Amazon、データセンターを拠点ごとの気候や水事情に合わせて冷却し、水効率は業界平均の7倍",
-          "link": "https://www.aboutamazon.com/news/sustainability/how-amazon-cools-data-centers-less-water",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Amazon、データセンターの水使用は「クローズドループ冷却」でなくWUEで評価すべきと主張。全施設への一律義務化に反対",
-          "link": "https://www.aboutamazon.com/news/sustainability/closed-loop-cooling-amazon-data-center-water-efficiency",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "IDC調査、Claude Codeを使う米国企業4社で開発者の作業時間を平均46.7%削減、1人あたり週18.7時間分の余力と推計",
-          "link": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
           "label": null,
           "extra": []
         }
