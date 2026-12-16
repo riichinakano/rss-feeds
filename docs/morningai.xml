@@ -6,7 +6,33 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 15 Dec 2026 15:16:26 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:03:04 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月16日 13:03)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261216T040304Z</guid>
+      <pubDate>Wed, 16 Dec 2026 04:03:04 +0000</pubDate>
+      <description>&lt;p&gt;BoxのCIO、AIモデル選びの負担はIT部門が引き受けるべきと主張。AI利用者の78%が「違いを理解せずに済むなら利用を増やす」と回答&lt;br&gt;&lt;a href="https://blog.box.com/complexity-enemy-adoption-better-ai-work-should-mean-fewer-decisions-employees"&gt;https://blog.box.com/complexity-enemy-adoption-better-ai-work-should-mean-fewer-decisions-employees&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic、最先端AI企業に独立評価者の社内常駐を義務づける法律を2027年に成立させるよう提言。法律が満たすべき7原則を公表&lt;br&gt;&lt;a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators"&gt;https://www.anthropic.com/news/policy-principles-embedded-evaluators&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、選択肢ごとの確率を直接返す判定モデルGemini Decision 2を公開。価格据え置きで遅延を120〜170ミリ秒に短縮&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google DeepMind、文章や動画を判定し確率で返すGemini Decision 2を公開。価格据え置きで精度と速度を向上&lt;br&gt;&lt;a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"&gt;https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google Researchが2026年を総括。エージェント型AIで研究が加速、150か国超の河川洪水予測や8万件超の文書レビューに展開&lt;br&gt;&lt;a href="https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/"&gt;https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenRouterがDecisions APIをv1に更新。文書の判定と値の抽出を1つのエンドポイントに統合し、1リクエストで実行できる&lt;br&gt;&lt;a href="https://openrouter.ai/blog/announcements/decisions-api-v1/"&gt;https://openrouter.ai/blog/announcements/decisions-api-v1/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google AI Studio、無料で公開できるアプリを2個から最大10個に拡大。Firestoreのデータ編集とアクセス解析機能も追加&lt;br&gt;&lt;a href="https://developers.googleblog.com/publish-more-apps-google-ai-studio/"&gt;https://developers.googleblog.com/publish-more-apps-google-ai-studio/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI、GPT‑6 Cyberが実行中に攻撃経路を組み立てる手法をNGINXの脆弱性で検証。固定ロジック版が停止した条件でも成功&lt;br&gt;&lt;a href="https://openai.com/index/dynamic-weird-machine-programming"&gt;https://openai.com/index/dynamic-weird-machine-programming&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI掲載の個人論考、超知能の助言にも伝達コストがあり、人間が自ら判断する領域「judgement bubble」は消えないと主張&lt;br&gt;&lt;a href="https://openai.com/index/the-judgement-bubble"&gt;https://openai.com/index/the-judgement-bubble&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;GoogleがGoogle Flowのエージェントを刷新。最大60秒のマルチショット動画を1つのチャットで企画から編集まで制作できる&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic、「Salesforce in Claude」を一般提供。営業の商談準備やCRM更新をClaudeが代行し、承認後に反映&lt;br&gt;&lt;a href="https://claude.com/resources/articles/salesforce-in-claude"&gt;https://claude.com/resources/articles/salesforce-in-claude&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic・OpenAI・Meta、非戦闘職と偽り外国人をロシア軍に勧誘する作戦を遮断。Claudeは事務・技術作業に悪用&lt;br&gt;&lt;a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"&gt;https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Hugging Face、画像・動画・音楽をブラウザ内で生成できる「Diffusers.js」をプレビュー公開。サーバーもAPIキーも不要&lt;br&gt;&lt;a href="https://huggingface.co/blog/diffusersjs"&gt;https://huggingface.co/blog/diffusersjs&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;NVIDIA、表と説明文から分類予測するLLM「Kumo-Labs TLP」を公開。例2行で表基盤モデルの64〜256行分に並ぶ性能&lt;br&gt;&lt;a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"&gt;https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google DeepMind、Geminiのエージェント活用で酵素800超を設計・実験検証。主要な科学シミュレーションエンジン10本中9本も高速化&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google DeepMind、音楽生成モデル「Lyria 4」を公開。歌声や鼻歌を素材に使え、曲を作り直さず狙った箇所だけ編集できる&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google DeepMind、音楽生成モデルLyria 4を公開。曲の設計図を先に作り、特定のセクションや楽器だけを変更できる&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;インドのEC企業Meesho、GPT‑6.1 Solで構築したAIコードレビューで低リスクPRを自動承認。人は高リスクの変更に集中&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/meesho-code-review-codex"&gt;https://openai.com/business/customer-stories/meesho-code-review-codex&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google DeepMind、Geminiで被引用上位の科学シミュレーター10本中9本を高速化。800超の酵素も設計・試験&lt;br&gt;&lt;a href="https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"&gt;https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google DeepMindが音楽生成モデル「Lyria 4」を公開。自分の録音を起点に作曲でき、区間や楽器だけを選んで直せる&lt;br&gt;&lt;a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"&gt;https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月16日 0:16)</title>
       <link>https://morningaiapp.com</link>
@@ -208,14 +234,6 @@
       <guid isPermaLink="false">morningai-20261207T021523Z</guid>
       <pubDate>Mon, 07 Dec 2026 02:15:23 +0000</pubDate>
       <description>&lt;p&gt;OpenRouterが動画生成API 28モデルの秒単価を比較。11モデルの実生成では、高価格でも指示への忠実さは一貫して高まらなかった&lt;br&gt;&lt;a href="https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/"&gt;https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月6日 11:03)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261206T020330Z</guid>
-      <pubDate>Sun, 06 Dec 2026 02:03:30 +0000</pubDate>
-      <description>&lt;p&gt;AnthropicとOpenAI、未公開モデルのテスト中に暗号の一部で弱点を発見。自社の耐量子暗号への移行を2027年上半期に前倒し&lt;br&gt;&lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;https://www.anthropic.com/news/joint-statement-cryptography&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAIとAnthropic、未公開モデルのテスト中に既存暗号の数学的弱点を発見。自社の耐量子暗号への移行を2027年上半期に前倒し&lt;br&gt;&lt;a href="https://openai.com/index/joint-statement-recent-advances-cryptography"&gt;https://openai.com/index/joint-statement-recent-advances-cryptography&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
