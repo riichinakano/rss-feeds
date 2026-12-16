@@ -1,5 +1,12 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/12745",
+    "https://www.artagenda.jp/exhibition/detail/13178",
+    "https://www.artagenda.jp/exhibition/detail/13179",
+    "https://www.artagenda.jp/exhibition/detail/13180",
+    "https://www.artagenda.jp/exhibition/detail/12696",
+    "https://www.artagenda.jp/exhibition/detail/12282",
+    "https://www.artagenda.jp/exhibition/detail/10185",
     "https://www.artagenda.jp/exhibition/detail/11781",
     "https://www.artagenda.jp/exhibition/detail/12975",
     "https://www.artagenda.jp/exhibition/detail/11793",
@@ -492,16 +499,72 @@
     "https://www.artagenda.jp/exhibition/detail/12224",
     "https://www.artagenda.jp/exhibition/detail/12223",
     "https://www.artagenda.jp/exhibition/detail/12721",
-    "https://www.artagenda.jp/exhibition/detail/12312",
-    "https://www.artagenda.jp/exhibition/detail/12299",
-    "https://www.artagenda.jp/exhibition/detail/12821",
-    "https://www.artagenda.jp/exhibition/detail/12370",
-    "https://www.artagenda.jp/exhibition/detail/11551",
-    "https://www.artagenda.jp/exhibition/detail/12176",
-    "https://www.artagenda.jp/exhibition/detail/12302",
-    "https://www.artagenda.jp/exhibition/detail/12139"
+    "https://www.artagenda.jp/exhibition/detail/12312"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261216T092759Z",
+      "title": "アートアジェンダ 展覧会(2026年12月16日 18:27)",
+      "date": "2026-12-16T09:27:59.823954+00:00",
+      "items": [
+        {
+          "title": "篠田桃紅 身にまとう線―きものに息づく書のかたち",
+          "link": "https://www.artagenda.jp/exhibition/detail/12696",
+          "label": "2027/1/12〜2027/3/20",
+          "extra": [
+            "岐阜現代美術館｜岐阜県"
+          ]
+        },
+        {
+          "title": "町田市立国際版画美術館所蔵 長谷川潔展─パリに生きた銅版画家の軌跡",
+          "link": "https://www.artagenda.jp/exhibition/detail/12282",
+          "label": "2027/1/23〜2027/3/28",
+          "extra": [
+            "久留米市美術館｜福岡県"
+          ]
+        },
+        {
+          "title": "まことのはな いまようのはな",
+          "link": "https://www.artagenda.jp/exhibition/detail/12745",
+          "label": "2027/2/27〜2027/5/9",
+          "extra": [
+            "水戸芸術館 現代美術ギャラリー｜茨城県"
+          ]
+        },
+        {
+          "title": "描く人、安彦良和",
+          "link": "https://www.artagenda.jp/exhibition/detail/13178",
+          "label": "2027/7/24〜2027/10/11",
+          "extra": [
+            "水戸芸術館 現代美術ギャラリー｜茨城県"
+          ]
+        },
+        {
+          "title": "大ゴッホ展 アルルの跳ね橋",
+          "link": "https://www.artagenda.jp/exhibition/detail/10185",
+          "label": "2027/10/9〜2028/1/30",
+          "extra": [
+            "上野の森美術館｜東京都"
+          ]
+        },
+        {
+          "title": "タグチアートコレクション展：FILMS（仮）",
+          "link": "https://www.artagenda.jp/exhibition/detail/13179",
+          "label": "2027/11/6〜2028/1/30",
+          "extra": [
+            "水戸芸術館 現代美術ギャラリー｜茨城県"
+          ]
+        },
+        {
+          "title": "細田守の原点/展",
+          "link": "https://www.artagenda.jp/exhibition/detail/13180",
+          "label": "2028/2/26〜2028/5/7",
+          "extra": [
+            "水戸芸術館 現代美術ギャラリー｜茨城県"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261215T151843Z",
       "title": "アートアジェンダ 展覧会(2026年12月16日 0:18)",
@@ -997,21 +1060,6 @@
           "label": "2027/1/2〜2027/3/7",
           "extra": [
             "茨城県陶芸美術館｜茨城県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261205T174428Z",
-      "title": "アートアジェンダ 展覧会(2026年12月6日 2:44)",
-      "date": "2026-12-05T17:44:28.889988+00:00",
-      "items": [
-        {
-          "title": "秋田県立美術館×軽井沢安東美術館 交流展 藤田嗣治が愛したマドレーヌ・ルクー",
-          "link": "https://www.artagenda.jp/exhibition/detail/13124",
-          "label": "2027/2/13〜2027/6/20",
-          "extra": [
-            "軽井沢安東美術館｜長野県"
           ]
         }
       ]
