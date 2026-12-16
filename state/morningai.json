@@ -1,5 +1,22 @@
 {
   "seen": [
+    "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+    "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+    "https://a16z.com/newsletter/big-ideas-2027-part-2/",
+    "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+    "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "https://huggingface.co/blog/tokenizers-v1-release",
+    "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "https://www.coderabbit.ai/ja/blog/coding-agents-grade-their-own-homework",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+    "https://a16z.com/newsletter/big-ideas-2027-part-1/",
+    "https://www.aboutamazon.com/news/devices/echo-show-16-setup-features",
+    "https://blog.cloudflare.com/crawler-waste-freshness/",
+    "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "https://blog.box.com/complexity-enemy-adoption-better-ai-work-should-mean-fewer-decisions-employees",
     "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
@@ -482,26 +499,118 @@
     "https://openai.com/index/chatgpt-plus-for-veterans",
     "https://huggingface.co/blog/qvac/botpsy",
     "https://openai.com/index/gilbert-tobin-sam-nickless",
-    "https://openrouter.ai/blog/tutorials/llm-api-rate-limits/",
-    "https://google-deepmind.github.io/code-verification/",
-    "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2#say-who-owns-the-code",
-    "https://redditinc.com/news/introducing-reddit-reviews",
-    "https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent",
-    "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-    "https://developers.openai.com/blog/pushing-voice-agents-further",
-    "https://workspace.google.com/blog/product-announcements/bridging-the-gap-between-ai-ambition-and-readiness-new-survey-data",
-    "https://openai.com/index/introducing-businesses-chatgpt",
-    "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude",
-    "https://huggingface.co/blog/hub-gcp-marketplace",
-    "https://openrouter.ai/blog/insights/best-ocr-model/",
-    "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
-    "https://a16z.com/announcement/investing-in-general-translation/",
-    "https://blog.box.com/gemini-4-carbon-brings-clarity-complex-enterprise-work",
-    "https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/"
+    "https://openrouter.ai/blog/tutorials/llm-api-rate-limits/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261216T191526Z",
+      "title": "Morning AI(2026年12月17日 4:15)",
+      "date": "2026-12-16T19:15:26.817663+00:00",
+      "items": [
+        {
+          "title": "Claude、対応プラグインにClaudeアカウントで新規登録・ログインできる機能をベータ提供。SupabaseやVercelなどが対応",
+          "link": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "BrexがOpenAIのDaybreakをセキュリティレビューで試用。誤検知の確認が減り、熟練エンジニアが複雑な調査に注力",
+          "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Claude for Outlookが全有料プランで一般提供開始。WordではClaudeの変更履歴を1か所で承認・却下できる",
+          "link": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "a16zが「Big Ideas 2027」Part 2を公開、サイバー防御はAIエージェントの群れが担い、売上前のシード調達は消えると予測",
+          "link": "https://a16z.com/newsletter/big-ideas-2027-part-2/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、ADK for Java 2.0を公開。グラフベースのワークフローでLLMエージェントと業務ロジックの実行を決定論的に制御",
+          "link": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AnthropicとArm、AIエージェントが機器を安全に操作する仕様「MHS」の対象をセンサーからロボットまで拡大。オープンソース化も準備",
+          "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Hugging Face、トークン化ライブラリtokenizers v1.0.0を公開。旧安定版0.23より最大50倍高速に",
+          "link": "https://huggingface.co/blog/tokenizers-v1-release",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Hugging Face、高性能AIモデルのリスクと便益は「オープンもクローズドも同程度」と主張。防御ツールの利用拡大を政策提言",
+          "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、サイバー防御特化モデルGemini Titaniumを審査済み組織に限定提供。48時間の早期テストでゼロデイ100件超を発見",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "CodeRabbit、コーディングエージェントの自作テストは全合格でも検証にならないと指摘。Spec2Repo論文では機能の実装は平均60%",
+          "link": "https://www.coderabbit.ai/ja/blog/coding-agents-grade-their-own-homework",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、サイバー防御特化のGemini Titaniumを承認済みパートナーに限定提供。外部試験では48時間で100件超のゼロデイ発見",
+          "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Claude Codeチーム、プロンプトよりセットアップを重視する新ベストプラクティスを公開。長時間の無人実行をdenyルールやCIで統制",
+          "link": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "a16zの投資家らが2027年の「Big Idea」を公開。AIの物理世界への進出や、人間に仕事を振るエージェントの登場を予測",
+          "link": "https://a16z.com/newsletter/big-ideas-2027-part-1/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AmazonがAlexa+搭載の「Echo Show 16」を出荷開始。画面を予定表・スマートホーム操作盤・フォトフレームに切り替えできる",
+          "link": "https://www.aboutamazon.com/news/devices/echo-show-16-setup-features",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Cloudflareの調査で、クローラーのリクエストの32%が取得済みの答えを取り直す冗長なものと判明。検索用の冗長率はAI学習用の約2倍",
+          "link": "https://blog.cloudflare.com/crawler-waste-freshness/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Cloudflare、2026年は自社網のHTMLリクエストの60%がボット発と報告。AIエージェントではClaudeがChatGPTを抜き首位",
+          "link": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Deutsche Telekom、OpenAIのモデルで通話中のリアルタイム翻訳をネットワークに統合。追加アプリも専用電話機も不要",
+          "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261216T040304Z",
       "title": "Morning AI(2026年12月16日 13:03)",
@@ -1446,19 +1555,6 @@
         {
           "title": "Hugging Face、ハーネス別LoRAの訓練レシピを公開。Inkling 2 Mini の Pi 用は Terminal-Bench 2.1 で解決率56.2%→70.8%",
           "link": "https://huggingface.co/blog/harness-adapters-for-all",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261207T021523Z",
-      "title": "Morning AI(2026年12月7日 11:15)",
-      "date": "2026-12-07T02:15:23.883631+00:00",
-      "items": [
-        {
-          "title": "OpenRouterが動画生成API 28モデルの秒単価を比較。11モデルの実生成では、高価格でも指示への忠実さは一貫して高まらなかった",
-          "link": "https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/",
           "label": null,
           "extra": []
         }

@@ -6,7 +6,30 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 04:03:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:15:26 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月17日 4:15)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261216T191526Z</guid>
+      <pubDate>Wed, 16 Dec 2026 19:15:26 +0000</pubDate>
+      <description>&lt;p&gt;Claude、対応プラグインにClaudeアカウントで新規登録・ログインできる機能をベータ提供。SupabaseやVercelなどが対応&lt;br&gt;&lt;a href="https://claude.com/resources/articles/connect-plugins-with-claude-account"&gt;https://claude.com/resources/articles/connect-plugins-with-claude-account&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;BrexがOpenAIのDaybreakをセキュリティレビューで試用。誤検知の確認が減り、熟練エンジニアが複雑な調査に注力&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews"&gt;https://openai.com/business/customer-stories/brex-daybreak-security-reviews&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Claude for Outlookが全有料プランで一般提供開始。WordではClaudeの変更履歴を1か所で承認・却下できる&lt;br&gt;&lt;a href="https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"&gt;https://claude.com/resources/articles/claude-for-microsoft-365-enterprise&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;a16zが「Big Ideas 2027」Part 2を公開、サイバー防御はAIエージェントの群れが担い、売上前のシード調達は消えると予測&lt;br&gt;&lt;a href="https://a16z.com/newsletter/big-ideas-2027-part-2/"&gt;https://a16z.com/newsletter/big-ideas-2027-part-2/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、ADK for Java 2.0を公開。グラフベースのワークフローでLLMエージェントと業務ロジックの実行を決定論的に制御&lt;br&gt;&lt;a href="https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/"&gt;https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;AnthropicとArm、AIエージェントが機器を安全に操作する仕様「MHS」の対象をセンサーからロボットまで拡大。オープンソース化も準備&lt;br&gt;&lt;a href="https://www.anthropic.com/news/model-hardware-standard-arm"&gt;https://www.anthropic.com/news/model-hardware-standard-arm&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Hugging Face、トークン化ライブラリtokenizers v1.0.0を公開。旧安定版0.23より最大50倍高速に&lt;br&gt;&lt;a href="https://huggingface.co/blog/tokenizers-v1-release"&gt;https://huggingface.co/blog/tokenizers-v1-release&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Hugging Face、高性能AIモデルのリスクと便益は「オープンもクローズドも同程度」と主張。防御ツールの利用拡大を政策提言&lt;br&gt;&lt;a href="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"&gt;https://huggingface.co/blog/huggingface/hugging-face-memo-series-security&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、サイバー防御特化モデルGemini Titaniumを審査済み組織に限定提供。48時間の早期テストでゼロデイ100件超を発見&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;CodeRabbit、コーディングエージェントの自作テストは全合格でも検証にならないと指摘。Spec2Repo論文では機能の実装は平均60%&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/coding-agents-grade-their-own-homework"&gt;https://www.coderabbit.ai/ja/blog/coding-agents-grade-their-own-homework&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、サイバー防御特化のGemini Titaniumを承認済みパートナーに限定提供。外部試験では48時間で100件超のゼロデイ発見&lt;br&gt;&lt;a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"&gt;https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Claude Codeチーム、プロンプトよりセットアップを重視する新ベストプラクティスを公開。長時間の無人実行をdenyルールやCIで統制&lt;br&gt;&lt;a href="https://claude.dev/blog/rethinking-claude-code-best-practices/"&gt;https://claude.dev/blog/rethinking-claude-code-best-practices/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;a16zの投資家らが2027年の「Big Idea」を公開。AIの物理世界への進出や、人間に仕事を振るエージェントの登場を予測&lt;br&gt;&lt;a href="https://a16z.com/newsletter/big-ideas-2027-part-1/"&gt;https://a16z.com/newsletter/big-ideas-2027-part-1/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;AmazonがAlexa+搭載の「Echo Show 16」を出荷開始。画面を予定表・スマートホーム操作盤・フォトフレームに切り替えできる&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/devices/echo-show-16-setup-features"&gt;https://www.aboutamazon.com/news/devices/echo-show-16-setup-features&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Cloudflareの調査で、クローラーのリクエストの32%が取得済みの答えを取り直す冗長なものと判明。検索用の冗長率はAI学習用の約2倍&lt;br&gt;&lt;a href="https://blog.cloudflare.com/crawler-waste-freshness/"&gt;https://blog.cloudflare.com/crawler-waste-freshness/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Cloudflare、2026年は自社網のHTMLリクエストの60%がボット発と報告。AIエージェントではClaudeがChatGPTを抜き首位&lt;br&gt;&lt;a href="https://blog.cloudflare.com/radar-2026-year-in-review/"&gt;https://blog.cloudflare.com/radar-2026-year-in-review/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Deutsche Telekom、OpenAIのモデルで通話中のリアルタイム翻訳をネットワークに統合。追加アプリも専用電話機も不要&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/deutsche-telekom-iaw"&gt;https://openai.com/business/customer-stories/deutsche-telekom-iaw&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月16日 13:03)</title>
       <link>https://morningaiapp.com</link>
@@ -227,13 +250,6 @@
 &lt;p&gt;Google Labs、AIマーケティングツールPomelliに3種類の動画フォーマットを追加。手持ちの写真や動画クリップから販促動画を無料で作れる&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Google、Google Health Coachを模擬ユーザーとの数週間のシミュレーションで評価。日をまたぐ記憶の不具合を検出&lt;br&gt;&lt;a href="https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/"&gt;https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Hugging Face、ハーネス別LoRAの訓練レシピを公開。Inkling 2 Mini の Pi 用は Terminal-Bench 2.1 で解決率56.2%→70.8%&lt;br&gt;&lt;a href="https://huggingface.co/blog/harness-adapters-for-all"&gt;https://huggingface.co/blog/harness-adapters-for-all&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月7日 11:15)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261207T021523Z</guid>
-      <pubDate>Mon, 07 Dec 2026 02:15:23 +0000</pubDate>
-      <description>&lt;p&gt;OpenRouterが動画生成API 28モデルの秒単価を比較。11モデルの実生成では、高価格でも指示への忠実さは一貫して高まらなかった&lt;br&gt;&lt;a href="https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/"&gt;https://openrouter.ai/blog/insights/ai-video-generation-api-pricing/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
