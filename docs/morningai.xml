@@ -6,7 +6,19 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 16 Dec 2026 19:15:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:42:22 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月17日 10:42)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261217T014222Z</guid>
+      <pubDate>Thu, 17 Dec 2026 01:42:22 +0000</pubDate>
+      <description>&lt;p&gt;Google Research、Earth AIで感染症流行に備える取り組みを開始。エボラの評価で新規感染18区域中15区域を予測&lt;br&gt;&lt;a href="https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/"&gt;https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;ロボット基盤モデルπ1、熟練者の操作で7分弱かかる作業を進捗50%の基準でこなす水準に到達。8カ月前のπ0.7は39秒&lt;br&gt;&lt;a href="https://www.pi.website/blog/pi1"&gt;https://www.pi.website/blog/pi1&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAIが企業のAI利用を分析、上位10%と標準的な企業の差は半年で4.9倍から8.1倍に拡大。エージェント製品が出力トークンの76%に&lt;br&gt;&lt;a href="https://openai.com/signals/enterprise-data/"&gt;https://openai.com/signals/enterprise-data/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;280文字以内のヒントでClaudeの数学証明を復元できるか、Vals AIが4モデルで検証。Sol 6.2とAstra 6.2のみ成功&lt;br&gt;&lt;a href="https://www.vals.ai/research/the-proof-is-in-the-tweet"&gt;https://www.vals.ai/research/the-proof-is-in-the-tweet&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、見聞きしながら話せる「Gemini Live Duplex 1」と音声エージェント向け「Gemini Live 1」を提供開始&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;DeepMind、会話AI「Gemini Live 1」と「Gemini Live Duplex 1」を公開。後者は見る・聞く・話すを同時にできる&lt;br&gt;&lt;a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"&gt;https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月17日 4:15)</title>
       <link>https://morningaiapp.com</link>
@@ -236,20 +248,6 @@
 &lt;p&gt;Amazon、配達員と協働して荷物を玄関先まで運ぶ配達ロボットの小規模実地テストをテキサス州オースティンで開始&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation"&gt;https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;OpenRouter、LLM APIキー漏えい時の対処手順を公開。まず無効化し、使用履歴を確認して利用上限と有効期限付きの新キーへ切り替え&lt;br&gt;&lt;a href="https://openrouter.ai/blog/tutorials/llm-api-key-leaked/"&gt;https://openrouter.ai/blog/tutorials/llm-api-key-leaked/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Vals AIハッカソン発のTeen Mania Benchで、AnthropicとOpenAIの12モデル全てが10代の初期の軽躁を見落とした&lt;br&gt;&lt;a href="https://www.vals.ai/blogs/teen-mania-bench"&gt;https://www.vals.ai/blogs/teen-mania-bench&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月8日 7:26)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261207T222615Z</guid>
-      <pubDate>Mon, 07 Dec 2026 22:26:15 +0000</pubDate>
-      <description>&lt;p&gt;CodeRabbitがv2レビューハーネスを発表。ファイルをまたぐバグを70%多く検出し、新規顧客のレビュー料金を従量課金に移行&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/v2-review-harness-usage-based-pricing-model"&gt;https://www.coderabbit.ai/ja/blog/v2-review-harness-usage-based-pricing-model&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;SubquadraticのSubQ Snap 1.3、AA-Symmetryで首位の92点。HLE-MultiChoiceの伸びは回答控えによるもの&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1"&gt;https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic、社会科学者400人にClaude Codeを提供するRCT。研究着手は14%増も、6か月で論文の投稿数と質は変わらず&lt;br&gt;&lt;a href="https://www.anthropic.com/research/social-science-rct"&gt;https://www.anthropic.com/research/social-science-rct&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;GoogleがKaggleと、AIエージェントの評価を学ぶ無料講座「5-Day AI Evaluation Intensive」を開催&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"&gt;https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Amazon、著者が本文の特定箇所に解説を付けられる「Author Notes」を米国のKindle iOSアプリでベータ提供開始&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes"&gt;https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google Labs、AIマーケティングツールPomelliに3種類の動画フォーマットを追加。手持ちの写真や動画クリップから販促動画を無料で作れる&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、Google Health Coachを模擬ユーザーとの数週間のシミュレーションで評価。日をまたぐ記憶の不具合を検出&lt;br&gt;&lt;a href="https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/"&gt;https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face、ハーネス別LoRAの訓練レシピを公開。Inkling 2 Mini の Pi 用は Terminal-Bench 2.1 で解決率56.2%→70.8%&lt;br&gt;&lt;a href="https://huggingface.co/blog/harness-adapters-for-all"&gt;https://huggingface.co/blog/harness-adapters-for-all&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

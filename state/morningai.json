@@ -1,5 +1,11 @@
 {
   "seen": [
+    "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+    "https://www.pi.website/blog/pi1",
+    "https://openai.com/signals/enterprise-data/",
+    "https://www.vals.ai/research/the-proof-is-in-the-tweet",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
     "https://claude.com/resources/articles/connect-plugins-with-claude-account",
     "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
     "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
@@ -493,15 +499,52 @@
     "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/",
     "https://www.aboutamazon.com/news/aws/aws-south-america-chile-region-launch",
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-    "https://huggingface.co/blog/token-pooling",
-    "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-    "https://sakana.ai/michael-tom/",
-    "https://openai.com/index/chatgpt-plus-for-veterans",
-    "https://huggingface.co/blog/qvac/botpsy",
-    "https://openai.com/index/gilbert-tobin-sam-nickless",
-    "https://openrouter.ai/blog/tutorials/llm-api-rate-limits/"
+    "https://huggingface.co/blog/token-pooling"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261217T014222Z",
+      "title": "Morning AI(2026年12月17日 10:42)",
+      "date": "2026-12-17T01:42:22.389322+00:00",
+      "items": [
+        {
+          "title": "Google Research、Earth AIで感染症流行に備える取り組みを開始。エボラの評価で新規感染18区域中15区域を予測",
+          "link": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "ロボット基盤モデルπ1、熟練者の操作で7分弱かかる作業を進捗50%の基準でこなす水準に到達。8カ月前のπ0.7は39秒",
+          "link": "https://www.pi.website/blog/pi1",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAIが企業のAI利用を分析、上位10%と標準的な企業の差は半年で4.9倍から8.1倍に拡大。エージェント製品が出力トークンの76%に",
+          "link": "https://openai.com/signals/enterprise-data/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "280文字以内のヒントでClaudeの数学証明を復元できるか、Vals AIが4モデルで検証。Sol 6.2とAstra 6.2のみ成功",
+          "link": "https://www.vals.ai/research/the-proof-is-in-the-tweet",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、見聞きしながら話せる「Gemini Live Duplex 1」と音声エージェント向け「Gemini Live 1」を提供開始",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "DeepMind、会話AI「Gemini Live 1」と「Gemini Live Duplex 1」を公開。後者は見る・聞く・話すを同時にできる",
+          "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261216T191526Z",
       "title": "Morning AI(2026年12月17日 4:15)",
@@ -1500,61 +1543,6 @@
         {
           "title": "Vals AIハッカソン発のTeen Mania Benchで、AnthropicとOpenAIの12モデル全てが10代の初期の軽躁を見落とした",
           "link": "https://www.vals.ai/blogs/teen-mania-bench",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261207T222615Z",
-      "title": "Morning AI(2026年12月8日 7:26)",
-      "date": "2026-12-07T22:26:15.414704+00:00",
-      "items": [
-        {
-          "title": "CodeRabbitがv2レビューハーネスを発表。ファイルをまたぐバグを70%多く検出し、新規顧客のレビュー料金を従量課金に移行",
-          "link": "https://www.coderabbit.ai/ja/blog/v2-review-harness-usage-based-pricing-model",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "SubquadraticのSubQ Snap 1.3、AA-Symmetryで首位の92点。HLE-MultiChoiceの伸びは回答控えによるもの",
-          "link": "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropic、社会科学者400人にClaude Codeを提供するRCT。研究着手は14%増も、6か月で論文の投稿数と質は変わらず",
-          "link": "https://www.anthropic.com/research/social-science-rct",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "GoogleがKaggleと、AIエージェントの評価を学ぶ無料講座「5-Day AI Evaluation Intensive」を開催",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Amazon、著者が本文の特定箇所に解説を付けられる「Author Notes」を米国のKindle iOSアプリでベータ提供開始",
-          "link": "https://www.aboutamazon.com/news/books-and-authors/kindle-author-notes",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google Labs、AIマーケティングツールPomelliに3種類の動画フォーマットを追加。手持ちの写真や動画クリップから販促動画を無料で作れる",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、Google Health Coachを模擬ユーザーとの数週間のシミュレーションで評価。日をまたぐ記憶の不具合を検出",
-          "link": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Hugging Face、ハーネス別LoRAの訓練レシピを公開。Inkling 2 Mini の Pi 用は Terminal-Bench 2.1 で解決率56.2%→70.8%",
-          "link": "https://huggingface.co/blog/harness-adapters-for-all",
           "label": null,
           "extra": []
         }
