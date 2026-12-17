@@ -1,5 +1,7 @@
 {
   "seen": [
+    "https://dify.ai/blog/dify-cloud-1-21-0",
+    "https://openai.com/business/customer-stories/perfectted",
     "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
     "https://www.pi.website/blog/pi1",
     "https://openai.com/signals/enterprise-data/",
@@ -497,11 +499,28 @@
     "https://www.vals.ai/blogs/which-models-swear",
     "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/",
     "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/",
-    "https://www.aboutamazon.com/news/aws/aws-south-america-chile-region-launch",
-    "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/",
-    "https://huggingface.co/blog/token-pooling"
+    "https://www.aboutamazon.com/news/aws/aws-south-america-chile-region-launch"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261217T153430Z",
+      "title": "Morning AI(2026年12月18日 0:34)",
+      "date": "2026-12-17T15:34:30.776188+00:00",
+      "items": [
+        {
+          "title": "Dify Cloud v1.21.0、共同編集のCollaborationとA2A 1.0準拠のExternal Agentsを追加",
+          "link": "https://dify.ai/blog/dify-cloud-1-21-0",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "抹茶ブランドのPerfectTedがChatGPTやCodexを全社で活用。イベント業務の自動化で約600時間を取り戻した",
+          "link": "https://openai.com/business/customer-stories/perfectted",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261217T014222Z",
       "title": "Morning AI(2026年12月17日 10:42)",
@@ -1512,37 +1531,6 @@
         {
           "title": "Hugging Face が12月9日に SSH ホスト鍵を耐量子鍵入りの新セットへ交換。SSH 利用者は known_hosts の更新が必要",
           "link": "https://huggingface.co/blog/ssh-post-quantum",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261208T065848Z",
-      "title": "Morning AI(2026年12月8日 15:58)",
-      "date": "2026-12-08T06:58:48.847788+00:00",
-      "items": [
-        {
-          "title": "a16z、Pangram CEOのMax Speroと対談。AI生成コンテンツの検出の仕組みと開示の意味を議論",
-          "link": "https://a16z.com/podcast/why-chatgpt-and-claude-still-dont-write-like-humans/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Amazon、配達員と協働して荷物を玄関先まで運ぶ配達ロボットの小規模実地テストをテキサス州オースティンで開始",
-          "link": "https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenRouter、LLM APIキー漏えい時の対処手順を公開。まず無効化し、使用履歴を確認して利用上限と有効期限付きの新キーへ切り替え",
-          "link": "https://openrouter.ai/blog/tutorials/llm-api-key-leaked/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Vals AIハッカソン発のTeen Mania Benchで、AnthropicとOpenAIの12モデル全てが10代の初期の軽躁を見落とした",
-          "link": "https://www.vals.ai/blogs/teen-mania-bench",
           "label": null,
           "extra": []
         }

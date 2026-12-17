@@ -6,7 +6,15 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 01:42:22 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:34:30 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月18日 0:34)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261217T153430Z</guid>
+      <pubDate>Thu, 17 Dec 2026 15:34:30 +0000</pubDate>
+      <description>&lt;p&gt;Dify Cloud v1.21.0、共同編集のCollaborationとA2A 1.0準拠のExternal Agentsを追加&lt;br&gt;&lt;a href="https://dify.ai/blog/dify-cloud-1-21-0"&gt;https://dify.ai/blog/dify-cloud-1-21-0&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;抹茶ブランドのPerfectTedがChatGPTやCodexを全社で活用。イベント業務の自動化で約600時間を取り戻した&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/perfectted"&gt;https://openai.com/business/customer-stories/perfectted&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月17日 10:42)</title>
       <link>https://morningaiapp.com</link>
@@ -238,16 +246,6 @@
 &lt;p&gt;AnthropicのFDEチーム、エージェントを本番運用に移す5フェーズ・13ステップの手法を公開。遅れの主因は承認など周辺作業&lt;br&gt;&lt;a href="https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"&gt;https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Artificial Analysis、ブラウザ上のOffice操作ベンチマークで上位モデルが98%に到達。失点の大半は画面の読み間違い&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/ai-agents-office-work-browser"&gt;https://artificialanalysis.ai/articles/ai-agents-office-work-browser&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Hugging Face が12月9日に SSH ホスト鍵を耐量子鍵入りの新セットへ交換。SSH 利用者は known_hosts の更新が必要&lt;br&gt;&lt;a href="https://huggingface.co/blog/ssh-post-quantum"&gt;https://huggingface.co/blog/ssh-post-quantum&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月8日 15:58)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261208T065848Z</guid>
-      <pubDate>Tue, 08 Dec 2026 06:58:48 +0000</pubDate>
-      <description>&lt;p&gt;a16z、Pangram CEOのMax Speroと対談。AI生成コンテンツの検出の仕組みと開示の意味を議論&lt;br&gt;&lt;a href="https://a16z.com/podcast/why-chatgpt-and-claude-still-dont-write-like-humans/"&gt;https://a16z.com/podcast/why-chatgpt-and-claude-still-dont-write-like-humans/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Amazon、配達員と協働して荷物を玄関先まで運ぶ配達ロボットの小規模実地テストをテキサス州オースティンで開始&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation"&gt;https://www.aboutamazon.com/news/transportation/amazon-delivery-robots-testing-innovation&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenRouter、LLM APIキー漏えい時の対処手順を公開。まず無効化し、使用履歴を確認して利用上限と有効期限付きの新キーへ切り替え&lt;br&gt;&lt;a href="https://openrouter.ai/blog/tutorials/llm-api-key-leaked/"&gt;https://openrouter.ai/blog/tutorials/llm-api-key-leaked/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Vals AIハッカソン発のTeen Mania Benchで、AnthropicとOpenAIの12モデル全てが10代の初期の軽躁を見落とした&lt;br&gt;&lt;a href="https://www.vals.ai/blogs/teen-mania-bench"&gt;https://www.vals.ai/blogs/teen-mania-bench&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
