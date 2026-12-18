@@ -1,5 +1,25 @@
 {
   "seen": [
+    "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano",
+    "https://research.meta.ai/blog/muse-realtime-voice",
+    "https://mistral.ai/news/mistral-5/",
+    "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "https://thinkingmachines.ai/news/inkling-interaction/",
+    "https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index",
+    "https://claude.com/resources/articles/talk-instead-of-type",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+    "https://openai.com/index/global-post-election-report",
+    "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+    "https://www.anthropic.com/conjectures",
+    "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "https://huggingface.co/blog/smolswarm",
+    "https://www.coderabbit.ai/ja/blog/engineering-for-autonomous-shipping",
+    "https://a16z.com/stripe-the-apis-of-the-future/",
+    "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview",
+    "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
     "https://dify.ai/blog/dify-cloud-1-21-0",
     "https://openai.com/business/customer-stories/perfectted",
     "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
@@ -479,29 +499,136 @@
     "https://a16z.com/gamings-next-origin-stories/",
     "https://blog.box.com/knowledge-workers-want-better-ai-less-complexity",
     "https://huggingface.co/blog/3d-lora-finetuning",
-    "https://www.coderabbit.ai/ja/blog/coderabbit-100-million-arr",
-    "https://claude.com/resources/articles/interactive-connectors-full-tool",
-    "https://dify.ai/blog/dify-recgonized-gartner-magic-quadrant-ai-agent-management-platform?utm_source=website&utm_medium=launch_blog&utm_campaign=gartner_2026&utm_content=homepage_banner",
-    "https://openai.com/index/children-first-declaration",
-    "https://openai.com/business/customer-stories/holidays-extras-codex",
-    "https://dify.ai/blog/dify-recgonized-gartner-magic-quadrant-ai-agent-management-platform",
-    "https://www.vals.ai/blogs/nist-ai-consortium",
-    "https://openrouter.ai/blog/tutorials/ai-agent-infinite-loop/",
-    "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
-    "https://www.coderabbit.ai/ja/blog/agentic-software-development-coderabbit-google-antigravity",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-    "https://ipo.anthropic.com/us/#roadshow-video",
-    "https://newsroom.ibm.com/2026-11-11-ibm-quantum-nighthawk-demonstrates-new-levels-of-speed-and-quality,-with-plans-to-scale-beyond-1,000-qubits-in-2027",
-    "https://openai.com/index/jiostar-vijay-seshadri",
-    "https://www.aboutamazon.com/news/aws/how-autonomous-ai-agents-built-aws-emulator",
-    "https://x.ai/news/grok-bot-1-0",
-    "https://elevenlabs.io/blog/nyc-summit",
-    "https://www.vals.ai/blogs/which-models-swear",
-    "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/",
-    "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/",
-    "https://www.aboutamazon.com/news/aws/aws-south-america-chile-region-launch"
+    "https://www.coderabbit.ai/ja/blog/coderabbit-100-million-arr"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261218T001213Z",
+      "title": "Morning AI(2026年12月18日 9:12)",
+      "date": "2026-12-18T00:12:13.208365+00:00",
+      "items": [
+        {
+          "title": "NVIDIA、Nemotron 3.5 Decisionでエージェントが低コストモデルへ引き継ぐ時期を判定。APIコストを最大44.2%削減",
+          "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Artificial Analysisの評価で、Mistral 5 Flashが中国以外で開発されたオープンウェイトモデル最高の40を記録",
+          "link": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Meta、音声モデル「Muse Realtime Voice」を開発者向けに公開。AA S2S Index 87を入力音声1時間$1.41で実現",
+          "link": "https://research.meta.ai/blog/muse-realtime-voice",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Mistral AI、NVIDIAと共同開発したオープンモデルMistral 5 NanoとFlashをプレビュー公開。NanoはGPU1基で動く",
+          "link": "https://mistral.ai/news/mistral-5/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Molmo 3のポインティングとセグメンテーションをフォークせずvLLMのプラグインで実装、vLLM-Omniなどの抜け道で実現",
+          "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Thinking Machines Lab、リアルタイム対話モデル「Inkling Interaction」を公開。米国で無料で試用できる",
+          "link": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Perplexity CLI、Artificial Analysisの評価で60点。Gemini 4 Carbon単体を5点上回った",
+          "link": "https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Claude、デスクトップアプリに quick write をベータ公開。ほぼすべてのアプリで話して入力や返信の下書きができる",
+          "link": "https://claude.com/resources/articles/talk-instead-of-type",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "IBMがGranite Switch 4.1.2を公開。MCPサーバー経由でGranite以外のモデルも確認質問やファクトチェックを任せられる",
+          "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google.org、AIが生成した仮説を実験で検証する研究ファンドを新設。MITなど9団体に資金と計算資源を提供",
+          "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、2026年の選挙で妨害などを試みた約1万アカウントを停止。米国・ブラジルでは選挙インフラの侵害なし",
+          "link": "https://openai.com/index/global-post-election-report",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、LiteRTにNVIDIA・Apple・Intel向けの新backend。Gemma 4を最大1.6倍速く実行できる",
+          "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic、Claudeが見つけた生物学の発見候補を「Claude Conjectures」として公開。検証に最大1億ドルを助成",
+          "link": "https://www.anthropic.com/conjectures",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Hugging Face、第三者AI評価の72組織を分析。未公開モデルへのアクセスは31組織中25組織が米英に集中し、学術機関はゼロ",
+          "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google DeepMind、オフラインでも動く医療向け埋め込みモデルEmbeddingGemma for Biomedicineを公開",
+          "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Hugging Face、SmolSwarm-9Bを公開。協調を学んだ4エージェントで元モデル16エージェント超の精度、出力トークン4.8分の1",
+          "link": "https://huggingface.co/blog/smolswarm",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "CodeRabbit、エージェントの速度でシップするには検証ループで信頼の拠り所を人間からエンジニアリングシステムへ移すべきと提言",
+          "link": "https://www.coderabbit.ai/ja/blog/engineering-for-autonomous-shipping",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "a16z、スタートアップ最優先の Stripe が OpenRouter などを買収し、決済から AI とエージェントの経済インフラへ広がると分析",
+          "link": "https://a16z.com/stripe-the-apis-of-the-future/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Salesforce Agentforce初の意思決定モデルKoa Decisions (Preview)、Decision Indexで81を記録し首位",
+          "link": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google DeepMind、2026年に映画・音楽・美術館で作家と共同制作した教訓を総括。Google Flowを複数人で使える制作スタジオとして開発中",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261217T153430Z",
       "title": "Morning AI(2026年12月18日 0:34)",
@@ -1404,133 +1531,6 @@
         {
           "title": "OpenAI、脆弱性「NemesIIS」でCodexを使い影響範囲の特定と一時的な防御策を検証。重大な脆弱性への協調対応を拡大",
           "link": "https://openai.com/index/vulnerability-response-with-ai",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261208T210548Z",
-      "title": "Morning AI(2026年12月9日 6:05)",
-      "date": "2026-12-08T21:05:48.693535+00:00",
-      "items": [
-        {
-          "title": "科学論文・特許検索向けの埋め込みモデル群SPECTER3が4モデルで公開。評価用のSPECTER-BenchでSPECTER2を上回った",
-          "link": "https://huggingface.co/blog/allenai/specter3",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropic、Claude Approvalsで変更の96%を人間1人以下のレビューでマージ。revert率は約3分の2減少",
-          "link": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "トロント大学の博士課程学生がClaude Fable 5.2で公開アーカイブを探索し、5時間弱で直径700〜900kmの準惑星候補を発見",
-          "link": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Perplexity、ソフトウェア開発全般をCodexで進め、Daybreakで複数システムをまたぐセキュリティ問題を発見",
-          "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Cloudflare、本文は渡さずページの存在や変更を検索・AIサービスに共有する機能を2027年1月15日から全プランで既定で有効化",
-          "link": "https://blog.cloudflare.com/ai-discovery/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropic、エージェントに追跡可能な識別情報と範囲を絞った権限を与えるオープン標準WAGに対応。Claude Tagなどでベータ提供",
-          "link": "https://claude.com/resources/articles/workload-authorization-grant",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、MedGemma 2 E4BをGoogle AI Edgeでオンデバイス対応。スマホやPCで100%オフライン実行できる",
-          "link": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "GoogleがNano Banana 3を発表。画像を背景・物体・テキストのレイヤーに分け、ほかを崩さず一部だけ編集できる",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google DeepMind、画像モデル Nano Banana 3 を公開。Gemini でオブジェクト単位の編集や透過背景に対応",
-          "link": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google Flow に Nano Banana 3 と新しい画像エディタが登場。参照画像は最大14枚、最大8Kまでアップスケールできる",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Claude、Intuitと提携しQuickBooksの総勘定元帳を読み書きできるプラグイン公開。AI経由の元帳操作はIntuit初",
-          "link": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "a16z、VCのメガファンド化は創業者の選好に市場が応えた結果と主張。大手VCは資金だけでなく「パワー」を提供",
-          "link": "https://a16z.com/the-venture-barbell-is-a-founder-preference/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "claude.dev、Claude の邪魔になるハーネスのアンチパターンを解説。harness-audit 等の監査コマンドも提供",
-          "link": "https://claude.dev/blog/unhobbling-agent-harnesses/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google DeepMind、画像モデル「Nano Banana 3」を発表。画像内の物体を個別に分離し、シーンの他の部分を変えずに編集できる",
-          "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "BoxがBox AIでMuse Ember 1.1を提供開始。自社評価で定量業務の成績が前版を上回り、消費財は90.0%に",
-          "link": "https://blog.box.com/muse-ember-11-real-enterprise-work",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、TPU v7xでSplash Attentionをカーネルなしの標準JAXで実装し、カスタムカーネル比1.10x高速化した",
-          "link": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "投資会社MillenniumがOpenAIと複数年契約を締結、ChatGPTとCodex、OpenAIの専門家支援の利用を拡大",
-          "link": "https://openai.com/index/millennium-expands-openai-access",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "AnthropicのFDEチーム、エージェントを本番運用に移す5フェーズ・13ステップの手法を公開。遅れの主因は承認など周辺作業",
-          "link": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Artificial Analysis、ブラウザ上のOffice操作ベンチマークで上位モデルが98%に到達。失点の大半は画面の読み間違い",
-          "link": "https://artificialanalysis.ai/articles/ai-agents-office-work-browser",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Hugging Face が12月9日に SSH ホスト鍵を耐量子鍵入りの新セットへ交換。SSH 利用者は known_hosts の更新が必要",
-          "link": "https://huggingface.co/blog/ssh-post-quantum",
           "label": null,
           "extra": []
         }
