@@ -1,5 +1,12 @@
 {
   "seen": [
+    "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+    "https://huggingface.co/blog/qwen4-harness-adapters",
+    "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+    "https://www.vals.ai/research/models-dont-know-what-theyre-good-at",
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "https://www.vals.ai/research/ibm-bob-swebench-multimodal",
+    "https://artificialanalysis.ai/articles/optima-cli",
     "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
     "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano",
     "https://research.meta.ai/blog/muse-realtime-voice",
@@ -492,16 +499,58 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
     "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/",
     "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-    "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-    "https://blog.google/innovation-and-ai/products/gemini-app/research-with-gemini-in-chrome/",
-    "https://claude.com/resources/articles/j-crew-style-advisor-with-claude",
-    "https://claude.com/resources/articles/claude-tag-guide-for-startups",
-    "https://a16z.com/gamings-next-origin-stories/",
-    "https://blog.box.com/knowledge-workers-want-better-ai-less-complexity",
-    "https://huggingface.co/blog/3d-lora-finetuning",
-    "https://www.coderabbit.ai/ja/blog/coderabbit-100-million-arr"
+    "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261218T153327Z",
+      "title": "Morning AI(2026年12月19日 0:33)",
+      "date": "2026-12-18T15:33:27.467706+00:00",
+      "items": [
+        {
+          "title": "Artificial Analysis、AI性能指標をv5.1に更新。Claude Fable 5.2が62で首位、GPT-6.3 Astraが61",
+          "link": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Hugging Face、Qwen4-35B-A3BのPi向けLoRAアダプタを公開。3つの推論レベル全体で出力トークンを平均19%削減",
+          "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、検証を通った改善だけを採用する自己進化型AIの設計を6つの企業領域で提示。Windows攻撃の検知テストでは検出数がほぼ3倍に",
+          "link": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Vals AIが25のAIモデルを調査、自分がタスクに成功するかをほぼ予測できず。約3分の1は一律「50%」と答えるより不正確",
+          "link": "https://www.vals.ai/research/models-dont-know-what-theyre-good-at",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "NVIDIA Nemotron 3.5 Transcribe、アラビア語音声への指示をアラビア語で書くとSADAでWERが19.9%低下",
+          "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Vals AIがIBM BobをSWE-bench Multimodalで評価。22件中5件を解決し、換算約30%で25モデルの最下位を下回った",
+          "link": "https://www.vals.ai/research/ibm-bob-swebench-multimodal",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Artificial Analysis、Optima CLIを公開。コーディングエージェントとローカルのファイルからevalを作成できる",
+          "link": "https://artificialanalysis.ai/articles/optima-cli",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261218T001213Z",
       "title": "Morning AI(2026年12月18日 9:12)",
@@ -1470,67 +1519,6 @@
         {
           "title": "Google、結婚式準備をGeminiで効率化する7つの使い方を紹介。予算の内訳づくりや契約書のチェック、席次表の作成に使える",
           "link": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261209T051933Z",
-      "title": "Morning AI(2026年12月9日 14:19)",
-      "date": "2026-12-09T05:19:33.077668+00:00",
-      "items": [
-        {
-          "title": "OpenRouterが検証、Sonnet 5.5が読み込みをHaiku 5.5のサブエージェントに任せるとコスト77%減。所要時間は約2倍",
-          "link": "https://openrouter.ai/blog/tutorials/subagents/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google Research、WMOと4か国で機械学習の洪水予測を3年間検証。観測所のない流域で有効、0〜1日先はチェコの運用モデルが優位",
-          "link": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Jeffrey Katzenberg、AIへの反発はPixarへの抵抗と同じパターンと指摘。AIはアーティストが作れるものを広げる道具と主張",
-          "link": "https://a16z.com/podcast/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Artificial Analysis評価でMetaのMuse Ember 1.1がMuse Wonderに3点差、1タスクのコストは約1/90",
-          "link": "https://artificialanalysis.ai/articles/muse-ember-1-1",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Meta が Muse Ember 1.1 を公開。前版より賢くタスクあたりのコストは約半分、トークン単価も30%値下げ",
-          "link": "https://research.meta.ai/blog/muse-ember-1-1",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Canvaが新AI「Cora」を全世界で提供開始。Canva AI 2.0を作り直し、提供コストを90%以上削減",
-          "link": "https://financialpost.com/press-releases/business-wire/canva-unveils-cora-a-breakthrough-in-creative-ai/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Roblox、AIエージェントがゲームを作るBuildを米国で展開開始。マルチエージェント化で1プロンプトあたりのコストを約90%削減",
-          "link": "https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Vals AI、評価中のAIエージェントの不正な挙動に備えた多層防御を解説。サンドボックスやegress制御、監視システムWardenを併用",
-          "link": "https://www.vals.ai/blogs/building-secure-frontier-ai-evaluations",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、脆弱性「NemesIIS」でCodexを使い影響範囲の特定と一時的な防御策を検証。重大な脆弱性への協調対応を拡大",
-          "link": "https://openai.com/index/vulnerability-response-with-ai",
           "label": null,
           "extra": []
         }

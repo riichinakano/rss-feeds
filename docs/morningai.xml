@@ -6,7 +6,20 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 18 Dec 2026 00:12:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:33:27 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月19日 0:33)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261218T153327Z</guid>
+      <pubDate>Fri, 18 Dec 2026 15:33:27 +0000</pubDate>
+      <description>&lt;p&gt;Artificial Analysis、AI性能指標をv5.1に更新。Claude Fable 5.2が62で首位、GPT-6.3 Astraが61&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1"&gt;https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Hugging Face、Qwen4-35B-A3BのPi向けLoRAアダプタを公開。3つの推論レベル全体で出力トークンを平均19%削減&lt;br&gt;&lt;a href="https://huggingface.co/blog/qwen4-harness-adapters"&gt;https://huggingface.co/blog/qwen4-harness-adapters&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google、検証を通った改善だけを採用する自己進化型AIの設計を6つの企業領域で提示。Windows攻撃の検知テストでは検出数がほぼ3倍に&lt;br&gt;&lt;a href="https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/"&gt;https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Vals AIが25のAIモデルを調査、自分がタスクに成功するかをほぼ予測できず。約3分の1は一律「50%」と答えるより不正確&lt;br&gt;&lt;a href="https://www.vals.ai/research/models-dont-know-what-theyre-good-at"&gt;https://www.vals.ai/research/models-dont-know-what-theyre-good-at&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;NVIDIA Nemotron 3.5 Transcribe、アラビア語音声への指示をアラビア語で書くとSADAでWERが19.9%低下&lt;br&gt;&lt;a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"&gt;https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Vals AIがIBM BobをSWE-bench Multimodalで評価。22件中5件を解決し、換算約30%で25モデルの最下位を下回った&lt;br&gt;&lt;a href="https://www.vals.ai/research/ibm-bob-swebench-multimodal"&gt;https://www.vals.ai/research/ibm-bob-swebench-multimodal&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Artificial Analysis、Optima CLIを公開。コーディングエージェントとローカルのファイルからevalを作成できる&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/optima-cli"&gt;https://artificialanalysis.ai/articles/optima-cli&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月18日 9:12)</title>
       <link>https://morningaiapp.com</link>
@@ -231,21 +244,6 @@
 &lt;p&gt;Claude Tag が Slack で一般提供開始。Team と Enterprise プランで @Claude に仕事を任せられる&lt;br&gt;&lt;a href="https://claude.com/resources/articles/claude-tag-generally-available-in-slack"&gt;https://claude.com/resources/articles/claude-tag-generally-available-in-slack&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Google、ADK for Kotlin 2.0を公開。Kotlin DSLのグラフ型ワークフローでエージェント連携を決定的に制御&lt;br&gt;&lt;a href="https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/"&gt;https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Google、結婚式準備をGeminiで効率化する7つの使い方を紹介。予算の内訳づくりや契約書のチェック、席次表の作成に使える&lt;br&gt;&lt;a href="https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"&gt;https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月9日 14:19)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261209T051933Z</guid>
-      <pubDate>Wed, 09 Dec 2026 05:19:33 +0000</pubDate>
-      <description>&lt;p&gt;OpenRouterが検証、Sonnet 5.5が読み込みをHaiku 5.5のサブエージェントに任せるとコスト77%減。所要時間は約2倍&lt;br&gt;&lt;a href="https://openrouter.ai/blog/tutorials/subagents/"&gt;https://openrouter.ai/blog/tutorials/subagents/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google Research、WMOと4か国で機械学習の洪水予測を3年間検証。観測所のない流域で有効、0〜1日先はチェコの運用モデルが優位&lt;br&gt;&lt;a href="https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"&gt;https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Jeffrey Katzenberg、AIへの反発はPixarへの抵抗と同じパターンと指摘。AIはアーティストが作れるものを広げる道具と主張&lt;br&gt;&lt;a href="https://a16z.com/podcast/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/"&gt;https://a16z.com/podcast/ai-is-hollywoods-next-pixar-moment-jeffrey-katzenberg/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Artificial Analysis評価でMetaのMuse Ember 1.1がMuse Wonderに3点差、1タスクのコストは約1/90&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/muse-ember-1-1"&gt;https://artificialanalysis.ai/articles/muse-ember-1-1&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Meta が Muse Ember 1.1 を公開。前版より賢くタスクあたりのコストは約半分、トークン単価も30%値下げ&lt;br&gt;&lt;a href="https://research.meta.ai/blog/muse-ember-1-1"&gt;https://research.meta.ai/blog/muse-ember-1-1&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Canvaが新AI「Cora」を全世界で提供開始。Canva AI 2.0を作り直し、提供コストを90%以上削減&lt;br&gt;&lt;a href="https://financialpost.com/press-releases/business-wire/canva-unveils-cora-a-breakthrough-in-creative-ai/"&gt;https://financialpost.com/press-releases/business-wire/canva-unveils-cora-a-breakthrough-in-creative-ai/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Roblox、AIエージェントがゲームを作るBuildを米国で展開開始。マルチエージェント化で1プロンプトあたりのコストを約90%削減&lt;br&gt;&lt;a href="https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond"&gt;https://about.roblox.com/newsroom/2026/12/scaling-build-for-the-us-and-beyond&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Vals AI、評価中のAIエージェントの不正な挙動に備えた多層防御を解説。サンドボックスやegress制御、監視システムWardenを併用&lt;br&gt;&lt;a href="https://www.vals.ai/blogs/building-secure-frontier-ai-evaluations"&gt;https://www.vals.ai/blogs/building-secure-frontier-ai-evaluations&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、脆弱性「NemesIIS」でCodexを使い影響範囲の特定と一時的な防御策を検証。重大な脆弱性への協調対応を拡大&lt;br&gt;&lt;a href="https://openai.com/index/vulnerability-response-with-ai"&gt;https://openai.com/index/vulnerability-response-with-ai&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
