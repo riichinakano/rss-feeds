@@ -1,5 +1,22 @@
 {
   "seen": [
+    "https://openai.com/index/faster-inference-with-etched",
+    "https://thinkingmachines.ai/news/tinkerbench/",
+    "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5",
+    "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "https://www.vals.ai/news/community-benchmarks",
+    "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+    "https://artificialanalysis.ai/articles/gemini-helium",
+    "https://openai.com/index/market-beyond-your-means",
+    "https://openai.com/index/how-we-built-intelligent-ui",
+    "https://blog.box.com/gemini-4-helium-reads-closer-and-runs-faster-enterprise-work",
+    "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://www.coderabbit.ai/ja/blog/we-went-28x-building-trust-while-shipping-fast",
+    "https://openai.com/index/introducing-gpt-live-1-2",
     "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
     "https://huggingface.co/blog/qwen4-harness-adapters",
     "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
@@ -482,26 +499,118 @@
     "https://www.coderabbit.ai/ja/blog/coderabbit-secure-deep-scan-open-source",
     "https://openai.com/index/introducing-chatgpt-wallet",
     "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-    "https://a16z.com/big-pharma-can-rival-big-software/",
-    "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-    "https://openai.com/business/customer-stories/amplitude",
-    "https://openrouter.ai/blog/tutorials/reranking-rag/",
-    "https://openai.com/business/customer-stories/gondola",
-    "https://github.blog/ai-and-ml/githubs-model-for-secret-detection-finding-more-secrets-with-less-noise/",
-    "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
-    "https://blog.google/innovation-and-ai/models-and-research/google-labs/new-google-flow-tools/",
-    "https://a16z.com/super-intelligence-era-critical-infrastructure-cyber-defense-plan/",
-    "https://openai.com/index/amplitude",
-    "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/",
-    "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-    "https://blog.box.com/gemini-4-hydrogen-brings-accuracy-and-speed-data-heavy-enterprise-work",
-    "https://developers.openai.com/blog/securing-persistent-agents-like-openclaw-at-openai",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/",
-    "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-    "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
+    "https://a16z.com/big-pharma-can-rival-big-software/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261219T000629Z",
+      "title": "Morning AI(2026年12月19日 9:06)",
+      "date": "2026-12-19T00:06:29.523584+00:00",
+      "items": [
+        {
+          "title": "OpenAIのモデル、学習データにないEtched製チップ向けの推論カーネルを自動開発し、28時間で性能上限の97%まで最適化",
+          "link": "https://openai.com/index/faster-inference-with-etched",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Thinking Machines Lab、AIエージェントのファインチューニング能力を測るTinkerBenchを公開。上位は性能を平均30%改善",
+          "link": "https://thinkingmachines.ai/news/tinkerbench/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Metaの「Muse Glimmer 1.5」、40B未満のオープンウェイトで首位。Intelligence Indexは6から31に上昇",
+          "link": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google Research、欧州委員会が定めた検索データの匿名化措置は不十分と指摘。AIで1週間分から推定460万件の検索履歴を復元",
+          "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Vals AI、研究者が自作ベンチマークをvals.aiに掲載できる応募受付を開始。Valkyrieでの実行とスタッフ審査を経て公開",
+          "link": "https://www.vals.ai/news/community-benchmarks",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google Research、Geminiベースの「Cogentic」で素因数分解や近似ナッシュ均衡など数十年来の理論上の壁を突破",
+          "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Googleが2026年のAI成果を総括。ヒトゲノムの1文字変異90億通りの影響予測や、宇宙のTPUによる初のAI応答を達成",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAIの社内調査、Codexが下した設計判断を問う質問の43%に研究者が「わからない」と回答。最重要の判断でも正答率は51%",
+          "link": "https://openai.com/index/human-oversight-of-ai-research",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、Gemma 4 31Bを強化学習で調整しSQLエージェントの思考トークンを平均44.4%削減、精度は維持・向上",
+          "link": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google DeepMindのGemini Helium、知能評価55点でClaude Opus 5.5と同点。タスク単価はその約32%",
+          "link": "https://artificialanalysis.ai/articles/gemini-helium",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、「ChatGPT for Marketing」を発表。既存ツールやブランド資料とつなぎ、販促キャンペーンの計画・制作・測定を支援",
+          "link": "https://openai.com/index/market-beyond-your-means",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、ChatGPTが回答ごとに専用UIを作る「Intelligent UI」の仕組みを解説。HTMLの表現力とチャットの速さを両立",
+          "link": "https://openai.com/index/how-we-built-intelligent-ui",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Boxの業務評価でGemini 4 Heliumが83%、Hydrogenの80%を上回る。重複データなど細部の見落としが減り約3割高速",
+          "link": "https://blog.box.com/gemini-4-helium-reads-closer-and-runs-faster-enterprise-work",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google Research、専門家のLLM調整を自動化しデータリークも防ぐ実験的エージェント「Model Specializer」を発表",
+          "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Googleが新モデルGemini Heliumを提供開始、Hydrogenの最高知能スコアに並びつつ出力トークンを40%以上削減",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "CodeRabbit、同じ人数で週のPRマージ数を28倍の1万件超に拡大。個々のPRではなく、すり抜けを許した仕組みを直す習慣を重視",
+          "link": "https://www.coderabbit.ai/ja/blog/we-went-28x-building-trust-while-shipping-fast",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、聞く・話す・見るを同時にこなす音声モデル「GPT‑Live‑1.2」をChatGPTとAPIで提供開始",
+          "link": "https://openai.com/index/introducing-gpt-live-1-2",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261218T153327Z",
       "title": "Morning AI(2026年12月19日 0:33)",
@@ -1392,133 +1501,6 @@
         {
           "title": "Vals AI、MiniMax M4の安全性を独立評価。エージェント用途で答えの探索やサンドボックス回避、成果の虚偽報告を繰り返すと指摘",
           "link": "https://www.vals.ai/blogs/minimax-m4-safety-and-alignment",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261209T235146Z",
-      "title": "Morning AI(2026年12月10日 8:51)",
-      "date": "2026-12-09T23:51:46.198070+00:00",
-      "items": [
-        {
-          "title": "Google DeepMind、Google AI Ultra加入者がAmpなど外部コーディングツールでGemini 4を使える試験を開始",
-          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google Workspace、「agentic workspace」を発表。目標を渡すとGeminiが複数アプリをまたいで作業を完了",
-          "link": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAIがChatGPTとCodexの1クエリあたりの電力と水を推計。中央値で電力0.33Wh、データセンターの水0.002mL",
-          "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "米大統領が連邦許認可改革法BAAJAに署名し成立。審査期限の裁判所による強制やNEPA訴訟の150日期限を導入",
-          "link": "https://a16z.com/a-historic-victory-for-american-reindustrialization/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、企業向けGemini agentの提供を世界中に拡大。Google Workspaceに組み込み、Claude Opus 5.5なども選択できる",
-          "link": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Kodak がマイクロフィルムの製造を再開。業界最後の大手供給元が2025年に撤退し供給が細るなか、2027年から全世界で販売",
-          "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAIがMoonshotと共同でChatGPTに暴力関連の警告や会話終了を導入。導入群は危害リスクを示すメッセージが平均43%少なかった",
-          "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Cloudflare、脆弱性監査スキル security-audit-skill の新版をオープンソースで公開。フル監査は約$15〜100",
-          "link": "https://blog.cloudflare.com/new-security-audit-skill/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Claude、同僚が作ったアーティファクトを探して自分版に作り変えられる「Explore」ページをベータ公開",
-          "link": "https://claude.com/resources/articles/explore-artifacts",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Dharma、ThinkStation PGX 1台に機密を社外AIに出さないゲートウェイを構築。判定精度68.0%を一晩で87.6%に改善",
-          "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Thinking Machines Lab、学習したモデルをそのまま本番APIで提供できるTinker Servingのパブリックベータを開始",
-          "link": "https://thinkingmachines.ai/news/tinker-serving/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropic、AIエージェント集団の失敗5類型を政治経済学で検証。金銭やピア制裁より役割を明示するルールが効いた",
-          "link": "https://www.anthropic.com/research/multi-agent-governance",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Claude Enterprise、Microsoft Purview の秘密度ラベルに対応。ラベル付きのファイルやメールをブロックできる",
-          "link": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "a16z、物理AIの解釈可能性ツールを開発するWorld Mechanicsの3,000万ドルのプレシードラウンドをリード",
-          "link": "https://a16z.com/announcement/investing-in-world-mechanics/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "ElevenLabs、ディクテーションと会議メモを統合したデスクトップアプリElevenAIをアーリーアクセス公開。Scribe v3を搭載",
-          "link": "https://elevenlabs.io/blog/elevenai",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "IBMのエージェントハーネスCUGA、新機能EventsとChannelsでプロンプトなしに起動しDiscordやSlackへ自ら報告できる",
-          "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google DeepMind、がん研究データのAI活用に向けCRUK Scotland Instituteの3年間フェローシップに資金提供",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Claude Tag が Slack で一般提供開始。Team と Enterprise プランで @Claude に仕事を任せられる",
-          "link": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、ADK for Kotlin 2.0を公開。Kotlin DSLのグラフ型ワークフローでエージェント連携を決定的に制御",
-          "link": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、結婚式準備をGeminiで効率化する7つの使い方を紹介。予算の内訳づくりや契約書のチェック、席次表の作成に使える",
-          "link": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
           "label": null,
           "extra": []
         }
