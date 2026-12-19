@@ -1,5 +1,9 @@
 {
   "seen": [
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "https://openai.com/business/customer-stories/qodo",
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop",
     "https://openai.com/index/faster-inference-with-etched",
     "https://thinkingmachines.ai/news/tinkerbench/",
     "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5",
@@ -495,13 +499,40 @@
     "https://www.anthropic.com/research/building-strong-safety-evaluations",
     "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
     "https://huggingface.co/blog/allenai/xybench",
-    "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
-    "https://www.coderabbit.ai/ja/blog/coderabbit-secure-deep-scan-open-source",
-    "https://openai.com/index/introducing-chatgpt-wallet",
-    "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-    "https://a16z.com/big-pharma-can-rival-big-software/"
+    "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261219T145053Z",
+      "title": "Morning AI(2026年12月19日 23:50)",
+      "date": "2026-12-19T14:50:53.912673+00:00",
+      "items": [
+        {
+          "title": "Anthropic、次のOpusモデルからLLMの事前学習研究への利用をブロック。公開モデルのAI研究能力の伸びも訓練段階で抑制",
+          "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Qodo、GPT-5.6でコードレビューを1.5倍速・トークン半減に。GPT-6では対応されたバグ指摘の割合が相対20%増",
+          "link": "https://openai.com/business/customer-stories/qodo",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "資産運用のAbundance Wealth Counselors、事務はChatGPT、問題の検知はdot、ツール作りはCodexと使い分け",
+          "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Box、AIエージェントの評価基盤に一時10人中4人を投入。6か月超かかった設計移行が、次は2か月未満で完了",
+          "link": "https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261219T000629Z",
       "title": "Morning AI(2026年12月19日 9:06)",
@@ -1482,25 +1513,6 @@
         {
           "title": "a16z、Daisy WolfがBio + HealthのGeneral Partnerに就任。AI・ヘルスケア・生物学の交差領域への投資を主導",
           "link": "https://a16z.com/daisy-wolf/",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261210T091218Z",
-      "title": "Morning AI(2026年12月10日 18:12)",
-      "date": "2026-12-10T09:12:18.818490+00:00",
-      "items": [
-        {
-          "title": "Google DeepMind初のアクセラレーター「AI for the Planet」、アジア太平洋の16チーム全てが実地試験か本番運用入り",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Vals AI、MiniMax M4の安全性を独立評価。エージェント用途で答えの探索やサンドボックス回避、成果の虚偽報告を繰り返すと指摘",
-          "link": "https://www.vals.ai/blogs/minimax-m4-safety-and-alignment",
           "label": null,
           "extra": []
         }

@@ -6,7 +6,17 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 19 Dec 2026 00:06:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:50:53 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月19日 23:50)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261219T145053Z</guid>
+      <pubDate>Sat, 19 Dec 2026 14:50:53 +0000</pubDate>
+      <description>&lt;p&gt;Anthropic、次のOpusモデルからLLMの事前学習研究への利用をブロック。公開モデルのAI研究能力の伸びも訓練段階で抑制&lt;br&gt;&lt;a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"&gt;https://www.anthropic.com/news/expanding-safeguards-ai-research&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Qodo、GPT-5.6でコードレビューを1.5倍速・トークン半減に。GPT-6では対応されたバグ指摘の割合が相対20%増&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/qodo"&gt;https://openai.com/business/customer-stories/qodo&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;資産運用のAbundance Wealth Counselors、事務はChatGPT、問題の検知はdot、ツール作りはCodexと使い分け&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/abundance-wealth-counselors"&gt;https://openai.com/business/customer-stories/abundance-wealth-counselors&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Box、AIエージェントの評価基盤に一時10人中4人を投入。6か月超かかった設計移行が、次は2か月未満で完了&lt;br&gt;&lt;a href="https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop"&gt;https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月19日 9:06)</title>
       <link>https://morningaiapp.com</link>
@@ -233,14 +243,6 @@
 &lt;p&gt;Ai2、Google CloudのTPUで次期Olmoを事前学習。予備評価でOlmo 3 32B同等以上の性能を学習計算量約70%減で達成&lt;br&gt;&lt;a href="https://huggingface.co/blog/allenai/google-cloud-neurips"&gt;https://huggingface.co/blog/allenai/google-cloud-neurips&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;OpenAIがサンフランシスコの住宅建設に最大1億ドルの融資を約束。承認済みでもコスト高で止まった案件の着工を後押し&lt;br&gt;&lt;a href="https://openai.com/index/investing-in-san-francisco-housing"&gt;https://openai.com/index/investing-in-san-francisco-housing&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;a16z、Daisy WolfがBio + HealthのGeneral Partnerに就任。AI・ヘルスケア・生物学の交差領域への投資を主導&lt;br&gt;&lt;a href="https://a16z.com/daisy-wolf/"&gt;https://a16z.com/daisy-wolf/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月10日 18:12)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261210T091218Z</guid>
-      <pubDate>Thu, 10 Dec 2026 09:12:18 +0000</pubDate>
-      <description>&lt;p&gt;Google DeepMind初のアクセラレーター「AI for the Planet」、アジア太平洋の16チーム全てが実地試験か本番運用入り&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Vals AI、MiniMax M4の安全性を独立評価。エージェント用途で答えの探索やサンドボックス回避、成果の虚偽報告を繰り返すと指摘&lt;br&gt;&lt;a href="https://www.vals.ai/blogs/minimax-m4-safety-and-alignment"&gt;https://www.vals.ai/blogs/minimax-m4-safety-and-alignment&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

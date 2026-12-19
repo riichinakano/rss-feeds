@@ -1,5 +1,8 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/12693",
+    "https://www.artagenda.jp/exhibition/detail/11865",
+    "https://www.artagenda.jp/exhibition/detail/12863",
     "https://www.artagenda.jp/exhibition/detail/11743",
     "https://www.artagenda.jp/exhibition/detail/12921",
     "https://www.artagenda.jp/exhibition/detail/12983",
@@ -37,7 +40,6 @@
     "https://www.artagenda.jp/exhibition/detail/7589",
     "https://www.artagenda.jp/exhibition/detail/12945",
     "https://www.artagenda.jp/exhibition/detail/12355",
-    "https://www.artagenda.jp/exhibition/detail/11865",
     "https://www.artagenda.jp/exhibition/detail/12621",
     "https://www.artagenda.jp/exhibition/detail/13133",
     "https://www.artagenda.jp/exhibition/detail/11813",
@@ -322,7 +324,6 @@
     "https://www.artagenda.jp/exhibition/detail/11917",
     "https://www.artagenda.jp/exhibition/detail/12658",
     "https://www.artagenda.jp/exhibition/detail/12548",
-    "https://www.artagenda.jp/exhibition/detail/12863",
     "https://www.artagenda.jp/exhibition/detail/12864",
     "https://www.artagenda.jp/exhibition/detail/12865",
     "https://www.artagenda.jp/exhibition/detail/12901",
@@ -498,10 +499,24 @@
     "https://www.artagenda.jp/exhibition/detail/4734",
     "https://www.artagenda.jp/exhibition/detail/3960",
     "https://www.artagenda.jp/exhibition/detail/4402",
-    "https://www.artagenda.jp/exhibition/detail/11864",
-    "https://www.artagenda.jp/exhibition/detail/12722"
+    "https://www.artagenda.jp/exhibition/detail/11864"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261219T145310Z",
+      "title": "アートアジェンダ 展覧会(2026年12月19日 23:53)",
+      "date": "2026-12-19T14:53:10.675824+00:00",
+      "items": [
+        {
+          "title": "歌川豊国と歌川派の浮世絵展 国貞も国芳も、はじまりは豊国",
+          "link": "https://www.artagenda.jp/exhibition/detail/12693",
+          "label": "2027/2/20〜2027/4/4",
+          "extra": [
+            "群馬県立近代美術館｜群馬県"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261218T153607Z",
       "title": "アートアジェンダ 展覧会(2026年12月19日 0:36)",
@@ -1029,37 +1044,6 @@
           "label": "2027/3/4〜2027/8/2",
           "extra": [
             "山王美術館｜大阪府"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261208T070101Z",
-      "title": "アートアジェンダ 展覧会(2026年12月8日 16:01)",
-      "date": "2026-12-08T07:01:01.886062+00:00",
-      "items": [
-        {
-          "title": "カンボジアの染織 描かれた祈り",
-          "link": "https://www.artagenda.jp/exhibition/detail/13148",
-          "label": "12/2〜2027/2/7",
-          "extra": [
-            "福岡市美術館｜福岡県"
-          ]
-        },
-        {
-          "title": "企画展「SUMI－美と知の結晶―」",
-          "link": "https://www.artagenda.jp/exhibition/detail/12188",
-          "label": "2027/1/30〜2027/3/28",
-          "extra": [
-            "林原美術館｜岡山県"
-          ]
-        },
-        {
-          "title": "皇居三の丸尚蔵館グランドオープン記念特別展 「国宝 動植綵絵 いろどりの世界」",
-          "link": "https://www.artagenda.jp/exhibition/detail/12514",
-          "label": "2027/2/4〜2027/3/14",
-          "extra": [
-            "皇居三の丸尚蔵館｜東京都"
           ]
         }
       ]
