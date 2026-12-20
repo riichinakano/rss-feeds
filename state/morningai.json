@@ -1,5 +1,7 @@
 {
   "seen": [
+    "https://github.com/anthropics/rattle",
+    "https://muse.ai/blog/muse-interests-connector",
     "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "https://openai.com/business/customer-stories/qodo",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors",
@@ -497,11 +499,28 @@
     "https://blog.cloudflare.com/kitesurf-open-source/",
     "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
     "https://www.anthropic.com/research/building-strong-safety-evaluations",
-    "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-    "https://huggingface.co/blog/allenai/xybench",
-    "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/"
+    "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261220T150030Z",
+      "title": "Morning AI(2026年12月21日 0:00)",
+      "date": "2026-12-20T15:00:30.757864+00:00",
+      "items": [
+        {
+          "title": "Anthropic、実行ファイルのバイト列まで形式検証できるRust風言語「Rattle」を研究プレビューとして公開",
+          "link": "https://github.com/anthropics/rattle",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Meta、Museとの会話から興味を要約しInstagramやFacebookのおすすめや広告に反映する「Interests」を導入",
+          "link": "https://muse.ai/blog/muse-interests-connector",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261219T145053Z",
       "title": "Morning AI(2026年12月19日 23:50)",
@@ -1386,133 +1405,6 @@
         {
           "title": "Artificial Analysis、話者分離ランキングを公開。NVIDIA Nemotron 3.5 TranscribeがWDER 3.6%で首位",
           "link": "https://artificialanalysis.ai/articles/artificial-analysis-diarization-index",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261211T021623Z",
-      "title": "Morning AI(2026年12月11日 11:16)",
-      "date": "2026-12-11T02:16:23.208550+00:00",
-      "items": [
-        {
-          "title": "Anthropic、AI R&D自動化の破局的リスク評価を「低」から「不確実」に引き上げ。次期フロンティアモデルの事前学習を1月まで延期",
-          "link": "https://www.anthropic.com/news/risk-report-updates",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropicの研究者ら、対策なしならAIが2028年末までにほとんどの認知タスクで最高の人間を大きく上回る確率は五分五分超との見立て",
-          "link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropic、仕事エージェント「Claude Duet」を150か国以上のPro・Max・Ultra・Teamプランで正式提供",
-          "link": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "YouTube、米国で本の専用ページ youtube.com/books を公開。ジャンル別の棚やTBRリストへの保存機能を搭載",
-          "link": "https://blog.youtube/news-and-events/new-chapter-books-youtube/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAIのGPT‑6.2 Astra、cryo-EMデータから専用ソフトなしで分子構造を再構成。一部で専門家並みの分解能",
-          "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、豪州ユーザー向け追加プライバシー情報を公開。プロンプトや推定年齢をプログラムで執行措置や広告に使いうると明示",
-          "link": "https://openai.com/policies/au-privacy-information",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Artificial Analysis、カレンダー管理ベンチAA-CalendarBenchを公開。4モデルが84.6%で首位に並ぶ",
-          "link": "https://artificialanalysis.ai/articles/aa-calendarbench",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "NVIDIA、Nemotron 3と3.5の事前学習・事後学習に使った72個のデータセットをHugging Faceで公開",
-          "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "NVIDIA、オープンモデルの特化指針を解説。Nemotron 3.5 Super VLの最終学習は中央値約11時間・約3,000ドル",
-          "link": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "GoogleがGemini in Chromeのスキル機能を更新。参照ファイルの添付やチャットでの作成、保存済みスキルの自動適用に対応",
-          "link": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "ClaudeがMessages APIでasync toolsを一般提供。Claude Opus 4.8以降でツールの結果を待たずに作業を続けられる",
-          "link": "https://claude.com/resources/articles/async-tools",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropicが自社への要望を尋ねた調査で、世界全体の最多は「より安全なAI」、低所得国では「より良いアクセス」が最多",
-          "link": "https://institute.anthropic.com/your-thoughts-on-ai",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、Gemini Transcribe Live 1とGemini Transcribe 1を公開。文字起こし精度が前世代より向上",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、Gemini の連携アプリを累計70以上に拡大。GoDaddy や Calm など新たな連携先を本日から順次提供",
-          "link": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google DeepMind、雑音の多い電話音声に強い文字起こしモデルGemini Transcribe Live 1など2種を提供開始",
-          "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "AIアシスタントColor、Hugging FaceのS2Sフレームワークで音声処理を刷新。ターン判定の待ち時間を61%短縮",
-          "link": "https://huggingface.co/blog/color-speech",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "端末で動く約40MパラメータのTTS「Phonon」が日本語など10言語を追加し、計15言語に対応",
-          "link": "https://huggingface.co/blog/phonon-15-languages",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Ai2、Google CloudのTPUで次期Olmoを事前学習。予備評価でOlmo 3 32B同等以上の性能を学習計算量約70%減で達成",
-          "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAIがサンフランシスコの住宅建設に最大1億ドルの融資を約束。承認済みでもコスト高で止まった案件の着工を後押し",
-          "link": "https://openai.com/index/investing-in-san-francisco-housing",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "a16z、Daisy WolfがBio + HealthのGeneral Partnerに就任。AI・ヘルスケア・生物学の交差領域への投資を主導",
-          "link": "https://a16z.com/daisy-wolf/",
           "label": null,
           "extra": []
         }
