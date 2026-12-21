@@ -6,7 +6,23 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 20 Dec 2026 15:00:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:34:00 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月22日 3:34)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261221T183400Z</guid>
+      <pubDate>Mon, 21 Dec 2026 18:34:00 +0000</pubDate>
+      <description>&lt;p&gt;Vals AI、AIエージェント200体が言語モデルの重みを学習なしで手書きする実験。Wikipediaの予測で圧縮ソフトPPMdを上回る&lt;br&gt;&lt;a href="https://www.vals.ai/research/hand-built-language-model"&gt;https://www.vals.ai/research/hand-built-language-model&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropicが、AIモデルのアライメント訓練と評価に関する技術レポート2本を公開。効果が乏しく縮小した手法や評価の死角も説明&lt;br&gt;&lt;a href="https://www.anthropic.com/research/aligning-claude"&gt;https://www.anthropic.com/research/aligning-claude&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;NVIDIA Isaac SimがロボットMicroduckのAPIに対応、Jetson上のAIエージェントによる操作を実機なしで検証できる&lt;br&gt;&lt;a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"&gt;https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;CodeRabbit、低リスクPRを自動承認するAutomatic Approvalsの段階的な導入手順を解説。上限超えは人が承認&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/not-every-pull-request-needs-a-human"&gt;https://www.coderabbit.ai/ja/blog/not-every-pull-request-needs-a-human&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenRouter、プロバイダーのデータポリシー順守をおとりのリンクや認証情報で検証。ZDR以外も含む1,436エンドポイントが対象&lt;br&gt;&lt;a href="https://openrouter.ai/blog/announcements/provider-canary-testing/"&gt;https://openrouter.ai/blog/announcements/provider-canary-testing/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;AmazonがAIアシスタントInstinctと連携し、米国のiMessageとRCSの会話で商品を提案。アカウント連携なしで利用できる&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"&gt;https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Prime VideoとAmazon MGM Studios、制作から再生までAIを活用。NBA中継のリプレイやMGM作品60本超のHD化&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/entertainment/prime-video-amazon-mgm-studios-ai"&gt;https://www.aboutamazon.com/news/entertainment/prime-video-amazon-mgm-studios-ai&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI、先行提供モデルGPT‑Adaで2本のゲームを2週間で制作。編集可能な3D世界の構築で技術作業の多くを担う&lt;br&gt;&lt;a href="https://openai.com/index/next-generation-game-development"&gt;https://openai.com/index/next-generation-game-development&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;物理学者がOpenAIのGPT‑Adaで数十年来の難問を前進、M理論で最も単純な加速膨張宇宙モデルと標準模型の実時間シミュレーション法を構築&lt;br&gt;&lt;a href="https://openai.com/index/gpt-ada-physics"&gt;https://openai.com/index/gpt-ada-physics&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;OpenAI、企業と研究者に次の大きなAI能力の進歩へのアクセスを提供する新プログラム「OpenAI Voyager」を発表&lt;br&gt;&lt;a href="https://openai.com/index/voyager"&gt;https://openai.com/index/voyager&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月21日 0:00)</title>
       <link>https://morningaiapp.com</link>
@@ -217,14 +233,6 @@
 &lt;p&gt;Cloudflare、Rust製推論エンジンInfireを参照実装としてオープンソース化。新規モデルのデプロイに使う予定はなし&lt;br&gt;&lt;a href="https://blog.cloudflare.com/open-sourcing-infire/"&gt;https://blog.cloudflare.com/open-sourcing-infire/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Hugging Face、エージェントに事実だけを共有させると同じトークン予算の多数決を上回ると検証。全員が同じ手がかりを持つ場合も効果&lt;br&gt;&lt;a href="https://huggingface.co/blog/training-swarms-part-2"&gt;https://huggingface.co/blog/training-swarms-part-2&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Hugging Face、S3のデータを自社Bucketへ並列コピーする「hf-s3ream」を公開。1,017 TiBを5時間40分で転送&lt;br&gt;&lt;a href="https://huggingface.co/blog/hf-s3ream"&gt;https://huggingface.co/blog/hf-s3ream&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月11日 19:46)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261211T104636Z</guid>
-      <pubDate>Fri, 11 Dec 2026 10:46:36 +0000</pubDate>
-      <description>&lt;p&gt;Sakana AIが日立製作所とサイバーセキュリティ・ソブリンAIで戦略的アライアンス。フィジカルAIの社会インフラへの安全な実装が目的&lt;br&gt;&lt;a href="https://sakana.ai/hitachi-sakanaai/"&gt;https://sakana.ai/hitachi-sakanaai/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Artificial Analysis、話者分離ランキングを公開。NVIDIA Nemotron 3.5 TranscribeがWDER 3.6%で首位&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/artificial-analysis-diarization-index"&gt;https://artificialanalysis.ai/articles/artificial-analysis-diarization-index&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

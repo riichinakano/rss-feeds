@@ -1,5 +1,15 @@
 {
   "seen": [
+    "https://www.vals.ai/research/hand-built-language-model",
+    "https://www.anthropic.com/research/aligning-claude",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "https://www.coderabbit.ai/ja/blog/not-every-pull-request-needs-a-human",
+    "https://openrouter.ai/blog/announcements/provider-canary-testing/",
+    "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+    "https://www.aboutamazon.com/news/entertainment/prime-video-amazon-mgm-studios-ai",
+    "https://openai.com/index/next-generation-game-development",
+    "https://openai.com/index/gpt-ada-physics",
+    "https://openai.com/index/voyager",
     "https://github.com/anthropics/rattle",
     "https://muse.ai/blog/muse-interests-connector",
     "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -489,19 +499,76 @@
     "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
     "https://openai.com/index/the-kings-trust-and-openai",
     "https://openai.com/index/lvmh-media-division-partnership",
-    "https://sakana.ai/jfinbench/",
-    "https://dify.ai/blog/ai-agent-management-platform",
-    "https://openai.com/index/our-new-blog-for-science",
-    "https://openai.com/index/step-toward-defining-the-standard-model",
-    "https://openai.com/business/customer-stories/shield",
-    "https://openai.com/daybreak/defense-factory/",
-    "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
-    "https://blog.cloudflare.com/kitesurf-open-source/",
-    "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
-    "https://www.anthropic.com/research/building-strong-safety-evaluations",
-    "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place"
+    "https://sakana.ai/jfinbench/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261221T183400Z",
+      "title": "Morning AI(2026年12月22日 3:34)",
+      "date": "2026-12-21T18:34:00.654046+00:00",
+      "items": [
+        {
+          "title": "Vals AI、AIエージェント200体が言語モデルの重みを学習なしで手書きする実験。Wikipediaの予測で圧縮ソフトPPMdを上回る",
+          "link": "https://www.vals.ai/research/hand-built-language-model",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropicが、AIモデルのアライメント訓練と評価に関する技術レポート2本を公開。効果が乏しく縮小した手法や評価の死角も説明",
+          "link": "https://www.anthropic.com/research/aligning-claude",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "NVIDIA Isaac SimがロボットMicroduckのAPIに対応、Jetson上のAIエージェントによる操作を実機なしで検証できる",
+          "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "CodeRabbit、低リスクPRを自動承認するAutomatic Approvalsの段階的な導入手順を解説。上限超えは人が承認",
+          "link": "https://www.coderabbit.ai/ja/blog/not-every-pull-request-needs-a-human",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenRouter、プロバイダーのデータポリシー順守をおとりのリンクや認証情報で検証。ZDR以外も含む1,436エンドポイントが対象",
+          "link": "https://openrouter.ai/blog/announcements/provider-canary-testing/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AmazonがAIアシスタントInstinctと連携し、米国のiMessageとRCSの会話で商品を提案。アカウント連携なしで利用できる",
+          "link": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Prime VideoとAmazon MGM Studios、制作から再生までAIを活用。NBA中継のリプレイやMGM作品60本超のHD化",
+          "link": "https://www.aboutamazon.com/news/entertainment/prime-video-amazon-mgm-studios-ai",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、先行提供モデルGPT‑Adaで2本のゲームを2週間で制作。編集可能な3D世界の構築で技術作業の多くを担う",
+          "link": "https://openai.com/index/next-generation-game-development",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "物理学者がOpenAIのGPT‑Adaで数十年来の難問を前進、M理論で最も単純な加速膨張宇宙モデルと標準模型の実時間シミュレーション法を構築",
+          "link": "https://openai.com/index/gpt-ada-physics",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、企業と研究者に次の大きなAI能力の進歩へのアクセスを提供する新プログラム「OpenAI Voyager」を発表",
+          "link": "https://openai.com/index/voyager",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261220T150030Z",
       "title": "Morning AI(2026年12月21日 0:00)",
@@ -1386,25 +1453,6 @@
         {
           "title": "Hugging Face、S3のデータを自社Bucketへ並列コピーする「hf-s3ream」を公開。1,017 TiBを5時間40分で転送",
           "link": "https://huggingface.co/blog/hf-s3ream",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261211T104636Z",
-      "title": "Morning AI(2026年12月11日 19:46)",
-      "date": "2026-12-11T10:46:36.092320+00:00",
-      "items": [
-        {
-          "title": "Sakana AIが日立製作所とサイバーセキュリティ・ソブリンAIで戦略的アライアンス。フィジカルAIの社会インフラへの安全な実装が目的",
-          "link": "https://sakana.ai/hitachi-sakanaai/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Artificial Analysis、話者分離ランキングを公開。NVIDIA Nemotron 3.5 TranscribeがWDER 3.6%で首位",
-          "link": "https://artificialanalysis.ai/articles/artificial-analysis-diarization-index",
           "label": null,
           "extra": []
         }

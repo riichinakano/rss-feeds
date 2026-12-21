@@ -1,5 +1,10 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/12040",
+    "https://www.artagenda.jp/exhibition/detail/12038",
+    "https://www.artagenda.jp/exhibition/detail/12066",
+    "https://www.artagenda.jp/exhibition/detail/12561",
+    "https://www.artagenda.jp/exhibition/detail/10183",
     "https://www.artagenda.jp/exhibition/detail/13132",
     "https://www.artagenda.jp/exhibition/detail/13131",
     "https://www.artagenda.jp/exhibition/detail/12328",
@@ -109,7 +114,6 @@
     "https://www.artagenda.jp/exhibition/detail/12553",
     "https://www.artagenda.jp/exhibition/detail/11771",
     "https://www.artagenda.jp/exhibition/detail/12562",
-    "https://www.artagenda.jp/exhibition/detail/10183",
     "https://www.artagenda.jp/exhibition/detail/12407",
     "https://www.artagenda.jp/exhibition/detail/13125",
     "https://www.artagenda.jp/exhibition/detail/12385",
@@ -142,7 +146,6 @@
     "https://www.artagenda.jp/exhibition/detail/11830",
     "https://www.artagenda.jp/exhibition/detail/13099",
     "https://www.artagenda.jp/exhibition/detail/12296",
-    "https://www.artagenda.jp/exhibition/detail/12066",
     "https://www.artagenda.jp/exhibition/detail/12208",
     "https://www.artagenda.jp/exhibition/detail/13091",
     "https://www.artagenda.jp/exhibition/detail/11888",
@@ -296,8 +299,6 @@
     "https://www.artagenda.jp/exhibition/detail/12888",
     "https://www.artagenda.jp/exhibition/detail/12889",
     "https://www.artagenda.jp/exhibition/detail/12890",
-    "https://www.artagenda.jp/exhibition/detail/12038",
-    "https://www.artagenda.jp/exhibition/detail/12040",
     "https://www.artagenda.jp/exhibition/detail/11982",
     "https://www.artagenda.jp/exhibition/detail/11981",
     "https://www.artagenda.jp/exhibition/detail/12281",
@@ -498,10 +499,24 @@
     "https://www.artagenda.jp/exhibition/detail/12589",
     "https://www.artagenda.jp/exhibition/detail/12517",
     "https://www.artagenda.jp/exhibition/detail/12028",
-    "https://www.artagenda.jp/exhibition/detail/12543",
-    "https://www.artagenda.jp/exhibition/detail/11560"
+    "https://www.artagenda.jp/exhibition/detail/12543"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261221T183559Z",
+      "title": "アートアジェンダ 展覧会(2026年12月22日 3:35)",
+      "date": "2026-12-21T18:35:59.720651+00:00",
+      "items": [
+        {
+          "title": "江戸東京博物館リニューアル記念特別展「江戸オシャレー町を染めた美意識」",
+          "link": "https://www.artagenda.jp/exhibition/detail/12561",
+          "label": "2027/2/13〜2027/4/4",
+          "extra": [
+            "東京都江戸東京博物館｜東京都"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261220T150235Z",
       "title": "アートアジェンダ 展覧会(2026年12月21日 0:02)",
@@ -981,53 +996,6 @@
           "label": "2027/1/30〜2027/5/16",
           "extra": [
             "半蔵門ミュージアム｜東京都"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261209T235400Z",
-      "title": "アートアジェンダ 展覧会(2026年12月10日 8:54)",
-      "date": "2026-12-09T23:54:00.910603+00:00",
-      "items": [
-        {
-          "title": "佐川晃司展 絵画、居場所のこと",
-          "link": "https://www.artagenda.jp/exhibition/detail/12230",
-          "label": "2027/1/15〜2027/3/22",
-          "extra": [
-            "滋賀県立美術館｜滋賀県"
-          ]
-        },
-        {
-          "title": "棟方志功記念館コレクションによる 棟方志功展",
-          "link": "https://www.artagenda.jp/exhibition/detail/12289",
-          "label": "2027/2/6〜2027/3/28",
-          "extra": [
-            "宮城県美術館｜宮城県"
-          ]
-        },
-        {
-          "title": "Mozuミニチュア展２ のぞいてみよう、ちいさなせかい",
-          "link": "https://www.artagenda.jp/exhibition/detail/13072",
-          "label": "2027/3/20〜2027/5/16",
-          "extra": [
-            "福岡市科学館｜福岡県"
-          ]
-        },
-        {
-          "title": "はしもとみお木彫展「たからづかアニマルランド」",
-          "link": "https://www.artagenda.jp/exhibition/detail/13134",
-          "label": "2027/4/23〜2027/6/27",
-          "extra": [
-            "宝塚市立文化芸術センター｜兵庫県"
-          ]
-        },
-        {
-          "title": "特別展 田中達也展 みたてのくみたて",
-          "link": "https://www.artagenda.jp/exhibition/detail/13144",
-          "label": "2027/7/24〜2027/10/18",
-          "extra": [
-            "大阪歴史博物館｜大阪府"
           ]
         }
       ]
