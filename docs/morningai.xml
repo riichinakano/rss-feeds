@@ -6,7 +6,18 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 22 Dec 2026 02:33:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:27:37 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月23日 1:27)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261222T162737Z</guid>
+      <pubDate>Tue, 22 Dec 2026 16:27:37 +0000</pubDate>
+      <description>&lt;p&gt;OpenAIがトロントに新オフィスを開設。API開発者の市場として世界トップ10に入るカナダで、現地チームを大幅に増員する方針&lt;br&gt;&lt;a href="https://openai.com/index/opening-an-openai-office-in-canada"&gt;https://openai.com/index/opening-an-openai-office-in-canada&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Claude、会話で3Dモデルを設計できる「Claude 3D Builds」をベータ公開。CAD経験は不要で、3Dプリント用に書き出せる&lt;br&gt;&lt;a href="https://claude.com/resources/articles/claude-3d-builds"&gt;https://claude.com/resources/articles/claude-3d-builds&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google DeepMindの監視エージェント、操作を実行前に検査し既存対策との併用でプロンプトインジェクション成功を3分の1近くに削減&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Google DeepMind、AIエージェントの操作を実行前に検査する監視機能の初期評価を公開。攻撃の通過はAIのみの監視の4分の1に&lt;br&gt;&lt;a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"&gt;https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Kimi、速度とコスト効率を重視した小型モデル「Kimi K3.2 Flash」を提供開始。K3.1 Proの指揮下で並列実行役にも対応&lt;br&gt;&lt;a href="https://www.kimi.com/en/blog/kimi-k3-2-flash"&gt;https://www.kimi.com/en/blog/kimi-k3-2-flash&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月22日 11:33)</title>
       <link>https://morningaiapp.com</link>
@@ -231,13 +242,6 @@
 &lt;p&gt;OpenAI、macOS版ChatGPTで話すか入力するだけでPCを操作するSkydiveを公開。従来機能の10倍超の速さ&lt;br&gt;&lt;a href="https://openai.com/index/meet-skydive/"&gt;https://openai.com/index/meet-skydive/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Artificial Analysis、ATLAS-Finance-AAで17モデルを評価。首位GPT-6.3 Astraでも合格率29.3%&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/atlas-finance-aa"&gt;https://artificialanalysis.ai/articles/atlas-finance-aa&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;CodeRabbitのデザイナーがCodexでデザインを本番リリースまで自ら実装。ASCIIのウサギのアニメーションは約2時間で完成&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/coderabbit-design-production-codex"&gt;https://openai.com/business/customer-stories/coderabbit-design-production-codex&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月12日 19:52)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261212T105255Z</guid>
-      <pubDate>Sat, 12 Dec 2026 10:52:55 +0000</pubDate>
-      <description>&lt;p&gt;CodeRabbitがGPT-6.3 Astraをコードレビューで検証、検出率は保ったまま適合率が6.2の12.2%から31.5%に向上&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/gpt-6-3-astra-code-review"&gt;https://www.coderabbit.ai/ja/blog/gpt-6-3-astra-code-review&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,12 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/12851",
+    "https://www.artagenda.jp/exhibition/detail/12108",
+    "https://www.artagenda.jp/exhibition/detail/13164",
+    "https://www.artagenda.jp/exhibition/detail/13165",
+    "https://www.artagenda.jp/exhibition/detail/13155",
+    "https://www.artagenda.jp/exhibition/detail/13174",
+    "https://www.artagenda.jp/exhibition/detail/12321",
     "https://www.artagenda.jp/exhibition/detail/12040",
     "https://www.artagenda.jp/exhibition/detail/12038",
     "https://www.artagenda.jp/exhibition/detail/12066",
@@ -72,8 +79,6 @@
     "https://www.artagenda.jp/exhibition/detail/13082",
     "https://www.artagenda.jp/exhibition/detail/13097",
     "https://www.artagenda.jp/exhibition/detail/13163",
-    "https://www.artagenda.jp/exhibition/detail/13164",
-    "https://www.artagenda.jp/exhibition/detail/13165",
     "https://www.artagenda.jp/exhibition/detail/12852",
     "https://www.artagenda.jp/exhibition/detail/13100",
     "https://www.artagenda.jp/exhibition/detail/13102",
@@ -335,7 +340,6 @@
     "https://www.artagenda.jp/exhibition/detail/12862",
     "https://www.artagenda.jp/exhibition/detail/12739",
     "https://www.artagenda.jp/exhibition/detail/12162",
-    "https://www.artagenda.jp/exhibition/detail/12305",
     "https://www.artagenda.jp/exhibition/detail/12804",
     "https://www.artagenda.jp/exhibition/detail/11799",
     "https://www.artagenda.jp/exhibition/detail/12774",
@@ -383,7 +387,6 @@
     "https://www.artagenda.jp/exhibition/detail/11829",
     "https://www.artagenda.jp/exhibition/detail/12406",
     "https://www.artagenda.jp/exhibition/detail/12331",
-    "https://www.artagenda.jp/exhibition/detail/12851",
     "https://www.artagenda.jp/exhibition/detail/12828",
     "https://www.artagenda.jp/exhibition/detail/12150",
     "https://www.artagenda.jp/exhibition/detail/12152",
@@ -467,6 +470,7 @@
     "https://www.artagenda.jp/exhibition/detail/4734",
     "https://www.artagenda.jp/exhibition/detail/3960",
     "https://www.artagenda.jp/exhibition/detail/4402",
+    "https://www.artagenda.jp/exhibition/detail/12305",
     "https://www.artagenda.jp/exhibition/detail/13032",
     "https://www.artagenda.jp/exhibition/detail/12716",
     "https://www.artagenda.jp/exhibition/detail/12816",
@@ -495,13 +499,48 @@
     "https://www.artagenda.jp/exhibition/detail/11732",
     "https://www.artagenda.jp/exhibition/detail/12772",
     "https://www.artagenda.jp/exhibition/detail/11978",
-    "https://www.artagenda.jp/exhibition/detail/12759",
-    "https://www.artagenda.jp/exhibition/detail/12757",
-    "https://www.artagenda.jp/exhibition/detail/12589",
-    "https://www.artagenda.jp/exhibition/detail/12517",
-    "https://www.artagenda.jp/exhibition/detail/12028"
+    "https://www.artagenda.jp/exhibition/detail/12759"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261222T162941Z",
+      "title": "アートアジェンダ 展覧会(2026年12月23日 1:29)",
+      "date": "2026-12-22T16:29:41.683852+00:00",
+      "items": [
+        {
+          "title": "梅田哲也「入り口／Still Open」",
+          "link": "https://www.artagenda.jp/exhibition/detail/13174",
+          "label": "2027/1/4〜2027/3/26",
+          "extra": [
+            "熊本市現代美術館｜熊本県"
+          ]
+        },
+        {
+          "title": "ishoken展 多治見市陶磁器意匠研究所の歩み",
+          "link": "https://www.artagenda.jp/exhibition/detail/12321",
+          "label": "2027/1/30〜2027/3/14",
+          "extra": [
+            "岐阜県現代陶芸美術館（セラミックパークMINO）｜岐阜県"
+          ]
+        },
+        {
+          "title": "やまと絵ルネサンス「古」偏愛の19世紀",
+          "link": "https://www.artagenda.jp/exhibition/detail/12108",
+          "label": "2027/3/6〜2027/4/18",
+          "extra": [
+            "板橋区立美術館｜東京都"
+          ]
+        },
+        {
+          "title": "旗本とはなにか―天下泰平を支えた人びと―",
+          "link": "https://www.artagenda.jp/exhibition/detail/13155",
+          "label": "2027/3/9〜2027/5/9",
+          "extra": [
+            "国立歴史民俗博物館｜千葉県"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261222T023533Z",
       "title": "アートアジェンダ 展覧会(2026年12月22日 11:35)",
@@ -965,21 +1004,6 @@
           "label": "2028/2/5〜2028/4/9",
           "extra": [
             "大分県立美術館（OPAM）｜大分県"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261211T021840Z",
-      "title": "アートアジェンダ 展覧会(2026年12月11日 11:18)",
-      "date": "2026-12-11T02:18:40.959475+00:00",
-      "items": [
-        {
-          "title": "忍たま乱太郎 35年展「ようこそ忍術学園へ！の段」",
-          "link": "https://www.artagenda.jp/exhibition/detail/13169",
-          "label": "2027/3/6〜2027/5/9",
-          "extra": [
-            "PLAY! MUSEUM｜東京都"
           ]
         }
       ]

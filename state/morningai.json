@@ -1,5 +1,10 @@
 {
   "seen": [
+    "https://openai.com/index/opening-an-openai-office-in-canada",
+    "https://claude.com/resources/articles/claude-3d-builds",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "https://www.kimi.com/en/blog/kimi-k3-2-flash",
     "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
     "https://www.anthropic.com/news/piloting-a-speed-limit",
     "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
@@ -494,14 +499,46 @@
     "https://x.ai/news/grok-bot-accounting",
     "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
     "https://claude.com/resources/articles/building-always-on-agents",
-    "https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/",
-    "https://www.vals.ai/blogs/autonomous-warfare",
-    "https://a16z.com/the-boring-company-the-future-underground/",
-    "https://openai.com/index/introducing-openai-for-chile",
-    "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-    "https://openai.com/business/customer-stories/revolut"
+    "https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261222T162737Z",
+      "title": "Morning AI(2026年12月23日 1:27)",
+      "date": "2026-12-22T16:27:37.089848+00:00",
+      "items": [
+        {
+          "title": "OpenAIがトロントに新オフィスを開設。API開発者の市場として世界トップ10に入るカナダで、現地チームを大幅に増員する方針",
+          "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Claude、会話で3Dモデルを設計できる「Claude 3D Builds」をベータ公開。CAD経験は不要で、3Dプリント用に書き出せる",
+          "link": "https://claude.com/resources/articles/claude-3d-builds",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google DeepMindの監視エージェント、操作を実行前に検査し既存対策との併用でプロンプトインジェクション成功を3分の1近くに削減",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google DeepMind、AIエージェントの操作を実行前に検査する監視機能の初期評価を公開。攻撃の通過はAIのみの監視の4分の1に",
+          "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Kimi、速度とコスト効率を重視した小型モデル「Kimi K3.2 Flash」を提供開始。K3.1 Proの指揮下で並列実行役にも対応",
+          "link": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261222T023332Z",
       "title": "Morning AI(2026年12月22日 11:33)",
@@ -1470,19 +1507,6 @@
         {
           "title": "CodeRabbitのデザイナーがCodexでデザインを本番リリースまで自ら実装。ASCIIのウサギのアニメーションは約2時間で完成",
           "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261212T105255Z",
-      "title": "Morning AI(2026年12月12日 19:52)",
-      "date": "2026-12-12T10:52:55.635464+00:00",
-      "items": [
-        {
-          "title": "CodeRabbitがGPT-6.3 Astraをコードレビューで検証、検出率は保ったまま適合率が6.2の12.2%から31.5%に向上",
-          "link": "https://www.coderabbit.ai/ja/blog/gpt-6-3-astra-code-review",
           "label": null,
           "extra": []
         }
