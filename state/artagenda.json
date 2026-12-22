@@ -9,6 +9,7 @@
     "https://www.artagenda.jp/exhibition/detail/13131",
     "https://www.artagenda.jp/exhibition/detail/12328",
     "https://www.artagenda.jp/exhibition/detail/11546",
+    "https://www.artagenda.jp/exhibition/detail/12367",
     "https://www.artagenda.jp/exhibition/detail/12693",
     "https://www.artagenda.jp/exhibition/detail/11865",
     "https://www.artagenda.jp/exhibition/detail/12863",
@@ -498,10 +499,24 @@
     "https://www.artagenda.jp/exhibition/detail/12757",
     "https://www.artagenda.jp/exhibition/detail/12589",
     "https://www.artagenda.jp/exhibition/detail/12517",
-    "https://www.artagenda.jp/exhibition/detail/12028",
-    "https://www.artagenda.jp/exhibition/detail/12543"
+    "https://www.artagenda.jp/exhibition/detail/12028"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261222T023533Z",
+      "title": "アートアジェンダ 展覧会(2026年12月22日 11:35)",
+      "date": "2026-12-22T02:35:33.385544+00:00",
+      "items": [
+        {
+          "title": "企画展「暁斎・暁翠 開運の七福神画」展",
+          "link": "https://www.artagenda.jp/exhibition/detail/12367",
+          "label": "2027/1/4〜2027/2/24",
+          "extra": [
+            "公益財団法人 河鍋暁斎記念美術館｜埼玉県"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261221T183559Z",
       "title": "アートアジェンダ 展覧会(2026年12月22日 3:35)",
@@ -965,37 +980,6 @@
           "label": "2027/3/6〜2027/5/9",
           "extra": [
             "PLAY! MUSEUM｜東京都"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261210T091435Z",
-      "title": "アートアジェンダ 展覧会(2026年12月10日 18:14)",
-      "date": "2026-12-10T09:14:35.700525+00:00",
-      "items": [
-        {
-          "title": "特集展示「幕末・明治の画家たち」",
-          "link": "https://www.artagenda.jp/exhibition/detail/13156",
-          "label": "12/13〜2027/6/6",
-          "extra": [
-            "岡田美術館｜神奈川県"
-          ]
-        },
-        {
-          "title": "遊廓の美術史",
-          "link": "https://www.artagenda.jp/exhibition/detail/11944",
-          "label": "2027/1/26〜2027/3/28",
-          "extra": [
-            "太田記念美術館｜東京都"
-          ]
-        },
-        {
-          "title": "特集展示 版画の彩 笹島喜平と師 棟方志功",
-          "link": "https://www.artagenda.jp/exhibition/detail/13094",
-          "label": "2027/1/30〜2027/5/16",
-          "extra": [
-            "半蔵門ミュージアム｜東京都"
           ]
         }
       ]
