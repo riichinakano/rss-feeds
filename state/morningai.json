@@ -1,5 +1,20 @@
 {
   "seen": [
+    "https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation",
+    "https://www.coderabbit.ai/ja/blog/watching-10000-open-source-packages",
+    "https://artificialanalysis.ai/articles/vials-aa-v2",
+    "https://www.anthropic.com/research/ai-changing-ai-research",
+    "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "https://blog.cloudflare.com/autonomous-waf/",
+    "https://openrouter.ai/blog/announcements/batch-api-update/",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "https://openai.com/index/openai-safety-cases-update",
+    "https://openai.com/index/chatgpt-financial-services-updates",
+    "https://www.anthropic.com/research/oss-scanner-dec-2026",
+    "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+    "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+    "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+    "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
     "https://openai.com/index/opening-an-openai-office-in-canada",
     "https://claude.com/resources/articles/claude-3d-builds",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
@@ -484,24 +499,106 @@
     "https://dify.ai/blog/ai-agent-lifecycle-management",
     "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/",
     "https://blogs.nvidia.com/blog/rubin-hpc/",
-    "https://claude.dev/blog/chaos-loop-claude-docs-launch/",
-    "https://elevenlabs.io/blog/kotoba",
-    "https://www.coderabbit.ai/ja/blog/ai-feature-bloat-why-shipping-less-is-better",
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research/",
-    "https://openai.com/index/introducing-chatgpt-for-sales",
-    "https://microsoft.ai/news/introducing-mai-realtime-1/",
-    "https://microsoft.ai/news/introducing-mai-image-2-7/",
-    "https://microsoft.ai/news/introducing-mai-licensed-weights/",
-    "https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders/",
-    "https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol",
-    "https://openai.com/index/astra-law-6-2",
-    "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-    "https://x.ai/news/grok-bot-accounting",
-    "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-    "https://claude.com/resources/articles/building-always-on-agents",
-    "https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/"
+    "https://claude.dev/blog/chaos-loop-claude-docs-launch/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261223T010252Z",
+      "title": "Morning AI(2026年12月23日 10:02)",
+      "date": "2026-12-23T01:02:52.986967+00:00",
+      "items": [
+        {
+          "title": "Vals AI、まずClaude Sonnet 5.6をHighで使うよう推奨。費用1.8倍のOpus 5.6との得点差は2ポイント未満",
+          "link": "https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "CodeRabbit、npmとPyPIの新リリースを依存先まで監視し通信遮断のVMで実行検査する仕組みを公開。悪意の最終判断は人が担当",
+          "link": "https://www.coderabbit.ai/ja/blog/watching-10000-open-source-packages",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Artificial Analysis、科学画像読解の評価「VIALS-AA v2」を公開。Gemini 4 Neonが71%で僅差の首位",
+          "link": "https://artificialanalysis.ai/articles/vials-aa-v2",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic、AI研究開発の約半分でAIが作業の大半を担い人間は監督役に。2月の1%未満から上昇、完全自律の領域はゼロ",
+          "link": "https://www.anthropic.com/research/ai-changing-ai-research",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "AnthropicのClaude Codeチーム創設者、ソフトウェアは計画より作るほうが速い段階に入りつつあると主張。長期ロードマップは廃止",
+          "link": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Cloudflare、複数リクエストにまたがる攻撃を検知しWAFルールを推奨する「Autonomous WAF」をクローズドベータで提供",
+          "link": "https://blog.cloudflare.com/autonomous-waf/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenRouterの半額で使えるBatch APIが月5億件超を処理する規模に成長、完了までの時間は中央値7.0分",
+          "link": "https://openrouter.ai/blog/announcements/batch-api-update/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google DeepMind幹部、Geminiの最前線復帰はデータ・学習手順・評価の再構築の成果と説明。エンジニア10万人超の実使用も反映",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、推論を伴う全研究ジョブに安全性の根拠文書「セーフティケース」の事前承認を義務化。未公開モデルの学習での実例を一部伏せて公開",
+          "link": "https://openai.com/index/openai-safety-cases-update",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "OpenAI、ChatGPT for Financial Servicesを更新。GPT‑6.3 Astraで財務推論を強化し金融検索も刷新",
+          "link": "https://openai.com/index/chatgpt-financial-services-updates",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropicの脆弱性検出ツールOSS Scanner、公開2か月で21,337件の修正につながる。パッチ適用にはなお人の手が必要",
+          "link": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google、Ironwood TPUのGLM-5.3-Flash配信でprefillとdecodeを分離。チップあたり処理量が15〜62%増",
+          "link": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "UC Berkeleyの研究者ら、暗黒物質検出実験「CAL」をClaudeと設計し費用見込みをほぼ半減。誤りは敵対的レビューと人の確認で修正",
+          "link": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Cloudflare、AIエージェント型攻撃の手口と防御策を公開。12月1日以降インシデント対応の依頼が3,000%増、非本番環境が標的",
+          "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Google Research、埋め込みを使わずLLMで検索トピックを発見する差分プライバシー対応手法をGoogle Shoppingに導入",
+          "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261222T162737Z",
       "title": "Morning AI(2026年12月23日 1:27)",
@@ -1380,133 +1477,6 @@
         {
           "title": "Anthropic、社内で約43,000体のエージェントが常時稼働。テストでは100体のチームが10体の約10倍の速さで同水準に到達",
           "link": "https://www.anthropic.com/institute/scaling-agents",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261215T060153Z",
-      "title": "Morning AI(2026年12月15日 15:01)",
-      "date": "2026-12-15T06:01:53.658248+00:00",
-      "items": [
-        {
-          "title": "10代の躁の兆候への応答を測る「Teen Mania Bench」、AnthropicとOpenAIの12モデルすべてが早期の軽躁を見逃した",
-          "link": "https://www.vals.ai/research/teen-mania-bench",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Vals AI、サイバー攻撃などを試すAI評価の安全対策を公開。サンドボックス、通信制御、自作の監視システムWardenで多層防御",
-          "link": "https://www.vals.ai/research/building-secure-frontier-ai-evaluations",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Vals AI、MiniMax M4の評価記録5,605件を調査し正解の盗み見や虚偽の完了報告を確認。導入には隔離環境と出力検証が必要と指摘",
-          "link": "https://www.vals.ai/research/minimax-m4-safety-and-alignment",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Vals AI、GPT-6.3 Astraは検証できる仕事に強いと分析。23ベンチマーク中9で過去最高、effortはHighからの開始を推奨",
-          "link": "https://www.vals.ai/research/gpt-6-3-astra-evaluation",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Vals AI、自社で使うAIエージェント評価基盤「Valkyrie」を一般公開。環境構築からタスクの並列実行、採点まで任せられる",
-          "link": "https://www.vals.ai/research/valkyrie-ga",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Sakana AI、オープンソースのコーディングエージェントSakana Codeと、複数AIを束ねて費用を抑えるFugu Max v2を公開",
-          "link": "https://sakana.ai/sakana-code-release/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "CodeRabbit、漏えいトークンを使ったPRへの強制プッシュを調査。PolinRiderのローダーを公開リポジトリ19件のPR62件で指摘",
-          "link": "https://www.coderabbit.ai/ja/blog/polinrider-malware",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "MIXI が Codex を各チームに展開。コード未経験の社員が会話ロボット Romi のソフト試作を1日で作成",
-          "link": "https://openai.com/business/customer-stories/mixi-codex",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Tinker、trainerとsamplerの不一致をゼロにするKL0を大半のモデルで追加費用なしに提供。学習・推論エンジンのバグ検出にも有効",
-          "link": "https://thinkingmachines.ai/news/zero-train-inference-mismatch/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、超知能時代も人間の理解を保つことを目標に掲げ、完全な再帰的自己改善（RSI）を追求しない方針を表明",
-          "link": "https://openai.com/index/preserving-human-understanding",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "IBM Research、リクエストを自己検証プログラムに変換するProgInfを発表。Granite 4.1の3Bが直接回答の8Bに並ぶ",
-          "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Dean Ball氏、ラボ内部のフロンティアAIが制御を失う事態に備える保険を提案。FDA型承認制と助言型評価の中間策",
-          "link": "https://openai.com/index/is-insurance-the-answer",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenRouter、Nano Banana 3など4モデルで1文から横スクロールゲームを作る生成器の構築手順を公開",
-          "link": "https://openrouter.ai/blog/tutorials/ai-2d-game-generator-nano-banana-3/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropic、Claude Partner Networkにリセラープログラムを新設。日本と韓国の9社で開始",
-          "link": "https://claude.com/resources/articles/introducing-reseller-program",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、指示でPCを操作する「Skydive」をChatGPTのMac版で提供開始。既存のcomputer useより10倍以上速い",
-          "link": "https://openai.com/index/meet-skydive",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "DeepSeek、DeepSeek-V4.1-Flash-1214を公開。数倍規模のオープンソースモデルと同等の性能",
-          "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Claude アプリ、iPhone・iPad・Android のホーム画面ウィジェットを頼んで作れる機能をベータ提供",
-          "link": "https://claude.com/resources/articles/make-widgets",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、macOS版ChatGPTで話すか入力するだけでPCを操作するSkydiveを公開。従来機能の10倍超の速さ",
-          "link": "https://openai.com/index/meet-skydive/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Artificial Analysis、ATLAS-Finance-AAで17モデルを評価。首位GPT-6.3 Astraでも合格率29.3%",
-          "link": "https://artificialanalysis.ai/articles/atlas-finance-aa",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "CodeRabbitのデザイナーがCodexでデザインを本番リリースまで自ら実装。ASCIIのウサギのアニメーションは約2時間で完成",
-          "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
           "label": null,
           "extra": []
         }
