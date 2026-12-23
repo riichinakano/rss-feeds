@@ -6,7 +6,15 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 23 Dec 2026 01:02:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:14:51 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月24日 1:14)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261223T161451Z</guid>
+      <pubDate>Wed, 23 Dec 2026 16:14:51 +0000</pubDate>
+      <description>&lt;p&gt;Google Research、NMRスペクトルから分子構造を特定するAIシステムを発表。複数エージェントの反復検証で20問の正解率95%&lt;br&gt;&lt;a href="https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"&gt;https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;DeNA、新規事業や投資の調査にSakana Marlinを約70人で活用。情報収集はAIに任せ、人は削ぎ落とす作業を担う&lt;br&gt;&lt;a href="https://sakana.ai/dena-marlin/"&gt;https://sakana.ai/dena-marlin/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月23日 10:02)</title>
       <link>https://morningaiapp.com</link>
@@ -229,14 +237,6 @@
 &lt;p&gt;インドのEC企業Meesho、GPT‑6.1 Solで構築したAIコードレビューで低リスクPRを自動承認。人は高リスクの変更に集中&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/meesho-code-review-codex"&gt;https://openai.com/business/customer-stories/meesho-code-review-codex&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Google DeepMind、Geminiで被引用上位の科学シミュレーター10本中9本を高速化。800超の酵素も設計・試験&lt;br&gt;&lt;a href="https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"&gt;https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Google DeepMindが音楽生成モデル「Lyria 4」を公開。自分の録音を起点に作曲でき、区間や楽器だけを選んで直せる&lt;br&gt;&lt;a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"&gt;https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月16日 0:16)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261215T151626Z</guid>
-      <pubDate>Tue, 15 Dec 2026 15:16:26 +0000</pubDate>
-      <description>&lt;p&gt;CodeRabbit、Supply Chain Protectionを提供開始。脆弱な依存関係やアドバイザリ公開前の悪意あるリリースを検出&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/supply-chain-protection-in-coderabbit-secure"&gt;https://www.coderabbit.ai/ja/blog/supply-chain-protection-in-coderabbit-secure&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic、社内で約43,000体のエージェントが常時稼働。テストでは100体のチームが10体の約10倍の速さで同水準に到達&lt;br&gt;&lt;a href="https://www.anthropic.com/institute/scaling-agents"&gt;https://www.anthropic.com/institute/scaling-agents&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,7 @@
 {
   "seen": [
+    "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "https://sakana.ai/dena-marlin/",
     "https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation",
     "https://www.coderabbit.ai/ja/blog/watching-10000-open-source-packages",
     "https://artificialanalysis.ai/articles/vials-aa-v2",
@@ -497,11 +499,28 @@
     "https://a16z.com/announcement/investing-in-boltz/",
     "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "https://dify.ai/blog/ai-agent-lifecycle-management",
-    "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/",
-    "https://blogs.nvidia.com/blog/rubin-hpc/",
-    "https://claude.dev/blog/chaos-loop-claude-docs-launch/"
+    "https://news.microsoft.com/source/2026/11/17/microsoft-ignite-2026-empowering-human-ambition-intelligence-and-trust/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261223T161451Z",
+      "title": "Morning AI(2026年12月24日 1:14)",
+      "date": "2026-12-23T16:14:51.798457+00:00",
+      "items": [
+        {
+          "title": "Google Research、NMRスペクトルから分子構造を特定するAIシステムを発表。複数エージェントの反復検証で20問の正解率95%",
+          "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "DeNA、新規事業や投資の調査にSakana Marlinを約70人で活用。情報収集はAIに任せ、人は削ぎ落とす作業を担う",
+          "link": "https://sakana.ai/dena-marlin/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261223T010252Z",
       "title": "Morning AI(2026年12月23日 10:02)",
@@ -1458,25 +1477,6 @@
         {
           "title": "Google DeepMindが音楽生成モデル「Lyria 4」を公開。自分の録音を起点に作曲でき、区間や楽器だけを選んで直せる",
           "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261215T151626Z",
-      "title": "Morning AI(2026年12月16日 0:16)",
-      "date": "2026-12-15T15:16:26.918687+00:00",
-      "items": [
-        {
-          "title": "CodeRabbit、Supply Chain Protectionを提供開始。脆弱な依存関係やアドバイザリ公開前の悪意あるリリースを検出",
-          "link": "https://www.coderabbit.ai/ja/blog/supply-chain-protection-in-coderabbit-secure",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropic、社内で約43,000体のエージェントが常時稼働。テストでは100体のチームが10体の約10倍の速さで同水準に到達",
-          "link": "https://www.anthropic.com/institute/scaling-agents",
           "label": null,
           "extra": []
         }
