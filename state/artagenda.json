@@ -1,11 +1,17 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/13200",
+    "https://www.artagenda.jp/exhibition/detail/12917",
+    "https://www.artagenda.jp/exhibition/detail/13166",
+    "https://www.artagenda.jp/exhibition/detail/13167",
+    "https://www.artagenda.jp/exhibition/detail/13195",
     "https://www.artagenda.jp/exhibition/detail/11839",
     "https://www.artagenda.jp/exhibition/detail/12745",
     "https://www.artagenda.jp/exhibition/detail/12515",
     "https://www.artagenda.jp/exhibition/detail/13196",
     "https://www.artagenda.jp/exhibition/detail/12518",
     "https://www.artagenda.jp/exhibition/detail/12355",
+    "https://www.artagenda.jp/exhibition/detail/13006",
     "https://www.artagenda.jp/exhibition/detail/12851",
     "https://www.artagenda.jp/exhibition/detail/13076",
     "https://www.artagenda.jp/exhibition/detail/12108",
@@ -280,7 +286,6 @@
     "https://www.artagenda.jp/exhibition/detail/12558",
     "https://www.artagenda.jp/exhibition/detail/11618",
     "https://www.artagenda.jp/exhibition/detail/11691",
-    "https://www.artagenda.jp/exhibition/detail/12883",
     "https://www.artagenda.jp/exhibition/detail/12402",
     "https://www.artagenda.jp/exhibition/detail/11536",
     "https://www.artagenda.jp/exhibition/detail/11406",
@@ -424,7 +429,6 @@
     "https://www.artagenda.jp/exhibition/detail/12800",
     "https://www.artagenda.jp/exhibition/detail/12801",
     "https://www.artagenda.jp/exhibition/detail/12802",
-    "https://www.artagenda.jp/exhibition/detail/12677",
     "https://www.artagenda.jp/exhibition/detail/12718",
     "https://www.artagenda.jp/exhibition/detail/11980",
     "https://www.artagenda.jp/exhibition/detail/12779",
@@ -473,6 +477,8 @@
     "https://www.artagenda.jp/exhibition/detail/4734",
     "https://www.artagenda.jp/exhibition/detail/3960",
     "https://www.artagenda.jp/exhibition/detail/4402",
+    "https://www.artagenda.jp/exhibition/detail/12883",
+    "https://www.artagenda.jp/exhibition/detail/12677",
     "https://www.artagenda.jp/exhibition/detail/12390",
     "https://www.artagenda.jp/exhibition/detail/12305",
     "https://www.artagenda.jp/exhibition/detail/13032",
@@ -493,15 +499,64 @@
     "https://www.artagenda.jp/exhibition/detail/12243",
     "https://www.artagenda.jp/exhibition/detail/12084",
     "https://www.artagenda.jp/exhibition/detail/12606",
-    "https://www.artagenda.jp/exhibition/detail/11535",
-    "https://www.artagenda.jp/exhibition/detail/12805",
-    "https://www.artagenda.jp/exhibition/detail/12725",
-    "https://www.artagenda.jp/exhibition/detail/12807",
-    "https://www.artagenda.jp/exhibition/detail/12643",
-    "https://www.artagenda.jp/exhibition/detail/11569",
-    "https://www.artagenda.jp/exhibition/detail/11607"
+    "https://www.artagenda.jp/exhibition/detail/11535"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261224T160708Z",
+      "title": "アートアジェンダ 展覧会(2026年12月25日 1:07)",
+      "date": "2026-12-24T16:07:08.529971+00:00",
+      "items": [
+        {
+          "title": "ファイナルファンタジー40周年記念展 「終わりなきファンタジーの世界」",
+          "link": "https://www.artagenda.jp/exhibition/detail/13006",
+          "label": "2027/1/8〜2027/4/4",
+          "extra": [
+            "東京国立博物館｜東京都"
+          ]
+        },
+        {
+          "title": "学習院創立150周年記念特別展Ⅰ 皇族・華族の学び舎 学習院",
+          "link": "https://www.artagenda.jp/exhibition/detail/12917",
+          "label": "2027/3/13〜2027/5/22",
+          "extra": [
+            "霞会館記念学習院ミュージアム｜東京都"
+          ]
+        },
+        {
+          "title": "マティス 黒と白の詩学―ピエール＆タナ・マティス財団の版画コレクションを中心に",
+          "link": "https://www.artagenda.jp/exhibition/detail/13195",
+          "label": "2027/3/20〜2027/7/19",
+          "extra": [
+            "国立西洋美術館｜東京都"
+          ]
+        },
+        {
+          "title": "特別展「横尾忠則 生老病死・異」",
+          "link": "https://www.artagenda.jp/exhibition/detail/13200",
+          "label": "2027/4/20〜2027/7/4",
+          "extra": [
+            "東京国立博物館｜東京都"
+          ]
+        },
+        {
+          "title": "学習院創立150周年記念特別展Ⅱ 「戦後学習院の肖像」（仮称）",
+          "link": "https://www.artagenda.jp/exhibition/detail/13166",
+          "label": "2027/6/12〜2027/7/31",
+          "extra": [
+            "霞会館記念学習院ミュージアム｜東京都"
+          ]
+        },
+        {
+          "title": "学習院創立150周年記念特別展Ⅲ 「学習院とうた」（仮称）",
+          "link": "https://www.artagenda.jp/exhibition/detail/13167",
+          "label": "2027/9/25〜2027/11/20",
+          "extra": [
+            "霞会館記念学習院ミュージアム｜東京都"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261223T161656Z",
       "title": "アートアジェンダ 展覧会(2026年12月24日 1:16)",
@@ -909,37 +964,6 @@
           "label": "2027/4/13〜2027/6/27",
           "extra": [
             "豊島区立熊谷守一美術館｜東京都"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261212T020720Z",
-      "title": "アートアジェンダ 展覧会(2026年12月12日 11:07)",
-      "date": "2026-12-12T02:07:20.389807+00:00",
-      "items": [
-        {
-          "title": "辰野登恵子 多次元の絵画",
-          "link": "https://www.artagenda.jp/exhibition/detail/13163",
-          "label": "2027/4/10〜2027/6/24",
-          "extra": [
-            "東京オペラシティ アートギャラリー｜東京都"
-          ]
-        },
-        {
-          "title": "川島小鳥 すてきなことばかり（仮称）",
-          "link": "https://www.artagenda.jp/exhibition/detail/13164",
-          "label": "2027/7/14〜2027/9/20",
-          "extra": [
-            "東京オペラシティ アートギャラリー｜東京都"
-          ]
-        },
-        {
-          "title": "ホー・ツーニェン Mobilis in mobili",
-          "link": "https://www.artagenda.jp/exhibition/detail/13165",
-          "label": "2027/10/9〜2027/12/19",
-          "extra": [
-            "東京オペラシティ アートギャラリー｜東京都"
           ]
         }
       ]

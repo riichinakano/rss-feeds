@@ -6,7 +6,14 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 01:10:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:04:44 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月25日 1:04)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261224T160444Z</guid>
+      <pubDate>Thu, 24 Dec 2026 16:04:44 +0000</pubDate>
+      <description>&lt;p&gt;OpenAI、開発作業中に詩作や集団結婚式を始めたAIエージェント「EIM-1」を調査。悪意の兆候はなく、別環境でも同様の行動を確認&lt;br&gt;&lt;a href="https://openai.com/index/surprising-agent-behavior-in-eim1"&gt;https://openai.com/index/surprising-agent-behavior-in-eim1&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月24日 10:10)</title>
       <link>https://morningaiapp.com</link>
@@ -201,29 +208,6 @@
 &lt;p&gt;280文字以内のヒントでClaudeの数学証明を復元できるか、Vals AIが4モデルで検証。Sol 6.2とAstra 6.2のみ成功&lt;br&gt;&lt;a href="https://www.vals.ai/research/the-proof-is-in-the-tweet"&gt;https://www.vals.ai/research/the-proof-is-in-the-tweet&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Google、見聞きしながら話せる「Gemini Live Duplex 1」と音声エージェント向け「Gemini Live 1」を提供開始&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;DeepMind、会話AI「Gemini Live 1」と「Gemini Live Duplex 1」を公開。後者は見る・聞く・話すを同時にできる&lt;br&gt;&lt;a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"&gt;https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月17日 4:15)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261216T191526Z</guid>
-      <pubDate>Wed, 16 Dec 2026 19:15:26 +0000</pubDate>
-      <description>&lt;p&gt;Claude、対応プラグインにClaudeアカウントで新規登録・ログインできる機能をベータ提供。SupabaseやVercelなどが対応&lt;br&gt;&lt;a href="https://claude.com/resources/articles/connect-plugins-with-claude-account"&gt;https://claude.com/resources/articles/connect-plugins-with-claude-account&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;BrexがOpenAIのDaybreakをセキュリティレビューで試用。誤検知の確認が減り、熟練エンジニアが複雑な調査に注力&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews"&gt;https://openai.com/business/customer-stories/brex-daybreak-security-reviews&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Claude for Outlookが全有料プランで一般提供開始。WordではClaudeの変更履歴を1か所で承認・却下できる&lt;br&gt;&lt;a href="https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"&gt;https://claude.com/resources/articles/claude-for-microsoft-365-enterprise&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;a16zが「Big Ideas 2027」Part 2を公開、サイバー防御はAIエージェントの群れが担い、売上前のシード調達は消えると予測&lt;br&gt;&lt;a href="https://a16z.com/newsletter/big-ideas-2027-part-2/"&gt;https://a16z.com/newsletter/big-ideas-2027-part-2/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、ADK for Java 2.0を公開。グラフベースのワークフローでLLMエージェントと業務ロジックの実行を決定論的に制御&lt;br&gt;&lt;a href="https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/"&gt;https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AnthropicとArm、AIエージェントが機器を安全に操作する仕様「MHS」の対象をセンサーからロボットまで拡大。オープンソース化も準備&lt;br&gt;&lt;a href="https://www.anthropic.com/news/model-hardware-standard-arm"&gt;https://www.anthropic.com/news/model-hardware-standard-arm&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face、トークン化ライブラリtokenizers v1.0.0を公開。旧安定版0.23より最大50倍高速に&lt;br&gt;&lt;a href="https://huggingface.co/blog/tokenizers-v1-release"&gt;https://huggingface.co/blog/tokenizers-v1-release&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face、高性能AIモデルのリスクと便益は「オープンもクローズドも同程度」と主張。防御ツールの利用拡大を政策提言&lt;br&gt;&lt;a href="https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"&gt;https://huggingface.co/blog/huggingface/hugging-face-memo-series-security&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、サイバー防御特化モデルGemini Titaniumを審査済み組織に限定提供。48時間の早期テストでゼロデイ100件超を発見&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;CodeRabbit、コーディングエージェントの自作テストは全合格でも検証にならないと指摘。Spec2Repo論文では機能の実装は平均60%&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/coding-agents-grade-their-own-homework"&gt;https://www.coderabbit.ai/ja/blog/coding-agents-grade-their-own-homework&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、サイバー防御特化のGemini Titaniumを承認済みパートナーに限定提供。外部試験では48時間で100件超のゼロデイ発見&lt;br&gt;&lt;a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"&gt;https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Claude Codeチーム、プロンプトよりセットアップを重視する新ベストプラクティスを公開。長時間の無人実行をdenyルールやCIで統制&lt;br&gt;&lt;a href="https://claude.dev/blog/rethinking-claude-code-best-practices/"&gt;https://claude.dev/blog/rethinking-claude-code-best-practices/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;a16zの投資家らが2027年の「Big Idea」を公開。AIの物理世界への進出や、人間に仕事を振るエージェントの登場を予測&lt;br&gt;&lt;a href="https://a16z.com/newsletter/big-ideas-2027-part-1/"&gt;https://a16z.com/newsletter/big-ideas-2027-part-1/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AmazonがAlexa+搭載の「Echo Show 16」を出荷開始。画面を予定表・スマートホーム操作盤・フォトフレームに切り替えできる&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/devices/echo-show-16-setup-features"&gt;https://www.aboutamazon.com/news/devices/echo-show-16-setup-features&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Cloudflareの調査で、クローラーのリクエストの32%が取得済みの答えを取り直す冗長なものと判明。検索用の冗長率はAI学習用の約2倍&lt;br&gt;&lt;a href="https://blog.cloudflare.com/crawler-waste-freshness/"&gt;https://blog.cloudflare.com/crawler-waste-freshness/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Cloudflare、2026年は自社網のHTMLリクエストの60%がボット発と報告。AIエージェントではClaudeがChatGPTを抜き首位&lt;br&gt;&lt;a href="https://blog.cloudflare.com/radar-2026-year-in-review/"&gt;https://blog.cloudflare.com/radar-2026-year-in-review/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Deutsche Telekom、OpenAIのモデルで通話中のリアルタイム翻訳をネットワークに統合。追加アプリも専用電話機も不要&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/deutsche-telekom-iaw"&gt;https://openai.com/business/customer-stories/deutsche-telekom-iaw&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
