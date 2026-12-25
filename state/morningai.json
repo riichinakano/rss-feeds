@@ -1,5 +1,8 @@
 {
   "seen": [
+    "https://sakana.ai/nii-press-release/",
+    "https://sakana.ai/nedo-sawara/",
+    "https://sakana.ai/defense-are-interview-2026/",
     "https://www.pangram.com/research/model-card/pangram-4-2",
     "https://artificialanalysis.ai/articles/deeprsi-v1-1",
     "https://www.coderabbit.ai/ja/blog/what-recent-cyberattacks-taught-us-about-code-security",
@@ -496,12 +499,34 @@
     "https://ollama.com/blog/open-models-long-horizon-agents",
     "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
     "https://www.vals.ai/blogs/smoktunowicz-gap-theorem",
-    "https://www.anthropic.com/research/claude-black-hole-physics",
-    "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-    "https://openai.com/index/the-silent-consensus",
-    "https://openai.com/index/inside-the-codex-sandbox"
+    "https://www.anthropic.com/research/claude-black-hole-physics"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261225T161205Z",
+      "title": "Morning AI(2026年12月26日 1:12)",
+      "date": "2026-12-25T16:12:05.368935+00:00",
+      "items": [
+        {
+          "title": "Sakana AIと国立情報学研究所、国産LLMをSakana Fuguに組み込むAI開発で協定。2027年に研究者向け試験提供を予定",
+          "link": "https://sakana.ai/nii-press-release/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Sakana AI、経済産業省とNEDOの研究開発事業に採択。フィジカルAIに向け、言語モデルと世界モデルを事前学習から自社開発",
+          "link": "https://sakana.ai/nedo-sawara/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Sakana AI、防衛部門のエンジニア職「ARE」の仕事を紹介。現場の課題を起点に設計から実装まで担い、AIを使うべきかの判断も役割",
+          "link": "https://sakana.ai/defense-are-interview-2026/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261225T010443Z",
       "title": "Morning AI(2026年12月25日 10:04)",
@@ -1266,25 +1291,6 @@
         {
           "title": "Google DeepMind、2026年に映画・音楽・美術館で作家と共同制作した教訓を総括。Google Flowを複数人で使える制作スタジオとして開発中",
           "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261217T153430Z",
-      "title": "Morning AI(2026年12月18日 0:34)",
-      "date": "2026-12-17T15:34:30.776188+00:00",
-      "items": [
-        {
-          "title": "Dify Cloud v1.21.0、共同編集のCollaborationとA2A 1.0準拠のExternal Agentsを追加",
-          "link": "https://dify.ai/blog/dify-cloud-1-21-0",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "抹茶ブランドのPerfectTedがChatGPTやCodexを全社で活用。イベント業務の自動化で約600時間を取り戻した",
-          "link": "https://openai.com/business/customer-stories/perfectted",
           "label": null,
           "extra": []
         }

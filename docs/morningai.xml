@@ -6,7 +6,16 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 01:04:43 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:12:05 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月26日 1:12)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261225T161205Z</guid>
+      <pubDate>Fri, 25 Dec 2026 16:12:05 +0000</pubDate>
+      <description>&lt;p&gt;Sakana AIと国立情報学研究所、国産LLMをSakana Fuguに組み込むAI開発で協定。2027年に研究者向け試験提供を予定&lt;br&gt;&lt;a href="https://sakana.ai/nii-press-release/"&gt;https://sakana.ai/nii-press-release/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Sakana AI、経済産業省とNEDOの研究開発事業に採択。フィジカルAIに向け、言語モデルと世界モデルを事前学習から自社開発&lt;br&gt;&lt;a href="https://sakana.ai/nedo-sawara/"&gt;https://sakana.ai/nedo-sawara/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Sakana AI、防衛部門のエンジニア職「ARE」の仕事を紹介。現場の課題を起点に設計から実装まで担い、AIを使うべきかの判断も役割&lt;br&gt;&lt;a href="https://sakana.ai/defense-are-interview-2026/"&gt;https://sakana.ai/defense-are-interview-2026/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月25日 10:04)</title>
       <link>https://morningaiapp.com</link>
@@ -197,14 +206,6 @@
 &lt;p&gt;a16z、スタートアップ最優先の Stripe が OpenRouter などを買収し、決済から AI とエージェントの経済インフラへ広がると分析&lt;br&gt;&lt;a href="https://a16z.com/stripe-the-apis-of-the-future/"&gt;https://a16z.com/stripe-the-apis-of-the-future/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Salesforce Agentforce初の意思決定モデルKoa Decisions (Preview)、Decision Indexで81を記録し首位&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview"&gt;https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Google DeepMind、2026年に映画・音楽・美術館で作家と共同制作した教訓を総括。Google Flowを複数人で使える制作スタジオとして開発中&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"&gt;https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月18日 0:34)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261217T153430Z</guid>
-      <pubDate>Thu, 17 Dec 2026 15:34:30 +0000</pubDate>
-      <description>&lt;p&gt;Dify Cloud v1.21.0、共同編集のCollaborationとA2A 1.0準拠のExternal Agentsを追加&lt;br&gt;&lt;a href="https://dify.ai/blog/dify-cloud-1-21-0"&gt;https://dify.ai/blog/dify-cloud-1-21-0&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;抹茶ブランドのPerfectTedがChatGPTやCodexを全社で活用。イベント業務の自動化で約600時間を取り戻した&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/perfectted"&gt;https://openai.com/business/customer-stories/perfectted&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

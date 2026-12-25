@@ -6,7 +6,16 @@
     <description>アートアジェンダ 展覧会 の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/artagenda.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 16:07:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:14:11 +0000</lastBuildDate>
+    <item>
+      <title>アートアジェンダ 展覧会(2026年12月26日 1:14)</title>
+      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
+      <guid isPermaLink="false">artagenda-20261225T161411Z</guid>
+      <pubDate>Fri, 25 Dec 2026 16:14:11 +0000</pubDate>
+      <description>&lt;p&gt;[2027/1/16〜2027/3/22] 初春を祝う ―寿（ことほ）ぎの美、めぐる季節 ／ 遠藤彰子―ときの幾重（いくえ）&lt;br&gt;荏原 畠山美術館｜東京都&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12681"&gt;https://www.artagenda.jp/exhibition/detail/12681&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[2027/4/17〜2027/9/26] 大坂の豪商・加島屋旧蔵の名宝ー15の物語一&lt;br&gt;大阪市立東洋陶磁美術館｜大阪府&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13154"&gt;https://www.artagenda.jp/exhibition/detail/13154&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[2027/4/17〜2027/8/15] 国立国際美術館開館50周年記念展「Lovers」&lt;br&gt;国立国際美術館｜大阪府&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13197"&gt;https://www.artagenda.jp/exhibition/detail/13197&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>アートアジェンダ 展覧会(2026年12月25日 1:07)</title>
       <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
@@ -129,13 +138,6 @@
       <pubDate>Mon, 14 Dec 2026 09:23:36 +0000</pubDate>
       <description>&lt;p&gt;[2027/1/31〜2027/3/22] コンクリート／アブストラクション 柴田敏雄－写真と抽象&lt;br&gt;郡山市立美術館｜福島県&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/12540"&gt;https://www.artagenda.jp/exhibition/detail/12540&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;[2027/7/22〜2027/10/11] 特別展「皇室と刀剣」&lt;br&gt;皇居三の丸尚蔵館｜東京都&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13095"&gt;https://www.artagenda.jp/exhibition/detail/13095&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>アートアジェンダ 展覧会(2026年12月13日 18:01)</title>
-      <link>https://www.artagenda.jp/exhibition/index?sort=1</link>
-      <guid isPermaLink="false">artagenda-20261213T090127Z</guid>
-      <pubDate>Sun, 13 Dec 2026 09:01:27 +0000</pubDate>
-      <description>&lt;p&gt;[2027/4/13〜2027/6/27] 特別企画展 熊谷守一美術館42周年展 守一のまなざし&lt;br&gt;豊島区立熊谷守一美術館｜東京都&lt;br&gt;&lt;a href="https://www.artagenda.jp/exhibition/detail/13175"&gt;https://www.artagenda.jp/exhibition/detail/13175&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
