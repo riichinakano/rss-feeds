@@ -1,5 +1,8 @@
 {
   "seen": [
+    "https://www.pangram.com/research/model-card/pangram-4-2",
+    "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+    "https://www.coderabbit.ai/ja/blog/what-recent-cyberattacks-taught-us-about-code-security",
     "https://openai.com/index/surprising-agent-behavior-in-eim1",
     "https://www.anthropic.com/research/tools-for-a-golden-library",
     "https://blog.cloudflare.com/tepd-disaggregation/",
@@ -496,12 +499,34 @@
     "https://www.anthropic.com/research/claude-black-hole-physics",
     "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
     "https://openai.com/index/the-silent-consensus",
-    "https://openai.com/index/inside-the-codex-sandbox",
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-    "https://deepmind.google/blog/genie-4-is-now-available/",
-    "https://huggingface.co/blog/moe-expert-streaming"
+    "https://openai.com/index/inside-the-codex-sandbox"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261225T010443Z",
+      "title": "Morning AI(2026年12月25日 10:04)",
+      "date": "2026-12-25T01:04:43.687458+00:00",
+      "items": [
+        {
+          "title": "Pangram Labs、AI生成文検出モデルPangram 4.2を公開。GPT-6.3 Astraの見逃し率は7.1%から2.2%に低下",
+          "link": "https://www.pangram.com/research/model-card/pangram-4-2",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Artificial Analysis、AIが最大48時間ML研究に挑むDeepRSI v1.1の結果を公開。首位はClaude Opus 5.6",
+          "link": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "CodeRabbitがLightdashなど6件のサイバー攻撃を分析、認証情報が実際にどこへ送られるかを確かめる回帰テストを提案",
+          "link": "https://www.coderabbit.ai/ja/blog/what-recent-cyberattacks-taught-us-about-code-security",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261224T160444Z",
       "title": "Morning AI(2026年12月25日 1:04)",
@@ -1260,49 +1285,6 @@
         {
           "title": "抹茶ブランドのPerfectTedがChatGPTやCodexを全社で活用。イベント業務の自動化で約600時間を取り戻した",
           "link": "https://openai.com/business/customer-stories/perfectted",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261217T014222Z",
-      "title": "Morning AI(2026年12月17日 10:42)",
-      "date": "2026-12-17T01:42:22.389322+00:00",
-      "items": [
-        {
-          "title": "Google Research、Earth AIで感染症流行に備える取り組みを開始。エボラの評価で新規感染18区域中15区域を予測",
-          "link": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "ロボット基盤モデルπ1、熟練者の操作で7分弱かかる作業を進捗50%の基準でこなす水準に到達。8カ月前のπ0.7は39秒",
-          "link": "https://www.pi.website/blog/pi1",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAIが企業のAI利用を分析、上位10%と標準的な企業の差は半年で4.9倍から8.1倍に拡大。エージェント製品が出力トークンの76%に",
-          "link": "https://openai.com/signals/enterprise-data/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "280文字以内のヒントでClaudeの数学証明を復元できるか、Vals AIが4モデルで検証。Sol 6.2とAstra 6.2のみ成功",
-          "link": "https://www.vals.ai/research/the-proof-is-in-the-tweet",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、見聞きしながら話せる「Gemini Live Duplex 1」と音声エージェント向け「Gemini Live 1」を提供開始",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "DeepMind、会話AI「Gemini Live 1」と「Gemini Live Duplex 1」を公開。後者は見る・聞く・話すを同時にできる",
-          "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
           "label": null,
           "extra": []
         }

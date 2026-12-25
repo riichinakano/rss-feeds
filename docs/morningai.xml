@@ -6,7 +6,16 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 24 Dec 2026 16:04:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 01:04:43 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月25日 10:04)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261225T010443Z</guid>
+      <pubDate>Fri, 25 Dec 2026 01:04:43 +0000</pubDate>
+      <description>&lt;p&gt;Pangram Labs、AI生成文検出モデルPangram 4.2を公開。GPT-6.3 Astraの見逃し率は7.1%から2.2%に低下&lt;br&gt;&lt;a href="https://www.pangram.com/research/model-card/pangram-4-2"&gt;https://www.pangram.com/research/model-card/pangram-4-2&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Artificial Analysis、AIが最大48時間ML研究に挑むDeepRSI v1.1の結果を公開。首位はClaude Opus 5.6&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/deeprsi-v1-1"&gt;https://artificialanalysis.ai/articles/deeprsi-v1-1&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;CodeRabbitがLightdashなど6件のサイバー攻撃を分析、認証情報が実際にどこへ送られるかを確かめる回帰テストを提案&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/what-recent-cyberattacks-taught-us-about-code-security"&gt;https://www.coderabbit.ai/ja/blog/what-recent-cyberattacks-taught-us-about-code-security&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月25日 1:04)</title>
       <link>https://morningaiapp.com</link>
@@ -196,18 +205,6 @@
       <pubDate>Thu, 17 Dec 2026 15:34:30 +0000</pubDate>
       <description>&lt;p&gt;Dify Cloud v1.21.0、共同編集のCollaborationとA2A 1.0準拠のExternal Agentsを追加&lt;br&gt;&lt;a href="https://dify.ai/blog/dify-cloud-1-21-0"&gt;https://dify.ai/blog/dify-cloud-1-21-0&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;抹茶ブランドのPerfectTedがChatGPTやCodexを全社で活用。イベント業務の自動化で約600時間を取り戻した&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/perfectted"&gt;https://openai.com/business/customer-stories/perfectted&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月17日 10:42)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261217T014222Z</guid>
-      <pubDate>Thu, 17 Dec 2026 01:42:22 +0000</pubDate>
-      <description>&lt;p&gt;Google Research、Earth AIで感染症流行に備える取り組みを開始。エボラの評価で新規感染18区域中15区域を予測&lt;br&gt;&lt;a href="https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/"&gt;https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;ロボット基盤モデルπ1、熟練者の操作で7分弱かかる作業を進捗50%の基準でこなす水準に到達。8カ月前のπ0.7は39秒&lt;br&gt;&lt;a href="https://www.pi.website/blog/pi1"&gt;https://www.pi.website/blog/pi1&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAIが企業のAI利用を分析、上位10%と標準的な企業の差は半年で4.9倍から8.1倍に拡大。エージェント製品が出力トークンの76%に&lt;br&gt;&lt;a href="https://openai.com/signals/enterprise-data/"&gt;https://openai.com/signals/enterprise-data/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;280文字以内のヒントでClaudeの数学証明を復元できるか、Vals AIが4モデルで検証。Sol 6.2とAstra 6.2のみ成功&lt;br&gt;&lt;a href="https://www.vals.ai/research/the-proof-is-in-the-tweet"&gt;https://www.vals.ai/research/the-proof-is-in-the-tweet&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、見聞きしながら話せる「Gemini Live Duplex 1」と音声エージェント向け「Gemini Live 1」を提供開始&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;DeepMind、会話AI「Gemini Live 1」と「Gemini Live Duplex 1」を公開。後者は見る・聞く・話すを同時にできる&lt;br&gt;&lt;a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"&gt;https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
