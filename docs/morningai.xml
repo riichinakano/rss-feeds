@@ -6,7 +6,14 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Fri, 25 Dec 2026 16:12:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:54:18 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月26日 9:54)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261226T005418Z</guid>
+      <pubDate>Sat, 26 Dec 2026 00:54:18 +0000</pubDate>
+      <description>&lt;p&gt;OpenAI、Responses APIで自作するコーディングエージェントに精密な編集をさせる指針を公開。ツールで範囲を絞り、結果全体を照合&lt;br&gt;&lt;a href="https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide/"&gt;https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月26日 1:12)</title>
       <link>https://morningaiapp.com</link>
@@ -180,32 +187,6 @@
 &lt;p&gt;NVIDIA Nemotron 3.5 Transcribe、アラビア語音声への指示をアラビア語で書くとSADAでWERが19.9%低下&lt;br&gt;&lt;a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"&gt;https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Vals AIがIBM BobをSWE-bench Multimodalで評価。22件中5件を解決し、換算約30%で25モデルの最下位を下回った&lt;br&gt;&lt;a href="https://www.vals.ai/research/ibm-bob-swebench-multimodal"&gt;https://www.vals.ai/research/ibm-bob-swebench-multimodal&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Artificial Analysis、Optima CLIを公開。コーディングエージェントとローカルのファイルからevalを作成できる&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/optima-cli"&gt;https://artificialanalysis.ai/articles/optima-cli&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月18日 9:12)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261218T001213Z</guid>
-      <pubDate>Fri, 18 Dec 2026 00:12:13 +0000</pubDate>
-      <description>&lt;p&gt;NVIDIA、Nemotron 3.5 Decisionでエージェントが低コストモデルへ引き継ぐ時期を判定。APIコストを最大44.2%削減&lt;br&gt;&lt;a href="https://huggingface.co/blog/nvidia/nemotron-decide-handoff"&gt;https://huggingface.co/blog/nvidia/nemotron-decide-handoff&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Artificial Analysisの評価で、Mistral 5 Flashが中国以外で開発されたオープンウェイトモデル最高の40を記録&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/mistral-5-flash-and-nano"&gt;https://artificialanalysis.ai/articles/mistral-5-flash-and-nano&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Meta、音声モデル「Muse Realtime Voice」を開発者向けに公開。AA S2S Index 87を入力音声1時間$1.41で実現&lt;br&gt;&lt;a href="https://research.meta.ai/blog/muse-realtime-voice"&gt;https://research.meta.ai/blog/muse-realtime-voice&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Mistral AI、NVIDIAと共同開発したオープンモデルMistral 5 NanoとFlashをプレビュー公開。NanoはGPU1基で動く&lt;br&gt;&lt;a href="https://mistral.ai/news/mistral-5/"&gt;https://mistral.ai/news/mistral-5/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Molmo 3のポインティングとセグメンテーションをフォークせずvLLMのプラグインで実装、vLLM-Omniなどの抜け道で実現&lt;br&gt;&lt;a href="https://huggingface.co/blog/allenai/molmo3-vllm"&gt;https://huggingface.co/blog/allenai/molmo3-vllm&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Thinking Machines Lab、リアルタイム対話モデル「Inkling Interaction」を公開。米国で無料で試用できる&lt;br&gt;&lt;a href="https://thinkingmachines.ai/news/inkling-interaction/"&gt;https://thinkingmachines.ai/news/inkling-interaction/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Perplexity CLI、Artificial Analysisの評価で60点。Gemini 4 Carbon単体を5点上回った&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index"&gt;https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Claude、デスクトップアプリに quick write をベータ公開。ほぼすべてのアプリで話して入力や返信の下書きができる&lt;br&gt;&lt;a href="https://claude.com/resources/articles/talk-instead-of-type"&gt;https://claude.com/resources/articles/talk-instead-of-type&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;IBMがGranite Switch 4.1.2を公開。MCPサーバー経由でGranite以外のモデルも確認質問やファクトチェックを任せられる&lt;br&gt;&lt;a href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"&gt;https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google.org、AIが生成した仮説を実験で検証する研究ファンドを新設。MITなど9団体に資金と計算資源を提供&lt;br&gt;&lt;a href="https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"&gt;https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、2026年の選挙で妨害などを試みた約1万アカウントを停止。米国・ブラジルでは選挙インフラの侵害なし&lt;br&gt;&lt;a href="https://openai.com/index/global-post-election-report"&gt;https://openai.com/index/global-post-election-report&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、LiteRTにNVIDIA・Apple・Intel向けの新backend。Gemma 4を最大1.6倍速く実行できる&lt;br&gt;&lt;a href="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"&gt;https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic、Claudeが見つけた生物学の発見候補を「Claude Conjectures」として公開。検証に最大1億ドルを助成&lt;br&gt;&lt;a href="https://www.anthropic.com/conjectures"&gt;https://www.anthropic.com/conjectures&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face、第三者AI評価の72組織を分析。未公開モデルへのアクセスは31組織中25組織が米英に集中し、学術機関はゼロ&lt;br&gt;&lt;a href="https://huggingface.co/blog/mapping-evaluation-ecosystem"&gt;https://huggingface.co/blog/mapping-evaluation-ecosystem&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google DeepMind、オフラインでも動く医療向け埋め込みモデルEmbeddingGemma for Biomedicineを公開&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"&gt;https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face、SmolSwarm-9Bを公開。協調を学んだ4エージェントで元モデル16エージェント超の精度、出力トークン4.8分の1&lt;br&gt;&lt;a href="https://huggingface.co/blog/smolswarm"&gt;https://huggingface.co/blog/smolswarm&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;CodeRabbit、エージェントの速度でシップするには検証ループで信頼の拠り所を人間からエンジニアリングシステムへ移すべきと提言&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/engineering-for-autonomous-shipping"&gt;https://www.coderabbit.ai/ja/blog/engineering-for-autonomous-shipping&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;a16z、スタートアップ最優先の Stripe が OpenRouter などを買収し、決済から AI とエージェントの経済インフラへ広がると分析&lt;br&gt;&lt;a href="https://a16z.com/stripe-the-apis-of-the-future/"&gt;https://a16z.com/stripe-the-apis-of-the-future/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Salesforce Agentforce初の意思決定モデルKoa Decisions (Preview)、Decision Indexで81を記録し首位&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview"&gt;https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google DeepMind、2026年に映画・音楽・美術館で作家と共同制作した教訓を総括。Google Flowを複数人で使える制作スタジオとして開発中&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"&gt;https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

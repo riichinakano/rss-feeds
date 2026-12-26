@@ -1,5 +1,6 @@
 {
   "seen": [
+    "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide/",
     "https://sakana.ai/nii-press-release/",
     "https://sakana.ai/nedo-sawara/",
     "https://sakana.ai/defense-are-interview-2026/",
@@ -498,10 +499,22 @@
     "https://openai.com/index/managing-frontier-ai-risk",
     "https://ollama.com/blog/open-models-long-horizon-agents",
     "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-    "https://www.vals.ai/blogs/smoktunowicz-gap-theorem",
-    "https://www.anthropic.com/research/claude-black-hole-physics"
+    "https://www.vals.ai/blogs/smoktunowicz-gap-theorem"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261226T005418Z",
+      "title": "Morning AI(2026年12月26日 9:54)",
+      "date": "2026-12-26T00:54:18.343268+00:00",
+      "items": [
+        {
+          "title": "OpenAI、Responses APIで自作するコーディングエージェントに精密な編集をさせる指針を公開。ツールで範囲を絞り、結果全体を照合",
+          "link": "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261225T161205Z",
       "title": "Morning AI(2026年12月26日 1:12)",
@@ -1164,133 +1177,6 @@
         {
           "title": "Artificial Analysis、Optima CLIを公開。コーディングエージェントとローカルのファイルからevalを作成できる",
           "link": "https://artificialanalysis.ai/articles/optima-cli",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261218T001213Z",
-      "title": "Morning AI(2026年12月18日 9:12)",
-      "date": "2026-12-18T00:12:13.208365+00:00",
-      "items": [
-        {
-          "title": "NVIDIA、Nemotron 3.5 Decisionでエージェントが低コストモデルへ引き継ぐ時期を判定。APIコストを最大44.2%削減",
-          "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Artificial Analysisの評価で、Mistral 5 Flashが中国以外で開発されたオープンウェイトモデル最高の40を記録",
-          "link": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Meta、音声モデル「Muse Realtime Voice」を開発者向けに公開。AA S2S Index 87を入力音声1時間$1.41で実現",
-          "link": "https://research.meta.ai/blog/muse-realtime-voice",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Mistral AI、NVIDIAと共同開発したオープンモデルMistral 5 NanoとFlashをプレビュー公開。NanoはGPU1基で動く",
-          "link": "https://mistral.ai/news/mistral-5/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Molmo 3のポインティングとセグメンテーションをフォークせずvLLMのプラグインで実装、vLLM-Omniなどの抜け道で実現",
-          "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Thinking Machines Lab、リアルタイム対話モデル「Inkling Interaction」を公開。米国で無料で試用できる",
-          "link": "https://thinkingmachines.ai/news/inkling-interaction/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Perplexity CLI、Artificial Analysisの評価で60点。Gemini 4 Carbon単体を5点上回った",
-          "link": "https://artificialanalysis.ai/articles/perplexity-cli-ties-github-copilot-fusion-to-lead-the-coding-agent-index",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Claude、デスクトップアプリに quick write をベータ公開。ほぼすべてのアプリで話して入力や返信の下書きができる",
-          "link": "https://claude.com/resources/articles/talk-instead-of-type",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "IBMがGranite Switch 4.1.2を公開。MCPサーバー経由でGranite以外のモデルも確認質問やファクトチェックを任せられる",
-          "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google.org、AIが生成した仮説を実験で検証する研究ファンドを新設。MITなど9団体に資金と計算資源を提供",
-          "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、2026年の選挙で妨害などを試みた約1万アカウントを停止。米国・ブラジルでは選挙インフラの侵害なし",
-          "link": "https://openai.com/index/global-post-election-report",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、LiteRTにNVIDIA・Apple・Intel向けの新backend。Gemma 4を最大1.6倍速く実行できる",
-          "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropic、Claudeが見つけた生物学の発見候補を「Claude Conjectures」として公開。検証に最大1億ドルを助成",
-          "link": "https://www.anthropic.com/conjectures",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Hugging Face、第三者AI評価の72組織を分析。未公開モデルへのアクセスは31組織中25組織が米英に集中し、学術機関はゼロ",
-          "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google DeepMind、オフラインでも動く医療向け埋め込みモデルEmbeddingGemma for Biomedicineを公開",
-          "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Hugging Face、SmolSwarm-9Bを公開。協調を学んだ4エージェントで元モデル16エージェント超の精度、出力トークン4.8分の1",
-          "link": "https://huggingface.co/blog/smolswarm",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "CodeRabbit、エージェントの速度でシップするには検証ループで信頼の拠り所を人間からエンジニアリングシステムへ移すべきと提言",
-          "link": "https://www.coderabbit.ai/ja/blog/engineering-for-autonomous-shipping",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "a16z、スタートアップ最優先の Stripe が OpenRouter などを買収し、決済から AI とエージェントの経済インフラへ広がると分析",
-          "link": "https://a16z.com/stripe-the-apis-of-the-future/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Salesforce Agentforce初の意思決定モデルKoa Decisions (Preview)、Decision Indexで81を記録し首位",
-          "link": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google DeepMind、2026年に映画・音楽・美術館で作家と共同制作した教訓を総括。Google Flowを複数人で使える制作スタジオとして開発中",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
           "label": null,
           "extra": []
         }
