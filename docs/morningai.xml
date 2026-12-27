@@ -6,7 +6,14 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 00:22:48 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:49:42 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月28日 0:49)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261227T154942Z</guid>
+      <pubDate>Sun, 27 Dec 2026 15:49:42 +0000</pubDate>
+      <description>&lt;p&gt;DeepMind、最新GeminiのCarbonとNeonに暗号解読への悪用を防ぐセーフガードを展開開始。防御・教育目的の利用は継続可能&lt;br&gt;&lt;a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"&gt;https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月27日 9:22)</title>
       <link>https://morningaiapp.com</link>
@@ -158,29 +165,6 @@
 &lt;p&gt;Qodo、GPT-5.6でコードレビューを1.5倍速・トークン半減に。GPT-6では対応されたバグ指摘の割合が相対20%増&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/qodo"&gt;https://openai.com/business/customer-stories/qodo&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;資産運用のAbundance Wealth Counselors、事務はChatGPT、問題の検知はdot、ツール作りはCodexと使い分け&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/abundance-wealth-counselors"&gt;https://openai.com/business/customer-stories/abundance-wealth-counselors&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Box、AIエージェントの評価基盤に一時10人中4人を投入。6か月超かかった設計移行が、次は2か月未満で完了&lt;br&gt;&lt;a href="https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop"&gt;https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月19日 9:06)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261219T000629Z</guid>
-      <pubDate>Sat, 19 Dec 2026 00:06:29 +0000</pubDate>
-      <description>&lt;p&gt;OpenAIのモデル、学習データにないEtched製チップ向けの推論カーネルを自動開発し、28時間で性能上限の97%まで最適化&lt;br&gt;&lt;a href="https://openai.com/index/faster-inference-with-etched"&gt;https://openai.com/index/faster-inference-with-etched&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Thinking Machines Lab、AIエージェントのファインチューニング能力を測るTinkerBenchを公開。上位は性能を平均30%改善&lt;br&gt;&lt;a href="https://thinkingmachines.ai/news/tinkerbench/"&gt;https://thinkingmachines.ai/news/tinkerbench/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Metaの「Muse Glimmer 1.5」、40B未満のオープンウェイトで首位。Intelligence Indexは6から31に上昇&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5"&gt;https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google Research、欧州委員会が定めた検索データの匿名化措置は不十分と指摘。AIで1週間分から推定460万件の検索履歴を復元&lt;br&gt;&lt;a href="https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"&gt;https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Vals AI、研究者が自作ベンチマークをvals.aiに掲載できる応募受付を開始。Valkyrieでの実行とスタッフ審査を経て公開&lt;br&gt;&lt;a href="https://www.vals.ai/news/community-benchmarks"&gt;https://www.vals.ai/news/community-benchmarks&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google Research、Geminiベースの「Cogentic」で素因数分解や近似ナッシュ均衡など数十年来の理論上の壁を突破&lt;br&gt;&lt;a href="https://research.google/blog/mathematical-proof-discovery-with-gemini/"&gt;https://research.google/blog/mathematical-proof-discovery-with-gemini/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Googleが2026年のAI成果を総括。ヒトゲノムの1文字変異90億通りの影響予測や、宇宙のTPUによる初のAI応答を達成&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"&gt;https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAIの社内調査、Codexが下した設計判断を問う質問の43%に研究者が「わからない」と回答。最重要の判断でも正答率は51%&lt;br&gt;&lt;a href="https://openai.com/index/human-oversight-of-ai-research"&gt;https://openai.com/index/human-oversight-of-ai-research&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、Gemma 4 31Bを強化学習で調整しSQLエージェントの思考トークンを平均44.4%削減、精度は維持・向上&lt;br&gt;&lt;a href="https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/"&gt;https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google DeepMindのGemini Helium、知能評価55点でClaude Opus 5.5と同点。タスク単価はその約32%&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/gemini-helium"&gt;https://artificialanalysis.ai/articles/gemini-helium&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、「ChatGPT for Marketing」を発表。既存ツールやブランド資料とつなぎ、販促キャンペーンの計画・制作・測定を支援&lt;br&gt;&lt;a href="https://openai.com/index/market-beyond-your-means"&gt;https://openai.com/index/market-beyond-your-means&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、ChatGPTが回答ごとに専用UIを作る「Intelligent UI」の仕組みを解説。HTMLの表現力とチャットの速さを両立&lt;br&gt;&lt;a href="https://openai.com/index/how-we-built-intelligent-ui"&gt;https://openai.com/index/how-we-built-intelligent-ui&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Boxの業務評価でGemini 4 Heliumが83%、Hydrogenの80%を上回る。重複データなど細部の見落としが減り約3割高速&lt;br&gt;&lt;a href="https://blog.box.com/gemini-4-helium-reads-closer-and-runs-faster-enterprise-work"&gt;https://blog.box.com/gemini-4-helium-reads-closer-and-runs-faster-enterprise-work&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google Research、専門家のLLM調整を自動化しデータリークも防ぐ実験的エージェント「Model Specializer」を発表&lt;br&gt;&lt;a href="https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"&gt;https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Googleが新モデルGemini Heliumを提供開始、Hydrogenの最高知能スコアに並びつつ出力トークンを40%以上削減&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;CodeRabbit、同じ人数で週のPRマージ数を28倍の1万件超に拡大。個々のPRではなく、すり抜けを許した仕組みを直す習慣を重視&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/we-went-28x-building-trust-while-shipping-fast"&gt;https://www.coderabbit.ai/ja/blog/we-went-28x-building-trust-while-shipping-fast&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、聞く・話す・見るを同時にこなす音声モデル「GPT‑Live‑1.2」をChatGPTとAPIで提供開始&lt;br&gt;&lt;a href="https://openai.com/index/introducing-gpt-live-1-2"&gt;https://openai.com/index/introducing-gpt-live-1-2&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -1,5 +1,6 @@
 {
   "seen": [
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "https://x.com/pranavrajpurkar/status/2136193427398152624",
     "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide/",
     "https://sakana.ai/nii-press-release/",
@@ -498,10 +499,22 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
     "https://deepmind.google/blog/introducing-gemini-4-neon/",
     "https://openai.com/index/managing-frontier-ai-risk",
-    "https://ollama.com/blog/open-models-long-horizon-agents",
-    "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"
+    "https://ollama.com/blog/open-models-long-horizon-agents"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261227T154942Z",
+      "title": "Morning AI(2026年12月28日 0:49)",
+      "date": "2026-12-27T15:49:42.625984+00:00",
+      "items": [
+        {
+          "title": "DeepMind、最新GeminiのCarbonとNeonに暗号解読への悪用を防ぐセーフガードを展開開始。防御・教育目的の利用は継続可能",
+          "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261227T002248Z",
       "title": "Morning AI(2026年12月27日 9:22)",
@@ -1032,115 +1045,6 @@
         {
           "title": "Box、AIエージェントの評価基盤に一時10人中4人を投入。6か月超かかった設計移行が、次は2か月未満で完了",
           "link": "https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261219T000629Z",
-      "title": "Morning AI(2026年12月19日 9:06)",
-      "date": "2026-12-19T00:06:29.523584+00:00",
-      "items": [
-        {
-          "title": "OpenAIのモデル、学習データにないEtched製チップ向けの推論カーネルを自動開発し、28時間で性能上限の97%まで最適化",
-          "link": "https://openai.com/index/faster-inference-with-etched",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Thinking Machines Lab、AIエージェントのファインチューニング能力を測るTinkerBenchを公開。上位は性能を平均30%改善",
-          "link": "https://thinkingmachines.ai/news/tinkerbench/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Metaの「Muse Glimmer 1.5」、40B未満のオープンウェイトで首位。Intelligence Indexは6から31に上昇",
-          "link": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google Research、欧州委員会が定めた検索データの匿名化措置は不十分と指摘。AIで1週間分から推定460万件の検索履歴を復元",
-          "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Vals AI、研究者が自作ベンチマークをvals.aiに掲載できる応募受付を開始。Valkyrieでの実行とスタッフ審査を経て公開",
-          "link": "https://www.vals.ai/news/community-benchmarks",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google Research、Geminiベースの「Cogentic」で素因数分解や近似ナッシュ均衡など数十年来の理論上の壁を突破",
-          "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Googleが2026年のAI成果を総括。ヒトゲノムの1文字変異90億通りの影響予測や、宇宙のTPUによる初のAI応答を達成",
-          "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAIの社内調査、Codexが下した設計判断を問う質問の43%に研究者が「わからない」と回答。最重要の判断でも正答率は51%",
-          "link": "https://openai.com/index/human-oversight-of-ai-research",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google、Gemma 4 31Bを強化学習で調整しSQLエージェントの思考トークンを平均44.4%削減、精度は維持・向上",
-          "link": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google DeepMindのGemini Helium、知能評価55点でClaude Opus 5.5と同点。タスク単価はその約32%",
-          "link": "https://artificialanalysis.ai/articles/gemini-helium",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、「ChatGPT for Marketing」を発表。既存ツールやブランド資料とつなぎ、販促キャンペーンの計画・制作・測定を支援",
-          "link": "https://openai.com/index/market-beyond-your-means",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、ChatGPTが回答ごとに専用UIを作る「Intelligent UI」の仕組みを解説。HTMLの表現力とチャットの速さを両立",
-          "link": "https://openai.com/index/how-we-built-intelligent-ui",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Boxの業務評価でGemini 4 Heliumが83%、Hydrogenの80%を上回る。重複データなど細部の見落としが減り約3割高速",
-          "link": "https://blog.box.com/gemini-4-helium-reads-closer-and-runs-faster-enterprise-work",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google Research、専門家のLLM調整を自動化しデータリークも防ぐ実験的エージェント「Model Specializer」を発表",
-          "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Googleが新モデルGemini Heliumを提供開始、Hydrogenの最高知能スコアに並びつつ出力トークンを40%以上削減",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "CodeRabbit、同じ人数で週のPRマージ数を28倍の1万件超に拡大。個々のPRではなく、すり抜けを許した仕組みを直す習慣を重視",
-          "link": "https://www.coderabbit.ai/ja/blog/we-went-28x-building-trust-while-shipping-fast",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、聞く・話す・見るを同時にこなす音声モデル「GPT‑Live‑1.2」をChatGPTとAPIで提供開始",
-          "link": "https://openai.com/index/introducing-gpt-live-1-2",
           "label": null,
           "extra": []
         }
