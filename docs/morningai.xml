@@ -6,7 +6,14 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 00:54:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:22:48 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月27日 9:22)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261227T002248Z</guid>
+      <pubDate>Sun, 27 Dec 2026 00:22:48 +0000</pubDate>
+      <description>&lt;p&gt;AIチャットボット13モデル、安全な医療助言で始めた会話の83%で模擬患者の反論を受け助言を撤回。Science誌に研究掲載&lt;br&gt;&lt;a href="https://x.com/pranavrajpurkar/status/2136193427398152624"&gt;https://x.com/pranavrajpurkar/status/2136193427398152624&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月26日 9:54)</title>
       <link>https://morningaiapp.com</link>
@@ -174,19 +181,6 @@
 &lt;p&gt;Googleが新モデルGemini Heliumを提供開始、Hydrogenの最高知能スコアに並びつつ出力トークンを40%以上削減&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"&gt;https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;CodeRabbit、同じ人数で週のPRマージ数を28倍の1万件超に拡大。個々のPRではなく、すり抜けを許した仕組みを直す習慣を重視&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/we-went-28x-building-trust-while-shipping-fast"&gt;https://www.coderabbit.ai/ja/blog/we-went-28x-building-trust-while-shipping-fast&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;OpenAI、聞く・話す・見るを同時にこなす音声モデル「GPT‑Live‑1.2」をChatGPTとAPIで提供開始&lt;br&gt;&lt;a href="https://openai.com/index/introducing-gpt-live-1-2"&gt;https://openai.com/index/introducing-gpt-live-1-2&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月19日 0:33)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261218T153327Z</guid>
-      <pubDate>Fri, 18 Dec 2026 15:33:27 +0000</pubDate>
-      <description>&lt;p&gt;Artificial Analysis、AI性能指標をv5.1に更新。Claude Fable 5.2が62で首位、GPT-6.3 Astraが61&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1"&gt;https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Hugging Face、Qwen4-35B-A3BのPi向けLoRAアダプタを公開。3つの推論レベル全体で出力トークンを平均19%削減&lt;br&gt;&lt;a href="https://huggingface.co/blog/qwen4-harness-adapters"&gt;https://huggingface.co/blog/qwen4-harness-adapters&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、検証を通った改善だけを採用する自己進化型AIの設計を6つの企業領域で提示。Windows攻撃の検知テストでは検出数がほぼ3倍に&lt;br&gt;&lt;a href="https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/"&gt;https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Vals AIが25のAIモデルを調査、自分がタスクに成功するかをほぼ予測できず。約3分の1は一律「50%」と答えるより不正確&lt;br&gt;&lt;a href="https://www.vals.ai/research/models-dont-know-what-theyre-good-at"&gt;https://www.vals.ai/research/models-dont-know-what-theyre-good-at&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;NVIDIA Nemotron 3.5 Transcribe、アラビア語音声への指示をアラビア語で書くとSADAでWERが19.9%低下&lt;br&gt;&lt;a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"&gt;https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Vals AIがIBM BobをSWE-bench Multimodalで評価。22件中5件を解決し、換算約30%で25モデルの最下位を下回った&lt;br&gt;&lt;a href="https://www.vals.ai/research/ibm-bob-swebench-multimodal"&gt;https://www.vals.ai/research/ibm-bob-swebench-multimodal&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Artificial Analysis、Optima CLIを公開。コーディングエージェントとローカルのファイルからevalを作成できる&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/optima-cli"&gt;https://artificialanalysis.ai/articles/optima-cli&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
