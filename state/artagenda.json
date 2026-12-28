@@ -1,5 +1,11 @@
 {
   "seen": [
+    "https://www.artagenda.jp/exhibition/detail/13081",
+    "https://www.artagenda.jp/exhibition/detail/13158",
+    "https://www.artagenda.jp/exhibition/detail/13159",
+    "https://www.artagenda.jp/exhibition/detail/13160",
+    "https://www.artagenda.jp/exhibition/detail/13161",
+    "https://www.artagenda.jp/exhibition/detail/13162",
     "https://www.artagenda.jp/exhibition/detail/12300",
     "https://www.artagenda.jp/exhibition/detail/12758",
     "https://www.artagenda.jp/exhibition/detail/13062",
@@ -130,7 +136,6 @@
     "https://www.artagenda.jp/exhibition/detail/12195",
     "https://www.artagenda.jp/exhibition/detail/12784",
     "https://www.artagenda.jp/exhibition/detail/12610",
-    "https://www.artagenda.jp/exhibition/detail/13081",
     "https://www.artagenda.jp/exhibition/detail/12318",
     "https://www.artagenda.jp/exhibition/detail/13077",
     "https://www.artagenda.jp/exhibition/detail/12514",
@@ -395,7 +400,6 @@
     "https://www.artagenda.jp/exhibition/detail/12150",
     "https://www.artagenda.jp/exhibition/detail/12152",
     "https://www.artagenda.jp/exhibition/detail/12154",
-    "https://www.artagenda.jp/exhibition/detail/12819",
     "https://www.artagenda.jp/exhibition/detail/12522",
     "https://www.artagenda.jp/exhibition/detail/12523",
     "https://www.artagenda.jp/exhibition/detail/12043",
@@ -467,6 +471,7 @@
     "https://www.artagenda.jp/exhibition/detail/4734",
     "https://www.artagenda.jp/exhibition/detail/3960",
     "https://www.artagenda.jp/exhibition/detail/4402",
+    "https://www.artagenda.jp/exhibition/detail/12819",
     "https://www.artagenda.jp/exhibition/detail/13031",
     "https://www.artagenda.jp/exhibition/detail/12909",
     "https://www.artagenda.jp/exhibition/detail/11869",
@@ -494,14 +499,56 @@
     "https://www.artagenda.jp/exhibition/detail/11559",
     "https://www.artagenda.jp/exhibition/detail/12594",
     "https://www.artagenda.jp/exhibition/detail/12512",
-    "https://www.artagenda.jp/exhibition/detail/12657",
-    "https://www.artagenda.jp/exhibition/detail/11917",
-    "https://www.artagenda.jp/exhibition/detail/12642",
-    "https://www.artagenda.jp/exhibition/detail/12323",
-    "https://www.artagenda.jp/exhibition/detail/12803",
-    "https://www.artagenda.jp/exhibition/detail/12243"
+    "https://www.artagenda.jp/exhibition/detail/12657"
   ],
   "digests": [
+    {
+      "guid": "artagenda-20261228T194417Z",
+      "title": "アートアジェンダ 展覧会(2026年12月29日 4:44)",
+      "date": "2026-12-28T19:44:17.440506+00:00",
+      "items": [
+        {
+          "title": "芸術家たちのコロニー ― ここにいる、きみとぼく",
+          "link": "https://www.artagenda.jp/exhibition/detail/13158",
+          "label": "2027/4/22〜2027/6/20",
+          "extra": [
+            "千葉県立美術館｜千葉県"
+          ]
+        },
+        {
+          "title": "コレクション・ハイライト(仮)",
+          "link": "https://www.artagenda.jp/exhibition/detail/13159",
+          "label": "2027/6/23〜2027/7/24",
+          "extra": [
+            "千葉県立美術館｜千葉県"
+          ]
+        },
+        {
+          "title": "描くことは、生きること ―世田谷美術館コレクションから",
+          "link": "https://www.artagenda.jp/exhibition/detail/13160",
+          "label": "2027/7/7〜2027/9/5",
+          "extra": [
+            "千葉県立美術館｜千葉県"
+          ]
+        },
+        {
+          "title": "A Collector Meets Yoshitomo NARA:ひとつの奈良美智コレクション",
+          "link": "https://www.artagenda.jp/exhibition/detail/13161",
+          "label": "2027/11/3〜2027/12/12",
+          "extra": [
+            "千葉県立美術館｜千葉県"
+          ]
+        },
+        {
+          "title": "画家たちのバルビゾン ―海を越えた風景のダイアローグ",
+          "link": "https://www.artagenda.jp/exhibition/detail/13162",
+          "label": "2027/12/22〜2028/4/9",
+          "extra": [
+            "千葉県立美術館｜千葉県"
+          ]
+        }
+      ]
+    },
     {
       "guid": "artagenda-20261225T161411Z",
       "title": "アートアジェンダ 展覧会(2026年12月26日 1:14)",
@@ -957,29 +1004,6 @@
           "label": "2028/2/18〜2028/5/21",
           "extra": [
             "三菱一号館美術館｜東京都"
-          ]
-        }
-      ]
-    },
-    {
-      "guid": "artagenda-20261214T092336Z",
-      "title": "アートアジェンダ 展覧会(2026年12月14日 18:23)",
-      "date": "2026-12-14T09:23:36.850138+00:00",
-      "items": [
-        {
-          "title": "コンクリート／アブストラクション 柴田敏雄－写真と抽象",
-          "link": "https://www.artagenda.jp/exhibition/detail/12540",
-          "label": "2027/1/31〜2027/3/22",
-          "extra": [
-            "郡山市立美術館｜福島県"
-          ]
-        },
-        {
-          "title": "特別展「皇室と刀剣」",
-          "link": "https://www.artagenda.jp/exhibition/detail/13095",
-          "label": "2027/7/22〜2027/10/11",
-          "extra": [
-            "皇居三の丸尚蔵館｜東京都"
           ]
         }
       ]
