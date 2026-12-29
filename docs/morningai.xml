@@ -6,7 +6,14 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 27 Dec 2026 15:49:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:55:40 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月30日 1:55)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261229T165540Z</guid>
+      <pubDate>Tue, 29 Dec 2026 16:55:40 +0000</pubDate>
+      <description>&lt;p&gt;OpenAI、Responses APIで作るコーディングエージェントへの指示方法を解説。ツールで編集範囲を絞り、結果はファイル全体で照合&lt;br&gt;&lt;a href="https://developers.openai.com/cookbook/examples/codex/prompting/readme/"&gt;https://developers.openai.com/cookbook/examples/codex/prompting/readme/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月28日 0:49)</title>
       <link>https://morningaiapp.com</link>
@@ -155,16 +162,6 @@
       <pubDate>Sun, 20 Dec 2026 15:00:30 +0000</pubDate>
       <description>&lt;p&gt;Anthropic、実行ファイルのバイト列まで形式検証できるRust風言語「Rattle」を研究プレビューとして公開&lt;br&gt;&lt;a href="https://github.com/anthropics/rattle"&gt;https://github.com/anthropics/rattle&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Meta、Museとの会話から興味を要約しInstagramやFacebookのおすすめや広告に反映する「Interests」を導入&lt;br&gt;&lt;a href="https://muse.ai/blog/muse-interests-connector"&gt;https://muse.ai/blog/muse-interests-connector&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月19日 23:50)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261219T145053Z</guid>
-      <pubDate>Sat, 19 Dec 2026 14:50:53 +0000</pubDate>
-      <description>&lt;p&gt;Anthropic、次のOpusモデルからLLMの事前学習研究への利用をブロック。公開モデルのAI研究能力の伸びも訓練段階で抑制&lt;br&gt;&lt;a href="https://www.anthropic.com/news/expanding-safeguards-ai-research"&gt;https://www.anthropic.com/news/expanding-safeguards-ai-research&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Qodo、GPT-5.6でコードレビューを1.5倍速・トークン半減に。GPT-6では対応されたバグ指摘の割合が相対20%増&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/qodo"&gt;https://openai.com/business/customer-stories/qodo&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;資産運用のAbundance Wealth Counselors、事務はChatGPT、問題の検知はdot、ツール作りはCodexと使い分け&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/abundance-wealth-counselors"&gt;https://openai.com/business/customer-stories/abundance-wealth-counselors&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Box、AIエージェントの評価基盤に一時10人中4人を投入。6か月超かかった設計移行が、次は2か月未満で完了&lt;br&gt;&lt;a href="https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop"&gt;https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

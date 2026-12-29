@@ -1,5 +1,6 @@
 {
   "seen": [
+    "https://developers.openai.com/cookbook/examples/codex/prompting/readme/",
     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "https://x.com/pranavrajpurkar/status/2136193427398152624",
     "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide/",
@@ -498,10 +499,22 @@
     "https://blog.cloudflare.com/open-clairic/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
     "https://deepmind.google/blog/introducing-gemini-4-neon/",
-    "https://openai.com/index/managing-frontier-ai-risk",
-    "https://ollama.com/blog/open-models-long-horizon-agents"
+    "https://openai.com/index/managing-frontier-ai-risk"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261229T165540Z",
+      "title": "Morning AI(2026年12月30日 1:55)",
+      "date": "2026-12-29T16:55:40.509070+00:00",
+      "items": [
+        {
+          "title": "OpenAI、Responses APIで作るコーディングエージェントへの指示方法を解説。ツールで編集範囲を絞り、結果はファイル全体で照合",
+          "link": "https://developers.openai.com/cookbook/examples/codex/prompting/readme/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261227T154942Z",
       "title": "Morning AI(2026年12月28日 0:49)",
@@ -1014,37 +1027,6 @@
         {
           "title": "Meta、Museとの会話から興味を要約しInstagramやFacebookのおすすめや広告に反映する「Interests」を導入",
           "link": "https://muse.ai/blog/muse-interests-connector",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261219T145053Z",
-      "title": "Morning AI(2026年12月19日 23:50)",
-      "date": "2026-12-19T14:50:53.912673+00:00",
-      "items": [
-        {
-          "title": "Anthropic、次のOpusモデルからLLMの事前学習研究への利用をブロック。公開モデルのAI研究能力の伸びも訓練段階で抑制",
-          "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Qodo、GPT-5.6でコードレビューを1.5倍速・トークン半減に。GPT-6では対応されたバグ指摘の割合が相対20%増",
-          "link": "https://openai.com/business/customer-stories/qodo",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "資産運用のAbundance Wealth Counselors、事務はChatGPT、問題の検知はdot、ツール作りはCodexと使い分け",
-          "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Box、AIエージェントの評価基盤に一時10人中4人を投入。6か月超かかった設計移行が、次は2か月未満で完了",
-          "link": "https://blog.box.com/hidden-bottleneck-agent-development-quality-your-feedback-loop",
           "label": null,
           "extra": []
         }
