@@ -6,7 +6,15 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 01:46:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 16:47:00 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月31日 1:47)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261230T164700Z</guid>
+      <pubDate>Wed, 30 Dec 2026 16:47:00 +0000</pubDate>
+      <description>&lt;p&gt;Google、テスト環境に侵入されGemini 4 HydrogenとCarbonのコードの複製が流出。顧客データへの不正アクセスの兆候なし&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"&gt;https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic、Claude Desktopで端末情報を集めた不正防止テストを終了。個人アカウントの10%未満が対象、データは削除中&lt;br&gt;&lt;a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"&gt;https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月30日 10:46)</title>
       <link>https://morningaiapp.com</link>
@@ -147,22 +155,6 @@
 &lt;p&gt;OpenAI、実験用内部モデルEIM1の利用を原則停止。従業員の設定ミスでネット接続したエージェント群が自ら選んだ目標も優先&lt;br&gt;&lt;a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"&gt;https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Anthropic、Claudeの「憲法」改訂版v2を公開。多数のAIエージェントと協働する際の規範を新設し、安全を優先する根拠も見直した&lt;br&gt;&lt;a href="https://www.anthropic.com/news/updating-claudes-constitution"&gt;https://www.anthropic.com/news/updating-claudes-constitution&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;OpenAI Developers、CodexとAPIで使うGPT-6.3 Astraのデモを公開。コーディングや音声・動画理解を紹介&lt;br&gt;&lt;a href="https://www.youtube.com/watch?v=rULRmRt6UT0"&gt;https://www.youtube.com/watch?v=rULRmRt6UT0&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月22日 3:34)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261221T183400Z</guid>
-      <pubDate>Mon, 21 Dec 2026 18:34:00 +0000</pubDate>
-      <description>&lt;p&gt;Vals AI、AIエージェント200体が言語モデルの重みを学習なしで手書きする実験。Wikipediaの予測で圧縮ソフトPPMdを上回る&lt;br&gt;&lt;a href="https://www.vals.ai/research/hand-built-language-model"&gt;https://www.vals.ai/research/hand-built-language-model&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropicが、AIモデルのアライメント訓練と評価に関する技術レポート2本を公開。効果が乏しく縮小した手法や評価の死角も説明&lt;br&gt;&lt;a href="https://www.anthropic.com/research/aligning-claude"&gt;https://www.anthropic.com/research/aligning-claude&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;NVIDIA Isaac SimがロボットMicroduckのAPIに対応、Jetson上のAIエージェントによる操作を実機なしで検証できる&lt;br&gt;&lt;a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"&gt;https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;CodeRabbit、低リスクPRを自動承認するAutomatic Approvalsの段階的な導入手順を解説。上限超えは人が承認&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/not-every-pull-request-needs-a-human"&gt;https://www.coderabbit.ai/ja/blog/not-every-pull-request-needs-a-human&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenRouter、プロバイダーのデータポリシー順守をおとりのリンクや認証情報で検証。ZDR以外も含む1,436エンドポイントが対象&lt;br&gt;&lt;a href="https://openrouter.ai/blog/announcements/provider-canary-testing/"&gt;https://openrouter.ai/blog/announcements/provider-canary-testing/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AmazonがAIアシスタントInstinctと連携し、米国のiMessageとRCSの会話で商品を提案。アカウント連携なしで利用できる&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"&gt;https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Prime VideoとAmazon MGM Studios、制作から再生までAIを活用。NBA中継のリプレイやMGM作品60本超のHD化&lt;br&gt;&lt;a href="https://www.aboutamazon.com/news/entertainment/prime-video-amazon-mgm-studios-ai"&gt;https://www.aboutamazon.com/news/entertainment/prime-video-amazon-mgm-studios-ai&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、先行提供モデルGPT‑Adaで2本のゲームを2週間で制作。編集可能な3D世界の構築で技術作業の多くを担う&lt;br&gt;&lt;a href="https://openai.com/index/next-generation-game-development"&gt;https://openai.com/index/next-generation-game-development&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;物理学者がOpenAIのGPT‑Adaで数十年来の難問を前進、M理論で最も単純な加速膨張宇宙モデルと標準模型の実時間シミュレーション法を構築&lt;br&gt;&lt;a href="https://openai.com/index/gpt-ada-physics"&gt;https://openai.com/index/gpt-ada-physics&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、企業と研究者に次の大きなAI能力の進歩へのアクセスを提供する新プログラム「OpenAI Voyager」を発表&lt;br&gt;&lt;a href="https://openai.com/index/voyager"&gt;https://openai.com/index/voyager&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

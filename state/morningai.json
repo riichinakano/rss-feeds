@@ -1,5 +1,7 @@
 {
   "seen": [
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
     "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -497,11 +499,28 @@
     "https://blog.box.com/gemini-4-neon-major-step-enterprise-work",
     "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
     "https://openai.com/business/customer-stories/sumitomo-life",
-    "https://openai.com/index/research-acceleration-jagged-frontier",
-    "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
-    "https://blog.cloudflare.com/open-clairic/"
+    "https://openai.com/index/research-acceleration-jagged-frontier"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261230T164700Z",
+      "title": "Morning AI(2026年12月31日 1:47)",
+      "date": "2026-12-30T16:47:00.404559+00:00",
+      "items": [
+        {
+          "title": "Google、テスト環境に侵入されGemini 4 HydrogenとCarbonのコードの複製が流出。顧客データへの不正アクセスの兆候なし",
+          "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Anthropic、Claude Desktopで端末情報を集めた不正防止テストを終了。個人アカウントの10%未満が対象、データは削除中",
+          "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261230T014612Z",
       "title": "Morning AI(2026年12月30日 10:46)",
@@ -966,73 +985,6 @@
         {
           "title": "OpenAI Developers、CodexとAPIで使うGPT-6.3 Astraのデモを公開。コーディングや音声・動画理解を紹介",
           "link": "https://www.youtube.com/watch?v=rULRmRt6UT0",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261221T183400Z",
-      "title": "Morning AI(2026年12月22日 3:34)",
-      "date": "2026-12-21T18:34:00.654046+00:00",
-      "items": [
-        {
-          "title": "Vals AI、AIエージェント200体が言語モデルの重みを学習なしで手書きする実験。Wikipediaの予測で圧縮ソフトPPMdを上回る",
-          "link": "https://www.vals.ai/research/hand-built-language-model",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Anthropicが、AIモデルのアライメント訓練と評価に関する技術レポート2本を公開。効果が乏しく縮小した手法や評価の死角も説明",
-          "link": "https://www.anthropic.com/research/aligning-claude",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "NVIDIA Isaac SimがロボットMicroduckのAPIに対応、Jetson上のAIエージェントによる操作を実機なしで検証できる",
-          "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "CodeRabbit、低リスクPRを自動承認するAutomatic Approvalsの段階的な導入手順を解説。上限超えは人が承認",
-          "link": "https://www.coderabbit.ai/ja/blog/not-every-pull-request-needs-a-human",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenRouter、プロバイダーのデータポリシー順守をおとりのリンクや認証情報で検証。ZDR以外も含む1,436エンドポイントが対象",
-          "link": "https://openrouter.ai/blog/announcements/provider-canary-testing/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "AmazonがAIアシスタントInstinctと連携し、米国のiMessageとRCSの会話で商品を提案。アカウント連携なしで利用できる",
-          "link": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Prime VideoとAmazon MGM Studios、制作から再生までAIを活用。NBA中継のリプレイやMGM作品60本超のHD化",
-          "link": "https://www.aboutamazon.com/news/entertainment/prime-video-amazon-mgm-studios-ai",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、先行提供モデルGPT‑Adaで2本のゲームを2週間で制作。編集可能な3D世界の構築で技術作業の多くを担う",
-          "link": "https://openai.com/index/next-generation-game-development",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "物理学者がOpenAIのGPT‑Adaで数十年来の難問を前進、M理論で最も単純な加速膨張宇宙モデルと標準模型の実時間シミュレーション法を構築",
-          "link": "https://openai.com/index/gpt-ada-physics",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "OpenAI、企業と研究者に次の大きなAI能力の進歩へのアクセスを提供する新プログラム「OpenAI Voyager」を発表",
-          "link": "https://openai.com/index/voyager",
           "label": null,
           "extra": []
         }
