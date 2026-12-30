@@ -6,7 +6,16 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 16:55:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:46:12 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月30日 10:46)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261230T014612Z</guid>
+      <pubDate>Wed, 30 Dec 2026 01:46:12 +0000</pubDate>
+      <description>&lt;p&gt;OpenAI、ChatGPTとCodexで3D世界の効果音やセリフ、音楽を生成可能に。GPT-6.3 Astraが試聴し録り直しも指示できる&lt;br&gt;&lt;a href="https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better"&gt;https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;出力トークン40%超減のGemini Heliumやサイバー防御のGemini Titaniumなど、Googleが12月のAI発表を総括&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"&gt;https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Googleが、GmailのGemini新機能から新モデルTitanium・Heliumまで、2026年の主要発表60件を月別に総括&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"&gt;https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月30日 1:55)</title>
       <link>https://morningaiapp.com</link>
@@ -154,14 +163,6 @@
 &lt;p&gt;OpenAI、先行提供モデルGPT‑Adaで2本のゲームを2週間で制作。編集可能な3D世界の構築で技術作業の多くを担う&lt;br&gt;&lt;a href="https://openai.com/index/next-generation-game-development"&gt;https://openai.com/index/next-generation-game-development&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;物理学者がOpenAIのGPT‑Adaで数十年来の難問を前進、M理論で最も単純な加速膨張宇宙モデルと標準模型の実時間シミュレーション法を構築&lt;br&gt;&lt;a href="https://openai.com/index/gpt-ada-physics"&gt;https://openai.com/index/gpt-ada-physics&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;OpenAI、企業と研究者に次の大きなAI能力の進歩へのアクセスを提供する新プログラム「OpenAI Voyager」を発表&lt;br&gt;&lt;a href="https://openai.com/index/voyager"&gt;https://openai.com/index/voyager&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月21日 0:00)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261220T150030Z</guid>
-      <pubDate>Sun, 20 Dec 2026 15:00:30 +0000</pubDate>
-      <description>&lt;p&gt;Anthropic、実行ファイルのバイト列まで形式検証できるRust風言語「Rattle」を研究プレビューとして公開&lt;br&gt;&lt;a href="https://github.com/anthropics/rattle"&gt;https://github.com/anthropics/rattle&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Meta、Museとの会話から興味を要約しInstagramやFacebookのおすすめや広告に反映する「Interests」を導入&lt;br&gt;&lt;a href="https://muse.ai/blog/muse-interests-connector"&gt;https://muse.ai/blog/muse-interests-connector&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

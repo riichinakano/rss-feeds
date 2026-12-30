@@ -1,5 +1,8 @@
 {
   "seen": [
+    "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
     "https://developers.openai.com/cookbook/examples/codex/prompting/readme/",
     "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "https://x.com/pranavrajpurkar/status/2136193427398152624",
@@ -496,12 +499,34 @@
     "https://openai.com/business/customer-stories/sumitomo-life",
     "https://openai.com/index/research-acceleration-jagged-frontier",
     "https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain",
-    "https://blog.cloudflare.com/open-clairic/",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-    "https://deepmind.google/blog/introducing-gemini-4-neon/",
-    "https://openai.com/index/managing-frontier-ai-risk"
+    "https://blog.cloudflare.com/open-clairic/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20261230T014612Z",
+      "title": "Morning AI(2026年12月30日 10:46)",
+      "date": "2026-12-30T01:46:12.267155+00:00",
+      "items": [
+        {
+          "title": "OpenAI、ChatGPTとCodexで3D世界の効果音やセリフ、音楽を生成可能に。GPT-6.3 Astraが試聴し録り直しも指示できる",
+          "link": "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "出力トークン40%超減のGemini Heliumやサイバー防御のGemini Titaniumなど、Googleが12月のAI発表を総括",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Googleが、GmailのGemini新機能から新モデルTitanium・Heliumまで、2026年の主要発表60件を月別に総括",
+          "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261229T165540Z",
       "title": "Morning AI(2026年12月30日 1:55)",
@@ -1008,25 +1033,6 @@
         {
           "title": "OpenAI、企業と研究者に次の大きなAI能力の進歩へのアクセスを提供する新プログラム「OpenAI Voyager」を発表",
           "link": "https://openai.com/index/voyager",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261220T150030Z",
-      "title": "Morning AI(2026年12月21日 0:00)",
-      "date": "2026-12-20T15:00:30.757864+00:00",
-      "items": [
-        {
-          "title": "Anthropic、実行ファイルのバイト列まで形式検証できるRust風言語「Rattle」を研究プレビューとして公開",
-          "link": "https://github.com/anthropics/rattle",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Meta、Museとの会話から興味を要約しInstagramやFacebookのおすすめや広告に反映する「Interests」を導入",
-          "link": "https://muse.ai/blog/muse-interests-connector",
           "label": null,
           "extra": []
         }
