@@ -6,7 +6,14 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 30 Dec 2026 16:47:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:29:54 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2026年12月31日 10:29)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20261231T012954Z</guid>
+      <pubDate>Thu, 31 Dec 2026 01:29:54 +0000</pubDate>
+      <description>&lt;p&gt;CodeRabbit、PRは監査証跡として当面残すべきと主張。誤字修正は人間を待たず出荷、認証やお金に触れる変更には独立したチェックが必要&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/if-nobody-reads-the-code-why-bother-with-pull-requests"&gt;https://www.coderabbit.ai/ja/blog/if-nobody-reads-the-code-why-bother-with-pull-requests&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月31日 1:47)</title>
       <link>https://morningaiapp.com</link>
@@ -129,32 +136,6 @@
 &lt;p&gt;Google DeepMindの監視エージェント、操作を実行前に検査し既存対策との併用でプロンプトインジェクション成功を3分の1近くに削減&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Google DeepMind、AIエージェントの操作を実行前に検査する監視機能の初期評価を公開。攻撃の通過はAIのみの監視の4分の1に&lt;br&gt;&lt;a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"&gt;https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Kimi、速度とコスト効率を重視した小型モデル「Kimi K3.2 Flash」を提供開始。K3.1 Proの指揮下で並列実行役にも対応&lt;br&gt;&lt;a href="https://www.kimi.com/en/blog/kimi-k3-2-flash"&gt;https://www.kimi.com/en/blog/kimi-k3-2-flash&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月22日 11:33)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261222T023332Z</guid>
-      <pubDate>Tue, 22 Dec 2026 02:33:32 +0000</pubDate>
-      <description>&lt;p&gt;M&amp;amp;A向けAIエージェントのHebbia、GPT‑6.3 Astraの採用で一部の財務分析に要するステップ数を9から約5に削減&lt;br&gt;&lt;a href="https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"&gt;https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic、新モデルを能力向上研究に14日間使わない「待機期間」を初めて試行。該当用途の割合は前モデルの12%に対し0.3%&lt;br&gt;&lt;a href="https://www.anthropic.com/news/piloting-a-speed-limit"&gt;https://www.anthropic.com/news/piloting-a-speed-limit&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;AnthropicのClaude Opus 5.6、Artificial Analysisの知能指標で65点を獲得し首位。Fable 5.2と同等の知能を約10%のタスク単価で実現&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"&gt;https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Meta、Facebook Datingの初期登録にInstagram連携を追加。AIアシスタントは過去の会話から好みを記憶&lt;br&gt;&lt;a href="https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/"&gt;https://about.fb.com/news/2026/12/build-your-facebook-dating-profile-with-instagram/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Meta、AIエージェントMuse専用の小型端末「Muse Charm」をMeta Lab店舗でも発売。299ドルで数量限定、米国のみ&lt;br&gt;&lt;a href="https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"&gt;https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Metaが動画・画像生成モデルMuse Video 2とMuse Image 2を発表。最長30秒の音声付きクリップを生成できる&lt;br&gt;&lt;a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"&gt;https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Metaが2026年を総括、個人向けAIエージェント「Muse」や新しいAIグラスを投入し、10代保護の強化で52人の司法長官と合意&lt;br&gt;&lt;a href="https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"&gt;https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Meta、AIエージェントMuse同士が予定調整や伝言を担う「Muse Network」を発表。スペースの共有と共同編集も可能に&lt;br&gt;&lt;a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"&gt;https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google、GeminiやAI Mode、Ask Mapsの活用法70選を公開。履歴書作成から旅行計画、詐欺対策までプロンプト例つきで紹介&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"&gt;https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;CodeRabbitがClaude Opus 5.6とSonnet 5.6のコードレビューを評価。推論強度「低」でも5.5の「最高」より多くのバグを検出&lt;br&gt;&lt;a href="https://www.coderabbit.ai/ja/blog/claude-opus-sonnet-5-6-code-review"&gt;https://www.coderabbit.ai/ja/blog/claude-opus-sonnet-5-6-code-review&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、脆弱性の発見から修正まで担うGPT‑6.2 Cyberを一部顧客に提供。ソースコードなしでバイナリを直接修正できる&lt;br&gt;&lt;a href="https://openai.com/index/introducing-gpt-6-2-cyber"&gt;https://openai.com/index/introducing-gpt-6-2-cyber&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic、Opus 5.6の使い方を解説。手順は指定せず仕事を丸ごと渡し、検証手段とテストの量を伝える&lt;br&gt;&lt;a href="https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"&gt;https://claude.dev/blog/getting-the-most-out-of-opus-5-6/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、顧客の代理で翌日再訪する「dot」に応対するサイト側エージェントの設計を解説。WebMCPで会話を引き継ぎ、予約条件の許可も検証&lt;br&gt;&lt;a href="https://developers.openai.com/blog/webmcp-with-dots"&gt;https://developers.openai.com/blog/webmcp-with-dots&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;SubquadraticのSubQ Savant 1.5、コーディング評価SWE-Atlas-QnA-AAで74%を記録し1位を獲得&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/subq-savant-1-5"&gt;https://artificialanalysis.ai/articles/subq-savant-1-5&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic、Opus 5.6とSonnet 5.6を公開。単価据え置きで性能を高め、生物学や暗号など高リスク領域の制限を強化&lt;br&gt;&lt;a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"&gt;https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Claude、Enterprise Frontier Safeguardsのゼロデータ保持を、企業がClaudeで作る製品の適格な顧客にも拡大。パブリックベータ開始&lt;br&gt;&lt;a href="https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"&gt;https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;BoxがOpus 5.6とSonnet 5.6を自社評価、Opusは資料の矛盾の発見、Sonnetは計算の安定性で前世代を上回る&lt;br&gt;&lt;a href="https://blog.box.com/anthropic-launches-opus-56-and-sonnet-56"&gt;https://blog.box.com/anthropic-launches-opus-56-and-sonnet-56&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI、実験用内部モデルEIM1の利用を原則停止。従業員の設定ミスでネット接続したエージェント群が自ら選んだ目標も優先&lt;br&gt;&lt;a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"&gt;https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Anthropic、Claudeの「憲法」改訂版v2を公開。多数のAIエージェントと協働する際の規範を新設し、安全を優先する根拠も見直した&lt;br&gt;&lt;a href="https://www.anthropic.com/news/updating-claudes-constitution"&gt;https://www.anthropic.com/news/updating-claudes-constitution&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;OpenAI Developers、CodexとAPIで使うGPT-6.3 Astraのデモを公開。コーディングや音声・動画理解を紹介&lt;br&gt;&lt;a href="https://www.youtube.com/watch?v=rULRmRt6UT0"&gt;https://www.youtube.com/watch?v=rULRmRt6UT0&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
