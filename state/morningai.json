@@ -1,5 +1,8 @@
 {
   "seen": [
+    "https://artificialanalysis.ai/articles/grok-5",
+    "https://x.ai/news/grok-5",
+    "https://huggingface.co/blog/agentic-resource-discovery",
     "https://www.coderabbit.ai/ja/blog/if-nobody-reads-the-code-why-bother-with-pull-requests",
     "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
@@ -496,12 +499,34 @@
     "https://www.coderabbit.ai/ja/blog/ai-pull-requests-open-source-context-problem",
     "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/",
     "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/",
-    "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists/",
-    "https://blog.box.com/gemini-4-neon-major-step-enterprise-work",
-    "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-    "https://openai.com/business/customer-stories/sumitomo-life"
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists/"
   ],
   "digests": [
+    {
+      "guid": "morningai-20270101T014735Z",
+      "title": "Morning AI(2027年1月1日 10:47)",
+      "date": "2027-01-01T01:47:35.867634+00:00",
+      "items": [
+        {
+          "title": "Grok 5、Intelligence IndexでGrok 4.7から25ポイント上昇。タスクあたりコストは52〜89%低下",
+          "link": "https://artificialanalysis.ai/articles/grok-5",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "xAI、Grok 5をベータ公開。SpaceXとTeslaのエンジニアリング評価で全公開モデルを上回り、一部ベンチマークのコストは他社の半分未満",
+          "link": "https://x.ai/news/grok-5",
+          "label": null,
+          "extra": []
+        },
+        {
+          "title": "Hugging Face、AIエージェントが12万5,000超の公開データ項目を検索し公開元から最新値を取得できるBanyanを提供開始",
+          "link": "https://huggingface.co/blog/agentic-resource-discovery",
+          "label": null,
+          "extra": []
+        }
+      ]
+    },
     {
       "guid": "morningai-20261231T012954Z",
       "title": "Morning AI(2026年12月31日 10:29)",
@@ -834,43 +859,6 @@
         {
           "title": "Google Research、埋め込みを使わずLLMで検索トピックを発見する差分プライバシー対応手法をGoogle Shoppingに導入",
           "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-          "label": null,
-          "extra": []
-        }
-      ]
-    },
-    {
-      "guid": "morningai-20261222T162737Z",
-      "title": "Morning AI(2026年12月23日 1:27)",
-      "date": "2026-12-22T16:27:37.089848+00:00",
-      "items": [
-        {
-          "title": "OpenAIがトロントに新オフィスを開設。API開発者の市場として世界トップ10に入るカナダで、現地チームを大幅に増員する方針",
-          "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Claude、会話で3Dモデルを設計できる「Claude 3D Builds」をベータ公開。CAD経験は不要で、3Dプリント用に書き出せる",
-          "link": "https://claude.com/resources/articles/claude-3d-builds",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google DeepMindの監視エージェント、操作を実行前に検査し既存対策との併用でプロンプトインジェクション成功を3分の1近くに削減",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Google DeepMind、AIエージェントの操作を実行前に検査する監視機能の初期評価を公開。攻撃の通過はAIのみの監視の4分の1に",
-          "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "label": null,
-          "extra": []
-        },
-        {
-          "title": "Kimi、速度とコスト効率を重視した小型モデル「Kimi K3.2 Flash」を提供開始。K3.1 Proの指揮下で並列実行役にも対応",
-          "link": "https://www.kimi.com/en/blog/kimi-k3-2-flash",
           "label": null,
           "extra": []
         }

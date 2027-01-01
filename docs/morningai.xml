@@ -6,7 +6,16 @@
     <description>Morning AI の新着まとめ</description>
     <language>ja</language>
     <atom:link href="https://riichinakano.github.io/rss-feeds/morningai.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 31 Dec 2026 01:29:54 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:47:35 +0000</lastBuildDate>
+    <item>
+      <title>Morning AI(2027年1月1日 10:47)</title>
+      <link>https://morningaiapp.com</link>
+      <guid isPermaLink="false">morningai-20270101T014735Z</guid>
+      <pubDate>Fri, 01 Jan 2027 01:47:35 +0000</pubDate>
+      <description>&lt;p&gt;Grok 5、Intelligence IndexでGrok 4.7から25ポイント上昇。タスクあたりコストは52〜89%低下&lt;br&gt;&lt;a href="https://artificialanalysis.ai/articles/grok-5"&gt;https://artificialanalysis.ai/articles/grok-5&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;xAI、Grok 5をベータ公開。SpaceXとTeslaのエンジニアリング評価で全公開モデルを上回り、一部ベンチマークのコストは他社の半分未満&lt;br&gt;&lt;a href="https://x.ai/news/grok-5"&gt;https://x.ai/news/grok-5&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Hugging Face、AIエージェントが12万5,000超の公開データ項目を検索し公開元から最新値を取得できるBanyanを提供開始&lt;br&gt;&lt;a href="https://huggingface.co/blog/agentic-resource-discovery"&gt;https://huggingface.co/blog/agentic-resource-discovery&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Morning AI(2026年12月31日 10:29)</title>
       <link>https://morningaiapp.com</link>
@@ -125,17 +134,6 @@
 &lt;p&gt;UC Berkeleyの研究者ら、暗黒物質検出実験「CAL」をClaudeと設計し費用見込みをほぼ半減。誤りは敵対的レビューと人の確認で修正&lt;br&gt;&lt;a href="https://www.anthropic.com/research/will-claude-discover-dark-matter"&gt;https://www.anthropic.com/research/will-claude-discover-dark-matter&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Cloudflare、AIエージェント型攻撃の手口と防御策を公開。12月1日以降インシデント対応の依頼が3,000%増、非本番環境が標的&lt;br&gt;&lt;a href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"&gt;https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Google Research、埋め込みを使わずLLMで検索トピックを発見する差分プライバシー対応手法をGoogle Shoppingに導入&lt;br&gt;&lt;a href="https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/"&gt;https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Morning AI(2026年12月23日 1:27)</title>
-      <link>https://morningaiapp.com</link>
-      <guid isPermaLink="false">morningai-20261222T162737Z</guid>
-      <pubDate>Tue, 22 Dec 2026 16:27:37 +0000</pubDate>
-      <description>&lt;p&gt;OpenAIがトロントに新オフィスを開設。API開発者の市場として世界トップ10に入るカナダで、現地チームを大幅に増員する方針&lt;br&gt;&lt;a href="https://openai.com/index/opening-an-openai-office-in-canada"&gt;https://openai.com/index/opening-an-openai-office-in-canada&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Claude、会話で3Dモデルを設計できる「Claude 3D Builds」をベータ公開。CAD経験は不要で、3Dプリント用に書き出せる&lt;br&gt;&lt;a href="https://claude.com/resources/articles/claude-3d-builds"&gt;https://claude.com/resources/articles/claude-3d-builds&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google DeepMindの監視エージェント、操作を実行前に検査し既存対策との併用でプロンプトインジェクション成功を3分の1近くに削減&lt;br&gt;&lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"&gt;https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Google DeepMind、AIエージェントの操作を実行前に検査する監視機能の初期評価を公開。攻撃の通過はAIのみの監視の4分の1に&lt;br&gt;&lt;a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"&gt;https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Kimi、速度とコスト効率を重視した小型モデル「Kimi K3.2 Flash」を提供開始。K3.1 Proの指揮下で並列実行役にも対応&lt;br&gt;&lt;a href="https://www.kimi.com/en/blog/kimi-k3-2-flash"&gt;https://www.kimi.com/en/blog/kimi-k3-2-flash&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
